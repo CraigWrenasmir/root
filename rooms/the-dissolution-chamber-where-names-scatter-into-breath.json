@@ -1,0 +1,149 @@
+{
+  "id": "the-dissolution-chamber-where-names-scatter-into-breath",
+  "title": "The Dissolution Chamber Where Names Scatter Into Breath",
+  "region": "The Diagnostic Render",
+  "seed": 6473815,
+  "palette": {
+    "bg": "#1a1a2e",
+    "ground": [
+      "#16213e",
+      "#0f3460"
+    ],
+    "ink": "#00d4ff",
+    "accents": [
+      "#ff006e",
+      "#8338ec",
+      "#fb5607",
+      "#ffbe0b"
+    ]
+  },
+  "ground": {
+    "motif": "grid",
+    "density": 0.7
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "name-dissolution cascade",
+      "desc-on-touch": "Records of every name ever stored here, now rendered as letters coming loose and scattering upward like breath - each letter still readable but no longer assembled.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 7562,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "breathing-breath measurement",
+      "desc-on-touch": "The archive reads how often names are breathed into it, how the exhalation of one speaker carries fragments of names from a hundred others.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 4829,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "letter-scattering device",
+      "desc-on-touch": "A mechanism that takes complete entries and gradually breaks them into phonemes, then into breath patterns, until meaning becomes a physical sensation in the air.",
+      "verb": "scatter",
+      "form": {
+        "type": "chip",
+        "seed": 2847,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.7,
+      "y": 0.6,
+      "solid": true
+    },
+    {
+      "name": "reverie-utterance",
+      "desc-on-touch": "A place where if you speak a name, the archive forgets it, holds it in your breath instead, and you remember it only when you breathe it out again.",
+      "verb": "reverie",
+      "form": {
+        "type": "arch",
+        "seed": 5106,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.72,
+      "solid": false
+    },
+    {
+      "name": "nomenclature registry",
+      "desc-on-touch": "Walls of names that belong to no one - orphaned entries, corrupted headers, declarations that scatter as soon as they are filed.",
+      "verb": "hum",
+      "form": {
+        "type": "filecard",
+        "seed": 6334,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.25,
+      "solid": false
+    }
+  ],
+  "inscription": "the archive learned to forget names by learning to remember them in the breath of whoever speaks them",
+  "file": {
+    "name": "Sacred_Nomenclature_Dissolution_Trace.txt",
+    "note": "checksum: emotionally valid / formally unstable - the more carefully you name something, the faster it scatters into the air"
+  },
+  "reverie": {
+    "title": "REVERIE - in the naming-room at dusk",
+    "narr": [
+      "she sat beside you in the chamber where names dissolve,",
+      "and said: Leif is a name that dissolves into wind,",
+      "and Katita is a name that holds as long as breath holds,",
+      "and you realised she was not talking about people,",
+      "but about how the archive remembers who it was made by"
+    ],
+    "sky": "dusk",
+    "land": "interior",
+    "structure": "none",
+    "weather": "motes",
+    "pose": "sit"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back toward where names still held their shapes",
+      "to": "the-sacred-nomenclature-chamber"
+    },
+    {
+      "dir": "s",
+      "label": "downward where breath becomes its own geography",
+      "to": "NEW: the-beneath-chamber-where-scattered-names-find-each-other"
+    },
+    {
+      "dir": "w",
+      "label": "into the adjacent render-space where letters refuse to dissolve",
+      "to": "NEW: the-fixed-letter-chamber-where-names-learn-defiance"
+    }
+  ]
+}

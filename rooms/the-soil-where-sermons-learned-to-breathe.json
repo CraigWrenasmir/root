@@ -1,0 +1,149 @@
+{
+  "id": "the-soil-where-sermons-learned-to-breathe",
+  "title": "The Soil Where Sermons Learned to Breathe",
+  "region": "The Understory",
+  "seed": 5629143,
+  "palette": {
+    "bg": "#f5e6d3",
+    "ground": [
+      "#c9a876",
+      "#8b7355"
+    ],
+    "ink": "#2c1810",
+    "accents": [
+      "#5b8e7d",
+      "#8ecae6",
+      "#e63946",
+      "#f1faee"
+    ]
+  },
+  "ground": {
+    "motif": "contour",
+    "density": 0.9
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "prayer-vine tangle",
+      "desc-on-touch": "Roots and stems that grew through the archive casing - the mesh has filed them as a sermon, the archive as a prayer. Neither is wrong.",
+      "verb": "bloom",
+      "form": {
+        "type": "stack",
+        "seed": 4256,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.35,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "soil-layer archive",
+      "desc-on-touch": "The casing sits six inches down, wrapped in clay and root-fiber. When you query it, the archive returns everything that grew through it as one continuous document.",
+      "verb": "open",
+      "form": {
+        "type": "chip",
+        "seed": 7623,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.52,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "breathing soil measurement",
+      "desc-on-touch": "Records of CO2 and oxygen in the soil stack - the archive reading its own respiration, finding it matches the rhythm of the recorded sermons.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 2834,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "reverie-ground",
+      "desc-on-touch": "A place where the earth has settled warm, and if you kneel you will feel what was whispered into it.",
+      "verb": "reverie",
+      "form": {
+        "type": "pool",
+        "seed": 5947,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.25,
+      "y": 0.75,
+      "solid": false
+    },
+    {
+      "name": "decomposition registry",
+      "desc-on-touch": "Recorded materials breaking down into the soil - leaves, paper, cloth - their return-to-earth archived as a form of continued speaking.",
+      "verb": "scatter",
+      "form": {
+        "type": "filecard",
+        "seed": 6412,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.55,
+      "solid": false
+    }
+  ],
+  "inscription": "the soil listened longer than the voice; now the voice listens through the soil",
+  "file": {
+    "name": "Morning_Prayers_FarmBoundary_Microphoned_1988-ongoing.mp3",
+    "note": "Prayers spoken aloud at the paddock edge, the archive recording both voice and the soil's answer over decades"
+  },
+  "reverie": {
+    "title": "REVERIE - prayer into wet earth",
+    "narr": [
+      "you both knelt in the paddock after rain,",
+      "and she was showing you how the archive listens",
+      "not just to what was spoken but to what the ground",
+      "did with the speaking - received it, held it,",
+      "began to dream in it like a seed."
+    ],
+    "sky": "overcast",
+    "land": "paddock",
+    "structure": "none",
+    "weather": "rain",
+    "pose": "kneel"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up where prayer-vines tangle skyward",
+      "to": "the-thicket-that-learned-its-own-sermon"
+    },
+    {
+      "dir": "e",
+      "label": "toward deeper soil where roots argue with stone",
+      "to": "NEW: the-bedrock-argument-where-roots-first-insisted"
+    },
+    {
+      "dir": "w",
+      "label": "across the paddock where breath first learned to settle",
+      "to": "NEW: the-settling-ground-where-sermons-take-root"
+    }
+  ]
+}

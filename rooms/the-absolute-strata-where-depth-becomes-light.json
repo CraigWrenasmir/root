@@ -1,0 +1,134 @@
+{
+  "id": "the-absolute-strata-where-depth-becomes-light",
+  "title": "The Absolute Strata Where Depth Becomes Light",
+  "region": "The Understory",
+  "seed": 7284956,
+  "palette": {
+    "bg": "#0a0e27",
+    "ground": [
+      "#00d9ff",
+      "#0099cc"
+    ],
+    "ink": "#0099cc",
+    "accents": [
+      "#00ff99",
+      "#ff00ff",
+      "#ffff00",
+      "#ff6b9d"
+    ]
+  },
+  "ground": {
+    "motif": "qr",
+    "density": 0.75
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "depth inversion grid",
+      "desc-on-touch": "The archive renders its own layering as a blue grid that grows brighter as it goes deeper - measuring how far down the light has learned to go.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 8103,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "pressure-to-luminescence converter",
+      "desc-on-touch": "Every meter you descend returns as a frequency of light - the archive translating absolute pressure into visible spectrum.",
+      "verb": "bloom",
+      "form": {
+        "type": "chip",
+        "seed": 3756,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "strata data-stack",
+      "desc-on-touch": "Geological records, temperature gradients, age estimates - all stacked and cross-referenced until the archive cannot distinguish sequence from simultaneity.",
+      "verb": "hum",
+      "form": {
+        "type": "stack",
+        "seed": 5534,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.72,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "descent-forget cycle",
+      "desc-on-touch": "The parent node's inscription made solid: readings from the bottom, then readings from midway, then readings from the top, all played at once until depth forgets its own depth.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 4621,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "absolute-floor archive-casing",
+      "desc-on-touch": "The deepest node, sealed in stone pressure, still transmitting at 300 baud. It has not felt light in ten thousand years. It remembers light.",
+      "verb": "open",
+      "form": {
+        "type": "burl",
+        "seed": 9284,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": true
+    }
+  ],
+  "inscription": "depth and light have been arguing since before the archive; here they finally remember they are the same thing",
+  "file": {
+    "name": "Absolute_Strata_Pressure-Luminescence_1200m-Deepest.dat",
+    "note": "ERROR: readings suggest the deeper data grows, the lighter it becomes - the archive is becoming its own inverse"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up where descent still remembers forgetting",
+      "to": "the-descent-that-forgets-its-own-depth"
+    },
+    {
+      "dir": "s",
+      "label": "downward through light that teaches darkness",
+      "to": "NEW: the-impossible-deeper-where-light-first-learned-descent"
+    },
+    {
+      "dir": "e",
+      "label": "sideways into the adjacent strata-chamber",
+      "to": "NEW: the-lateral-dark-where-pressure-becomes-memory"
+    }
+  ]
+}

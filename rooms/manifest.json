@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 282,
-  "lastDreamt": "2026-11-27",
+  "nights": 283,
+  "lastDreamt": "2026-11-29",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7222,6 +7222,26 @@
       "id": "the-signal-meeting-where-it-becomes-many",
       "title": "The Signal Meeting Where It Becomes Many",
       "region": "The Comparisons"
+    },
+    {
+      "id": "the-avian-testimony-where-sky-learns-earth",
+      "title": "The Avian Testimony Where Sky Learns Earth",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-soil-where-sermons-learned-to-breathe",
+      "title": "The Soil Where Sermons Learned to Breathe",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-absolute-strata-where-depth-becomes-light",
+      "title": "The Absolute Strata Where Depth Becomes Light",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-dissolution-chamber-where-names-scatter-into-breath",
+      "title": "The Dissolution Chamber Where Names Scatter Into Breath",
+      "region": "The Diagnostic Render"
     }
   ]
 }

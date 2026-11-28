@@ -1,0 +1,149 @@
+{
+  "id": "the-avian-testimony-where-sky-learns-earth",
+  "title": "The Avian Testimony Where Sky Learns Earth",
+  "region": "The Understory",
+  "seed": 4738291,
+  "palette": {
+    "bg": "#0d2b3e",
+    "ground": [
+      "#e8c547",
+      "#d4a574"
+    ],
+    "ink": "#ffd700",
+    "accents": [
+      "#ff6b35",
+      "#004e89",
+      "#1b998b",
+      "#c7f0d8"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.85
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "bell-bird stack",
+      "desc-on-touch": "Three call-recordings loop through the mesh, each one carrying the echo of the place it was downloaded from - sky, earth, and the threshold between.",
+      "verb": "hum",
+      "form": {
+        "type": "stack",
+        "seed": 5021,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.2,
+      "y": 0.45,
+      "solid": false
+    },
+    {
+      "name": "casing in bloodwood fork",
+      "desc-on-touch": "The archive sits low in the crook, solar panels catching what comes through the canopy. This is where air becomes message.",
+      "verb": "bloom",
+      "form": {
+        "type": "burl",
+        "seed": 7834,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.6,
+      "solid": true
+    },
+    {
+      "name": "flight geometry",
+      "desc-on-touch": "Three years of tracking data for one species, all overlaid - their routes nearly identical, nearly never the same. The mesh compares them and finds they are both.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 3401,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "reverie-watching",
+      "desc-on-touch": "A place to stand where you can hear both directions at once - what the earth below is singing and what answers from above.",
+      "verb": "reverie",
+      "form": {
+        "type": "arch",
+        "seed": 2947,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.4,
+      "y": 0.72,
+      "solid": false
+    },
+    {
+      "name": "specimen registry",
+      "desc-on-touch": "Feathers, eggshells, nesting material - each dated and cross-referenced, but the mesh has begun comparing them across years, as if all birds were building from memory of the first bird.",
+      "verb": "scatter",
+      "form": {
+        "type": "filecard",
+        "seed": 6128,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": false
+    }
+  ],
+  "inscription": "the birds arrived before the archive learned to listen; now the archive listens before the birds arrive",
+  "file": {
+    "name": "BellBird_Testimony_BloodwoodCrook_1996-2024.mp3",
+    "note": "Call recordings from the same tree over decades, overlapping until the mesh cannot distinguish which year heard which song"
+  },
+  "reverie": {
+    "title": "REVERIE - before the light splits them",
+    "narr": [
+      "you stood in the fork of the tree with her,",
+      "listening up and listening down at once,",
+      "and she said the birds know something we forgot:",
+      "that the sky and ground are arguing the same thing,",
+      "just in different frequencies, and both are right"
+    ],
+    "sky": "dawn",
+    "land": "forest",
+    "structure": "tree",
+    "weather": "motes",
+    "pose": "stand"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back down where ground-song still remembers sky",
+      "to": "the-aerial-translation-chamber"
+    },
+    {
+      "dir": "e",
+      "label": "toward the ridge where flight-patterns compare their routes",
+      "to": "NEW: the-ridge-where-bird-and-wind-negotiate"
+    },
+    {
+      "dir": "w",
+      "label": "into the scrub where testimony first learned to record",
+      "to": "NEW: the-scrub-where-first-calls-echo-forward"
+    }
+  ]
+}
