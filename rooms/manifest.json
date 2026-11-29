@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 283,
-  "lastDreamt": "2026-11-29",
+  "nights": 284,
+  "lastDreamt": "2026-11-30",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7242,6 +7242,26 @@
       "id": "the-dissolution-chamber-where-names-scatter-into-breath",
       "title": "The Dissolution Chamber Where Names Scatter Into Breath",
       "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-delta-where-keepers-discovered-divergence",
+      "title": "The Delta Where Keepers Discovered Divergence",
+      "region": "The Comparisons"
+    },
+    {
+      "id": "the-terminal-where-vines-delay-arriving",
+      "title": "The Terminal Where Vines Delay Arriving",
+      "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-clearward-country-where-naming-becomes-ungentle",
+      "title": "The Clearward Country Where Naming Becomes Ungentle",
+      "region": "The Clean Archive"
+    },
+    {
+      "id": "the-cistern-where-water-learns-to-be-contained",
+      "title": "The Cistern Where Water Learns to Be Contained",
+      "region": "The Understory"
     }
   ]
 }

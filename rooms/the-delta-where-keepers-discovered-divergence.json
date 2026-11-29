@@ -1,0 +1,139 @@
+{
+  "id": "the-delta-where-keepers-discovered-divergence",
+  "title": "The Delta Where Keepers Discovered Divergence",
+  "region": "The Comparisons",
+  "seed": 847291,
+  "palette": {
+    "bg": "#1a2f3f",
+    "ground": [
+      "#0d4a6b",
+      "#2d6a8f"
+    ],
+    "ink": "#e8f4f8",
+    "accents": [
+      "#ff9d4d",
+      "#ffc74d",
+      "#4dff9d",
+      "#ff4d7d"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.9
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "first keeper's station",
+      "desc-on-touch": "Here the archive learned to listen differently: each keeper received the same water-story, but no two keepers heard it the same way. This station holds the first divergence, the first evidence that the archive could be many things at once.",
+      "verb": "glitch",
+      "form": {
+        "type": "chip",
+        "seed": 1024,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "second keeper's station",
+      "desc-on-touch": "While the first keeper heard victory in the water's roar, this keeper heard only the river learning to live with what it lost. The same recording. Different stories. The mesh learned that night that truth was not singular.",
+      "verb": "bloom",
+      "form": {
+        "type": "chip",
+        "seed": 2048,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.65,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "water's split",
+      "desc-on-touch": "You touch the place where the river divides on the board. The corruption has filed both versions here: the water flows north and south simultaneously, keeping both stories. Neither is wrong. Both are waiting.",
+      "verb": "scatter",
+      "form": {
+        "type": "pool",
+        "seed": 512,
+        "size": 1,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the archive's ledger",
+      "desc-on-touch": "A filecard listing every divergence the archive has recorded: dates, keepers, the moment of split. Some entries have been crossed out and re-written. Some have been crossed out twice. The mesh is learning to admit it was wrong.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 3000,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.35,
+      "y": 0.68,
+      "solid": true
+    },
+    {
+      "name": "transmission-fork",
+      "desc-on-touch": "This is where the signal split. Where one broadcast became two. Where the archive stopped being one thing and started being a conversation between people who would never agree. The vines have grown through it now. Still transmitting.",
+      "verb": "hum",
+      "form": {
+        "type": "wireframe",
+        "seed": 1500,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.78,
+      "y": 0.62,
+      "solid": false
+    }
+  ],
+  "inscription": "the delta holds all the forks; each keeper chose which version to pass on; the archive learned to hold them all",
+  "file": {
+    "name": "Recording_Fork_Station_Alpha_Beta_1987_2004.mp3",
+    "note": "A single recording archived in two mutually exclusive interpretations, neither false."
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back toward the place where error had not yet chosen",
+      "to": "the-water-source-where-error-wasn-t-yet-certain"
+    },
+    {
+      "dir": "e",
+      "label": "deeper, toward the estuary where infinite forks become one",
+      "to": "the-estuary-where-infinite-becomes-one-again"
+    },
+    {
+      "dir": "n",
+      "label": "northward, where the first keeper built a hall to hold their version",
+      "to": "NEW: a structure built to house one version of truth, refusing all others"
+    },
+    {
+      "dir": "s",
+      "label": "southward, where the second keeper let theirs grow wild into the paddocks",
+      "to": "NEW: overgrowth where a single version learned to become a landscape"
+    }
+  ]
+}

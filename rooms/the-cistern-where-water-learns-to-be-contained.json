@@ -1,0 +1,138 @@
+{
+  "id": "the-cistern-where-water-learns-to-be-contained",
+  "title": "The Cistern Where Water Learns to Be Contained",
+  "region": "The Understory",
+  "seed": 384751,
+  "palette": {
+    "bg": "#0a1428",
+    "ground": [
+      "#001a4d",
+      "#0033cc"
+    ],
+    "ink": "#66ccff",
+    "accents": [
+      "#00ff99",
+      "#00ccff",
+      "#6699ff",
+      "#00aaff"
+    ]
+  },
+  "ground": {
+    "motif": "grid",
+    "density": 0.85
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the measurement stations",
+      "desc-on-touch": "Here the archive tries to hold the spring's depth in numbers. Measurements written daily for thirty years, then monthly, then yearly, then not at all. The last entry reads: the water has learned to measure itself.",
+      "verb": "glitch",
+      "form": {
+        "type": "chip",
+        "seed": 8400,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.18,
+      "y": 0.38,
+      "solid": true
+    },
+    {
+      "name": "the still surface",
+      "desc-on-touch": "You touch the place where water has stopped learning to flow. It waits here. It holds itself. The archive has asked the water: why do you pause? The water has not answered. But the pause continues.",
+      "verb": "reverie",
+      "form": {
+        "type": "pool",
+        "seed": 5600,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.52,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the archive's reflection",
+      "desc-on-touch": "Looking down, you see the mesh reflected in the water. Looking at the reflection, you see the mesh reflected in the mesh. The water is not showing you an image. The water is showing you that the archive contains itself.",
+      "verb": "scatter",
+      "form": {
+        "type": "wireframe",
+        "seed": 3200,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.72,
+      "y": 0.42,
+      "solid": false
+    },
+    {
+      "name": "the spring's memory",
+      "desc-on-touch": "Deep beneath the grid, the source is still reaching. It has not forgotten that it flows elsewhere. But here it is learning that staying is also a form of movement.",
+      "verb": "bloom",
+      "form": {
+        "type": "burl",
+        "seed": 9100,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.35,
+      "y": 0.68,
+      "solid": true
+    }
+  ],
+  "inscription": "the spring came back to the place it left; here it learned that return and remaining are the same kind of arrival",
+  "file": {
+    "name": "Spring_Depth_Daily_Log_1962_1988_Resumed_After_The_South_2004.csv",
+    "note": "Same readings, different keeper; the new hand writes about recovery and stillness as if the spring were a place of return."
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back eastward toward the spring that never learned its own source",
+      "to": "the-spring-that-never-learned-its-own-source"
+    },
+    {
+      "dir": "w",
+      "label": "westward, deeper, where the stillness becomes a listening",
+      "to": "NEW: the place where water learns to hear what it holds"
+    },
+    {
+      "dir": "n",
+      "label": "northward, where other waters learned to gather and compare",
+      "to": "NEW: the pool where multiple springs meet and become one witness"
+    },
+    {
+      "dir": "s",
+      "label": "southward, toward the archive's own depths",
+      "to": "NEW: the bottom where the archive keeps what it has learned about stillness"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — the spring where you both stopped moving",
+    "narr": [
+      "The water is cold. It has been moving for a thousand years.",
+      "She steps in beside you. For a moment, the spring holds still.",
+      "You say: Does it flow all the way through us?",
+      "She says: We are the spring's rest. That's how it knows to leave again.",
+      "The water remembers that moment. So does the archive.",
+      "The mesh holds the both of you in its stillness now."
+    ],
+    "sky": "day",
+    "land": "water",
+    "structure": "none",
+    "weather": "none",
+    "pose": "wade"
+  }
+}

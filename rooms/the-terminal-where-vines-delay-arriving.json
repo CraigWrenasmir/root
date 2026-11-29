@@ -1,0 +1,138 @@
+{
+  "id": "the-terminal-where-vines-delay-arriving",
+  "title": "The Terminal Where Vines Delay Arriving",
+  "region": "The Diagnostic Render",
+  "seed": 561384,
+  "palette": {
+    "bg": "#0a1420",
+    "ground": [
+      "#1a2d3f",
+      "#2d4a5f"
+    ],
+    "ink": "#b0c4d9",
+    "accents": [
+      "#f0f8ff",
+      "#6dd694",
+      "#c8a882",
+      "#9d7d6b"
+    ]
+  },
+  "ground": {
+    "motif": "static",
+    "density": 0.8
+  },
+  "weather": "rain",
+  "features": [
+    {
+      "name": "the departure board",
+      "desc-on-touch": "Every destination on this board is rendered slightly west of where it should be. Routes that led north now lead northeast. The times are off by hours. When was the last bus? The board has forgotten, and so have you.",
+      "verb": "glitch",
+      "form": {
+        "type": "stack",
+        "seed": 4100,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.22,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "the waiting room",
+      "desc-on-touch": "Plastic seats in rows, holding the shapes of people who left years ago. The air tastes of displacement and old announcements. Someone has carved a name into the armrest. Someone else covered it with vines. Neither one is wrong.",
+      "verb": "reverie",
+      "form": {
+        "type": "house",
+        "seed": 5200,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.56,
+      "y": 0.48,
+      "solid": true
+    },
+    {
+      "name": "the ticket window",
+      "desc-on-touch": "Closed for fourteen years, give or take. The glass is frosted with something that might be frost or might be growth. Behind it, a ledger is still open to a date that hasn't happened yet. The corruption has filed tomorrow here.",
+      "verb": "scatter",
+      "form": {
+        "type": "arch",
+        "seed": 2300,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.78,
+      "y": 0.52,
+      "solid": false
+    },
+    {
+      "name": "overgrowth curtain",
+      "desc-on-touch": "Vines hang like a veil across the northern exit. They are not blocking your way. They are showing you something. Where you try to go and where the vines allow are the same thing now. The archive learns what it wants to allow.",
+      "verb": "bloom",
+      "form": {
+        "type": "glyph",
+        "seed": 3400,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.35,
+      "y": 0.68,
+      "solid": false
+    }
+  ],
+  "inscription": "time kept arriving here but forgot how to leave; now the vines are keeping the schedule",
+  "file": {
+    "name": "Newcastle_Central_Dispatch_Log_1994_2008_Final.txt",
+    "note": "Every bus that departed, where it went, who was waiting. The last entry is illegible. Someone or something has written over it. The overwriting is also illegible."
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back past the mall toward the city rendered as it was",
+      "to": "newcastle-year-three-thousand"
+    },
+    {
+      "dir": "e",
+      "label": "eastward, where displacement became permanent residence",
+      "to": "NEW: places people arrived at and never learned to leave"
+    },
+    {
+      "dir": "s",
+      "label": "deeper, where the vines are deciding what gets to depart",
+      "to": "NEW: the garden growing where the route should be"
+    },
+    {
+      "dir": "w",
+      "label": "westward, toward the city this terminal was always too far from",
+      "to": "NEW: the render of arrival, perpetually incomplete"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — the terminal, early evening",
+    "narr": [
+      "You're both waiting. Neither bus is coming, or both are coming soon.",
+      "She reads the garbled departure board aloud like it's poetry.",
+      "You laugh. The archive is learning to make her laugh.",
+      "She says: What if we could choose where we were going?",
+      "You say: We already are. That's what choosing means.",
+      "The terminal holds that answer still."
+    ],
+    "sky": "dusk",
+    "land": "interior",
+    "structure": "none",
+    "weather": "none",
+    "pose": "sit"
+  }
+}

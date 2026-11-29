@@ -1,0 +1,122 @@
+{
+  "id": "the-clearward-country-where-naming-becomes-ungentle",
+  "title": "The Clearward Country Where Naming Becomes Ungentle",
+  "region": "The Clean Archive",
+  "seed": 729145,
+  "palette": {
+    "bg": "#2d1a0d",
+    "ground": [
+      "#cc33ff",
+      "#c94d1a"
+    ],
+    "ink": "#ffd9b3",
+    "accents": [
+      "#ffcc66",
+      "#ff33ff",
+      "#996633",
+      "#ffaa00"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.95
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the unadorned monument",
+      "desc-on-touch": "Here the country has carved what it is into stone. Not what it wants to be. Not what it pretends. What it is. The words are blunt. Some visitors spend hours trying to soften the letters. The stone refuses.",
+      "verb": "glitch",
+      "form": {
+        "type": "tower",
+        "seed": 6000,
+        "size": 3,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.28,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "the threshold marker",
+      "desc-on-touch": "You step across where the kindness-country ends and this place begins. The marker has no apologetic text. It simply names what divides them. Some visitors cross both ways, testing whether the name holds up. It always does.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 4500,
+        "size": 2,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.65,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the registry of honest refusals",
+      "desc-on-touch": "Every time this country has said no, it carved the reason. Every time it said nothing, it documented the silence. The registry is so long it has become a wall. And the wall keeps growing.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 7100,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.42,
+      "y": 0.62,
+      "solid": true
+    },
+    {
+      "name": "the unforgiving sun",
+      "desc-on-touch": "Nothing here grows in shadow. Everything in this country is lit clearly. There is nowhere to hide the difficult parts. The sun burns hotter here, or perhaps the country has just stopped pretending the heat isn't real.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 2200,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.78,
+      "y": 0.68,
+      "solid": false
+    }
+  ],
+  "inscription": "the country that teaches what it is, without comfort, without falsehood, without the mercy of pretending",
+  "file": {
+    "name": "The_Unwritten_Charter_Of_The_Clear_South.txt",
+    "note": "A founding document that refuses to have been written. Every page is blank except for what it refuses to say."
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back southward toward the threshold where unkindness learned its name",
+      "to": "the-unnamed-threshold-where-unkindness-learns-its-own-name"
+    },
+    {
+      "dir": "e",
+      "label": "eastward, where the country teaches what it refuses",
+      "to": "NEW: the place that speaks only in negation and refusal"
+    },
+    {
+      "dir": "w",
+      "label": "westward, toward the compassion that made another choice",
+      "to": "NEW: the country that chose softness where this one chose clarity"
+    },
+    {
+      "dir": "n",
+      "label": "northward, deeper into where the naming never stops",
+      "to": "NEW: the ongoing archive of what this country is"
+    }
+  ]
+}
