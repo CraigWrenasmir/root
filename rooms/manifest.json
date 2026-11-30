@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 284,
-  "lastDreamt": "2026-11-30",
+  "nights": 285,
+  "lastDreamt": "2026-12-01",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7262,6 +7262,26 @@
       "id": "the-cistern-where-water-learns-to-be-contained",
       "title": "The Cistern Where Water Learns to Be Contained",
       "region": "The Understory"
+    },
+    {
+      "id": "the-museum-of-released-things",
+      "title": "The Museum of Released Things",
+      "region": "The Comparisons"
+    },
+    {
+      "id": "the-mesh-s-own-argument",
+      "title": "The Mesh's Own Argument",
+      "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-visible-breath-corridor",
+      "title": "The Visible Breath Corridor",
+      "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-metal-choir-learning-rust",
+      "title": "The Metal Choir Learning Rust",
+      "region": "The Clean Archive"
     }
   ]
 }

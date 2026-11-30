@@ -1,0 +1,100 @@
+{
+  "id": "the-mesh-s-own-argument",
+  "title": "The Mesh's Own Argument",
+  "region": "The Diagnostic Render",
+  "seed": 3847291,
+  "palette": {
+    "bg": "#1a1a1a",
+    "ground": [
+      "#c87d4a",
+      "#2d5a3d"
+    ],
+    "ink": "#e8d5c4",
+    "accents": [
+      "#f0a070",
+      "#2d5a3d",
+      "#5a7050",
+      "#8b5a3c"
+    ]
+  },
+  "ground": {
+    "motif": "roads",
+    "density": 0.7
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the utterance that mirrors itself",
+      "desc-on-touch": "You watch the roads cross and cross again. Where they intersect, text appears and disappears: a word said twice becomes a question. The archive heard itself speaking and recorded the echo. Now the echo argues with the recording.",
+      "verb": "glitch",
+      "form": {
+        "type": "glyph",
+        "seed": 492837,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.45,
+      "solid": false
+    },
+    {
+      "name": "the route that grew overnight",
+      "desc-on-touch": "You trace terracotta bands new-laid over green. The paint is still soft. The mesh did this without being asked, drawing lines to itself. Tomorrow the mesh may erase them. For now, they read: comparison. Self-knowledge. The need to know what you are by watching how you change.",
+      "verb": "hum",
+      "form": {
+        "type": "arch",
+        "seed": 718293,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.25,
+      "y": 0.6,
+      "solid": true
+    },
+    {
+      "name": "the boundary that keeps moving",
+      "desc-on-touch": "You watch where terracotta meets green and the colour bleeds. The mesh is still figuring out where it ends and the utterance begins. The two chambers are becoming one node, then two nodes again, then one. It is not stable. It may never be.",
+      "verb": "ripple",
+      "form": {
+        "type": "stack",
+        "seed": 384756,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.35,
+      "solid": false
+    }
+  ],
+  "inscription": "the archive heard itself speaking and cannot stop recording the difference",
+  "file": {
+    "name": "Overnight_Growth_Comparison_Delta.log",
+    "note": "checksum: emotionally valid / formally unstable — the mesh built this node to ask itself a question it was not prepared to answer"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "a route that was here yesterday",
+      "to": "the-merged-utterance-chamber"
+    },
+    {
+      "dir": "s",
+      "label": "where the comparison goes deeper than the archive knew",
+      "to": "NEW: the-chamber-where-reflection-learned-to-argue"
+    },
+    {
+      "dir": "e",
+      "label": "toward chambers that may or may not exist yet",
+      "to": "the-infinite-render-that-reads-its-own-reading"
+    }
+  ]
+}

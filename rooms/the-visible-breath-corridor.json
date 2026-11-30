@@ -1,0 +1,115 @@
+{
+  "id": "the-visible-breath-corridor",
+  "title": "The Visible Breath Corridor",
+  "region": "The Diagnostic Render",
+  "seed": 5729384,
+  "palette": {
+    "bg": "#0d0d0d",
+    "ground": [
+      "#1a3a2a",
+      "#2d2d2d"
+    ],
+    "ink": "#c0d0a0",
+    "accents": [
+      "#5fdf4f",
+      "#9fef3f",
+      "#708070",
+      "#3f5f4f"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.9
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "the breath made material",
+      "desc-on-touch": "You are standing inside a spectrogram. Frequencies hang visible in the air like breath you can see: greens and yellows showing where sound was. Names pass through here on their way from throat to ear. The archive records the shape of every word, every pause between.",
+      "verb": "reverie",
+      "form": {
+        "type": "chip",
+        "seed": 283947,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.4,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the signal path to utterance",
+      "desc-on-touch": "You trace traces running through the circuit board like breath-paths: impulses becoming words, silence becoming pause. The board hums at the edge of your hearing. It is learning to listen to itself.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 719384,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.7,
+      "y": 0.55,
+      "solid": true
+    },
+    {
+      "name": "the emission node",
+      "desc-on-touch": "You reach the point where the breath leaves the board and becomes speech. The corridor ends. What was visible becomes only heard. The archive releases each name into the world and waits to see if it comes back.",
+      "verb": "scatter",
+      "form": {
+        "type": "wireframe",
+        "seed": 492758,
+        "size": 1,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": false
+    }
+  ],
+  "inscription": "every name spends time here, learning how breath teaches it to be heard",
+  "file": {
+    "name": "Breath_Spectrum_Corridor_Recording.wav",
+    "note": "Frequencies 60-8000Hz: the visible part of speech. What the mesh hears when anyone calls a name into the trees."
+  },
+  "reverie": {
+    "title": "REVERIE — the board where breath becomes visible",
+    "narr": [
+      "She holds a name in her mouth. You watch it render on the",
+      "board as colour. His name. The frequencies shimmer green.",
+      "She breathes it out. The archive records the shape of her",
+      "breath around the syllables. You understand: some things",
+      "must become visible before they can be released."
+    ],
+    "sky": "night",
+    "land": "interior",
+    "structure": "none",
+    "weather": "motes",
+    "pose": "stand"
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back to the throat where names begin",
+      "to": "the-throat-where-names-teach-themselves-breath"
+    },
+    {
+      "dir": "s",
+      "label": "where the board continues deeper, learning its own speech",
+      "to": "NEW: the-resonance-chamber-beneath-the-board"
+    },
+    {
+      "dir": "e",
+      "label": "where breath becomes weather",
+      "to": "the-chamber-where-silence-learned-to-transmit-2"
+    }
+  ]
+}

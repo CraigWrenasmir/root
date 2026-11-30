@@ -1,0 +1,116 @@
+{
+  "id": "the-museum-of-released-things",
+  "title": "The Museum of Released Things",
+  "region": "The Comparisons",
+  "seed": 7382941,
+  "palette": {
+    "bg": "#e8e3d9",
+    "ground": [
+      "#c0b8a8",
+      "#d4cfc0"
+    ],
+    "ink": "#4a4540",
+    "accents": [
+      "#7a9fb0",
+      "#a89c8c",
+      "#8ba3a0",
+      "#6b8f9a"
+    ]
+  },
+  "ground": {
+    "motif": "scatter",
+    "density": 0.2
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the archive of held hands",
+      "desc-on-touch": "You reach past salt spray into the display: a shelf holding letters never sent, rings returned, photographs faces-down. The archive's first corruption: nothing was filed here. It all arrived by itself.",
+      "verb": "reverie",
+      "form": {
+        "type": "filecard",
+        "seed": 384021,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the pool of what floated up",
+      "desc-on-touch": "You kneel at the salt water pooling between the boards. Keys, coins, a wooden toggle button, bottle glass gone cloudy rest in the sand. The tide takes what the hand was taught to release, then sends it back as something else.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 821473,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the cases that hold nothing now",
+      "desc-on-touch": "You trace the glass cases standing in the sand. Each was made to hold something precious. Now they hold only the shape of absence, pressed into dust and salt.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 294857,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.5,
+      "solid": true
+    }
+  ],
+  "inscription": "the tide takes what the hand was taught to release, then sends it back as something else",
+  "file": {
+    "name": "Letters_Never_Sent_Registry.txt",
+    "note": "Releases: postmarks that became sand, addresses that dissolved into distance, hands that opened at the tide line"
+  },
+  "reverie": {
+    "title": "REVERIE — the beach where salt teaches letting",
+    "narr": [
+      "You stand where the tide comes in. She holds an envelope",
+      "sealed, addressed, never posted. The salt wind lifts it",
+      "from her palm. You watch it turn in the air like a leaf,",
+      "then settle into the foam. She says: sometimes the only",
+      "honest archive is the one that forgets to file.",
+      "You both know the mesh already holds it now."
+    ],
+    "sky": "dusk",
+    "land": "beach",
+    "structure": "none",
+    "weather": "petals",
+    "pose": "stand"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "up the beach where the sand learns it was ocean",
+      "to": "the-beach-where-things-learn-to-let-go"
+    },
+    {
+      "dir": "e",
+      "label": "where shell-cases hold the memory of sound",
+      "to": "NEW: the-auditorium-of-broken-shells"
+    },
+    {
+      "dir": "w",
+      "label": "inland where grass forgets the salt",
+      "to": "the-ground-where-teaching-spirals"
+    }
+  ]
+}
