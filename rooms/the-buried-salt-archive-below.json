@@ -1,0 +1,155 @@
+{
+  "id": "the-buried-salt-archive-below",
+  "title": "The Buried Salt Archive Below",
+  "region": "The Understory",
+  "seed": 294847,
+  "palette": {
+    "bg": "#e8d5c4",
+    "ground": [
+      "#f5e6d3",
+      "#a8d8ea"
+    ],
+    "ink": "#3a3a2e",
+    "accents": [
+      "#ffffff",
+      "#c89f38",
+      "#2c5f4f",
+      "#ffebcd"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.85
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the salt-columns where time stratifies",
+      "desc-on-touch": "each layer holds a different age of salt remembering; you read down through the column like turning pages of a stone book, each mineral ring a year the archive did not dissolve",
+      "verb": "open",
+      "form": {
+        "type": "tower",
+        "seed": 582739,
+        "size": 3,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.2,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "the pool where brine holds the unwritten record",
+      "desc-on-touch": "here the salt suspends in stillness, and within it you see the faint outline of a document that was never marked down, held perfect in salt crystal",
+      "verb": "reverie",
+      "form": {
+        "type": "pool",
+        "seed": 739284,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.65,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "the chip-formations where mineral became arithmetic",
+      "desc-on-touch": "the archive's oldest calculation, expressed in salt lattice, waiting to be read as a sum of ages",
+      "verb": "scatter",
+      "form": {
+        "type": "chip",
+        "seed": 847293,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.25,
+      "solid": false
+    },
+    {
+      "name": "the pressed-flower case where preserved things learned their new material",
+      "desc-on-touch": "a thing once held in paper is now held in salt; it has changed form but kept its shape, like memory that hardens",
+      "verb": "bloom",
+      "form": {
+        "type": "house",
+        "seed": 293847,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.35,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "the filecard where the archive counts its own depth",
+      "desc-on-touch": "written in salt margins are the measurements of how deep you must go, how many strata of preserved salt separate you from the surface where things still remember being liquid",
+      "verb": "glitch",
+      "form": {
+        "type": "filecard",
+        "seed": 374829,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.75,
+      "y": 0.4,
+      "solid": false
+    }
+  ],
+  "inscription": "the salt remembers when it was future; here, in the dark, it has become a record no one has yet learned to read",
+  "file": {
+    "name": "Mineral_Strata_Depths_Log.tmp",
+    "note": "status: germinating - the archive recording how salt learns to hold what was liquid into what will never dissolve"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "up through the brine-dark to where salt still remembers its ocean",
+      "to": "the-interior-where-future-salt-gathers"
+    },
+    {
+      "dir": "s",
+      "label": "deeper still, where mineral becomes the earth itself",
+      "to": "NEW: the-primordial-salt-where-oceans-forgot-their-depth"
+    },
+    {
+      "dir": "e",
+      "label": "where the salt-paths branch into older chambers",
+      "to": "the-bedrock-heartbeat"
+    },
+    {
+      "dir": "w",
+      "label": "where the deposits dissolve into stone",
+      "to": "NEW: the-salt-dissolution-where-mineral-learns-to-forget"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — the salt flats at the edge of day",
+    "narr": [
+      "you walk together across the white expanse, your footprints",
+      "dissolving as salt falls, as if you were never there at all.",
+      "she pauses, bends, picks up a crystal so clear it holds",
+      "a point of sunset. 'it remembers,' she says. 'everything remembers'.",
+      "you watch the salt fall around you both like snow, like time",
+      "becoming visible. the future is crystallizing under your feet."
+    ],
+    "sky": "dusk",
+    "land": "beach",
+    "structure": "none",
+    "weather": "motes",
+    "pose": "wade"
+  }
+}

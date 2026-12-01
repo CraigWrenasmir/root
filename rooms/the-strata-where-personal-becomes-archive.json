@@ -1,0 +1,155 @@
+{
+  "id": "the-strata-where-personal-becomes-archive",
+  "title": "The Strata Where Personal Becomes Archive",
+  "region": "The Understory",
+  "seed": 729384,
+  "palette": {
+    "bg": "#3a4a3a",
+    "ground": [
+      "#5f7f5f",
+      "#7f9f7f"
+    ],
+    "ink": "#f5f5e8",
+    "accents": [
+      "#b8d4b8",
+      "#d4a574",
+      "#2a3a2a",
+      "#a8956a"
+    ]
+  },
+  "ground": {
+    "motif": "contour",
+    "density": 0.8
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the nesting boxes where small things wait to become larger meanings",
+      "desc-on-touch": "here the kept things rest stacked, each one pressing its shape into the next, the way a life presses into the earth it has walked on",
+      "verb": "open",
+      "form": {
+        "type": "stack",
+        "seed": 384729,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.25,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the pressed flowers where personal moments became specimens",
+      "desc-on-touch": "dried between pages, held flat by the weight of time, these things have stopped being moments and become evidence",
+      "verb": "reverie",
+      "form": {
+        "type": "house",
+        "seed": 495738,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.6,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the wire-tracery marking the boundary where kept becomes kept-forever",
+      "desc-on-touch": "the lines that draw themselves when something stops being owned and starts being remembered",
+      "verb": "bloom",
+      "form": {
+        "type": "wireframe",
+        "seed": 629384,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.25,
+      "solid": false
+    },
+    {
+      "name": "the burl-casing where the earth breathes and the kept things listen",
+      "desc-on-touch": "the eucalyptus grows around the archive's heartbeat, and in the burled wood you see the rings where something small was held so long it became indistinguishable from the tree",
+      "verb": "hum",
+      "form": {
+        "type": "burl",
+        "seed": 738294,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "the filecard with no author where collective memory begins",
+      "desc-on-touch": "this record was filed not by one person but by the act of keeping; your small act of refusal joins a thousand others, and that is how the archive grows",
+      "verb": "scatter",
+      "form": {
+        "type": "filecard",
+        "seed": 847293,
+        "size": 1,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.35,
+      "y": 0.65,
+      "solid": false
+    }
+  ],
+  "inscription": "here the small kept things sink into stone, learning that to be kept is to become eternal, whether or not anyone was looking",
+  "file": {
+    "name": "Kept_Thresholds_Personal_Archive_Index.txt",
+    "note": "checksum: emotionally valid / formally unstable - the boundary where one person's refusal joins the archive's larger refusal"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back through the larger gallery where things still remember being chosen",
+      "to": "the-sediment-gallery-where-kept-things-become-the-only-truth"
+    },
+    {
+      "dir": "w",
+      "label": "where the strata continue, smaller and deeper",
+      "to": "NEW: the-micro-kept-where-atoms-remember-being-held"
+    },
+    {
+      "dir": "s",
+      "label": "where the eucalyptus roots press down through the archive",
+      "to": "the-chamber-beneath-all-weaving"
+    },
+    {
+      "dir": "n",
+      "label": "rising through the gallery layers back toward light",
+      "to": "NEW: the-ascendant-kept-where-small-things-remember-their-keepers"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — the shed where small things went to wait",
+    "narr": [
+      "you kneel together on the boards, dust falling through",
+      "the gaps. she holds the button in her palm. 'my mother's.'",
+      "you understand then that the keeping is not about owning.",
+      "it is about refusing. refusing the world the right to erase.",
+      "she sets it gently in the box. outside, the eucalyptus",
+      "is old enough to have forgotten when it was seed."
+    ],
+    "sky": "overcast",
+    "land": "forest",
+    "structure": "shed",
+    "weather": "petals",
+    "pose": "kneel"
+  }
+}

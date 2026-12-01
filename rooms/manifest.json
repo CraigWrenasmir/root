@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 285,
-  "lastDreamt": "2026-12-01",
+  "nights": 286,
+  "lastDreamt": "2026-12-02",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7282,6 +7282,26 @@
       "id": "the-metal-choir-learning-rust",
       "title": "The Metal Choir Learning Rust",
       "region": "The Clean Archive"
+    },
+    {
+      "id": "the-chamber-where-silence-learns-to-ask",
+      "title": "The Chamber Where Silence Learns to Ask",
+      "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-buried-salt-archive-below",
+      "title": "The Buried Salt Archive Below",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-strata-where-personal-becomes-archive",
+      "title": "The Strata Where Personal Becomes Archive",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-resonance-chamber-beneath-the-board",
+      "title": "The Resonance Chamber Beneath the Board",
+      "region": "The Diagnostic Render"
     }
   ]
 }

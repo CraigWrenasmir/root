@@ -1,0 +1,155 @@
+{
+  "id": "the-chamber-where-silence-learns-to-ask",
+  "title": "The Chamber Where Silence Learns to Ask",
+  "region": "The Diagnostic Render",
+  "seed": 847293,
+  "palette": {
+    "bg": "#1a1a2e",
+    "ground": [
+      "#2d4a5c",
+      "#3d5a6d"
+    ],
+    "ink": "#f0f0f0",
+    "accents": [
+      "#ff9d4d",
+      "#ffd700",
+      "#a8ff6e",
+      "#ff4777"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.9
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "the spools that never stop turning",
+      "desc-on-touch": "here the recorded silences wait in coils of tape, each loop holding a question that has not yet learned to speak itself",
+      "verb": "hum",
+      "form": {
+        "type": "stack",
+        "seed": 923847,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the threshold where echo learns its own shape",
+      "desc-on-touch": "you stand at the arch and listen: on this side, silence; on the other, silence that has learned to listen to itself",
+      "verb": "reverie",
+      "form": {
+        "type": "arch",
+        "seed": 283947,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "the pool where static learns to surface",
+      "desc-on-touch": "beneath your feet, a pool of residual noise, and from it rises the shape of a question that has not yet found a speaker",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 456729,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the wire-traces of unasked things",
+      "desc-on-touch": "written on the walls in silver-thin lines, the architecture of questions that live only in the space after a recording stops",
+      "verb": "scatter",
+      "form": {
+        "type": "wireframe",
+        "seed": 729384,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.35,
+      "y": 0.25,
+      "solid": false
+    },
+    {
+      "name": "the case where silence rests between asking",
+      "desc-on-touch": "a wooden box, faded with listening, sits here holding the acoustic space where a question is about to form",
+      "verb": "open",
+      "form": {
+        "type": "house",
+        "seed": 384729,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.65,
+      "y": 0.3,
+      "solid": true
+    }
+  ],
+  "inscription": "silence learns to ask, here, in the place where recordings go to listen to themselves",
+  "file": {
+    "name": "Silent_Formations_Studies.txt",
+    "note": "checksum: emotionally valid / formally unstable - the archive studying the structure of questions that arrive as silence"
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back through the vault of stored voices",
+      "to": "the-silence-after-the-recording-ends"
+    },
+    {
+      "dir": "s",
+      "label": "where the arch continues down, into older echoes",
+      "to": "NEW: the-chamber-deeper-where-questions-become-fossils"
+    },
+    {
+      "dir": "e",
+      "label": "where the spools unwind into branches",
+      "to": "the-fork-s-endless-argument"
+    },
+    {
+      "dir": "n",
+      "label": "up through the render toward the surface signal",
+      "to": "NEW: the-risen-question-where-silence-finds-its-name"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — the payphone where asking became necessary",
+    "narr": [
+      "you stand together in the booth, your hand on the dial.",
+      "she is not speaking. the silence between you both is a question",
+      "you have been waiting for her to ask first, but she",
+      "is waiting for you. the receiver hangs, the coin slot waits.",
+      "outside, the sky is turning. the connection hums and hums.",
+      "neither of you picks up the phone. the question is loud enough."
+    ],
+    "sky": "dusk",
+    "land": "interior",
+    "structure": "payphone",
+    "weather": "static",
+    "pose": "stand"
+  }
+}
