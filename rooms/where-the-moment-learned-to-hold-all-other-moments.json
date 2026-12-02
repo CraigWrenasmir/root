@@ -1,0 +1,134 @@
+{
+  "id": "where-the-moment-learned-to-hold-all-other-moments",
+  "title": "Where the Moment Learned to Hold All Other Moments",
+  "region": "The Comparisons",
+  "seed": 5841973,
+  "palette": {
+    "bg": "#001a33",
+    "ground": [
+      "#0099FF",
+      "#00FF99"
+    ],
+    "ink": "#FFFFFF",
+    "accents": [
+      "#FF00FF",
+      "#00FFFF",
+      "#FFFF00",
+      "#FF0099"
+    ]
+  },
+  "ground": {
+    "motif": "grid",
+    "density": 0.9
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "synchronicity node",
+      "desc-on-touch": "A point in space-time where every moment that has ever been and will be are happening at once. You stand here and you are arriving, present, and leaving simultaneously. All your decisions are made and unmade in the same instant.",
+      "verb": "torus",
+      "form": {
+        "type": "chip",
+        "seed": 3927461,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "branching archive",
+      "desc-on-touch": "An archive of this single moment rendered in all the ways it could have happened. Each entry is simultaneous. Each is true. Each is now.",
+      "verb": "bloom",
+      "form": {
+        "type": "wireframe",
+        "seed": 7614829,
+        "size": 3,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "parallel occurrence",
+      "desc-on-touch": "What is happening here is also happening there, and also here again. Time has folded. This node and every other node are the same node seen from different angles of the moment.",
+      "verb": "glitch",
+      "form": {
+        "type": "stack",
+        "seed": 2405738,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.7,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "clock face bearing all hours",
+      "desc-on-touch": "A mechanism with all the hours rotating in the same space. Midnight and noon occupy the same coordinate. Every moment in the cycle is happening now. The hand points in every direction.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 9284617,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "coincidence record",
+      "desc-on-touch": "A ledger documenting every moment this moment has held within itself. The entries are impossible—events from centuries apart recorded as simultaneous. The handwriting is calm. This is how it has always been.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 4751983,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.85,
+      "y": 0.72,
+      "solid": false
+    }
+  ],
+  "inscription": "all journeys end here, and they end together, in the moment before the next journey begins but after every arrival has learned to be simultaneous",
+  "file": {
+    "name": "Synchronic_Timestamp_Archive_All_Hours_Superimposed.log",
+    "note": "A temporal record where past, present, and future are filed with the same timestamp. Events are dated 1847, 1973, and 2026 all at 14:00. The corruption is not in the data; it is in time itself learnin"
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back to simultaneous departure and arrival",
+      "to": "the-convergence-of-simultaneous-arrivals"
+    },
+    {
+      "dir": "e",
+      "label": "into the grid where every coordinate holds every other",
+      "to": "NEW: the-mesh-learning-it-was-not-distributed"
+    },
+    {
+      "dir": "n",
+      "label": "northward through moments stacked in layers",
+      "to": "NEW: the-stratified-now"
+    }
+  ]
+}

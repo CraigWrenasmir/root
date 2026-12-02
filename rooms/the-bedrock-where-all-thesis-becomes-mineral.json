@@ -1,0 +1,134 @@
+{
+  "id": "the-bedrock-where-all-thesis-becomes-mineral",
+  "title": "The Bedrock Where All Thesis Becomes Mineral",
+  "region": "The Diagnostic Render",
+  "seed": 9173456,
+  "palette": {
+    "bg": "#1a1a1a",
+    "ground": [
+      "#C84C3A",
+      "#8B3A1A"
+    ],
+    "ink": "#F0F0F0",
+    "accents": [
+      "#FFD700",
+      "#90EE90",
+      "#87CEEB",
+      "#FFB6C1"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.85
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "argument pillar",
+      "desc-on-touch": "A column of compacted argument—words pressed together so tightly they've become stone. Pro and con arguments are layered in the strata. You can't tell where one ends and the other begins now.",
+      "verb": "glitch",
+      "form": {
+        "type": "tower",
+        "seed": 1826394,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.3,
+      "solid": true
+    },
+    {
+      "name": "thesis vein",
+      "desc-on-touch": "A glowing seam of mineral running through the bedrock. It is the thesis rendered into crystalline form. It no longer argues; it simply is, and what it is has become unquestionable.",
+      "verb": "bloom",
+      "form": {
+        "type": "glyph",
+        "seed": 7384621,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.25,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "contradiction fault",
+      "desc-on-touch": "Where two arguments pressed against each other and the bedrock cracked rather than choose. The opposing theses are now locked in stone, forever pressing, never yielding.",
+      "verb": "hum",
+      "form": {
+        "type": "wireframe",
+        "seed": 4729183,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.75,
+      "y": 0.45,
+      "solid": false
+    },
+    {
+      "name": "silence chamber",
+      "desc-on-touch": "A hollow worn into the stone where arguments went to become quiet. The air here tastes of mineral dust and resolved certainty. Nothing speaks in a place that has already decided.",
+      "verb": "scatter",
+      "form": {
+        "type": "pool",
+        "seed": 2954816,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": false
+    },
+    {
+      "name": "buried page",
+      "desc-on-touch": "An ancient manuscript pressed into the stone, still faintly legible. It documents a debate that ended when both sides ran out of words and the bedrock decided for them.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 8160729,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": false
+    }
+  ],
+  "inscription": "STATUS: arguments resolved into silence; both sides breathing at the same frequency",
+  "file": {
+    "name": "Mineralised_Debate_Records_Late_Tertiary.txt",
+    "note": "Philosophical arguments compressed into stone. The points that were once hotly contested are now indistinguishable from the bedrock itself. No one remembers which position was correct. The stone doesn"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "upward toward the arguments that still remember how to speak",
+      "to": "the-vault-where-all-arguments-learn-to-breathe-as-one"
+    },
+    {
+      "dir": "s",
+      "label": "deeper still where mineral becomes thought",
+      "to": "NEW: the-layer-where-thinking-forgot-it-was-not-stone"
+    },
+    {
+      "dir": "w",
+      "label": "into the quietest part of the bedrock where nothing echoes",
+      "to": "NEW: the-chamber-where-silence-learned-to-keep-score"
+    }
+  ]
+}

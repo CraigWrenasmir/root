@@ -1,0 +1,156 @@
+{
+  "id": "the-settlement-that-spiraled-inward-until-it-forgot-the-diff",
+  "title": "The Settlement That Spiraled Inward Until It Forgot the Difference",
+  "region": "The Comparisons",
+  "seed": 7429384,
+  "palette": {
+    "bg": "#0099FF",
+    "ground": [
+      "#B8860B",
+      "#D2B48C"
+    ],
+    "ink": "#1a1a1a",
+    "accents": [
+      "#8B4513",
+      "#CD853F",
+      "#DAA520",
+      "#F0E68C"
+    ]
+  },
+  "ground": {
+    "motif": "roads",
+    "density": 0.7
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "centre spiral",
+      "desc-on-touch": "You find the settlement's heart, where every road curves back to meet itself. The ground here is worn smooth by repeated footsteps, all heading the same direction, arriving at the place they left.",
+      "verb": "torus",
+      "form": {
+        "type": "glyph",
+        "seed": 2847101,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "returning marker",
+      "desc-on-touch": "An old post with many names carved into it. Each name spirals deeper, newer cuts overlaying older cuts. Arrivals and departures are written in the same wood.",
+      "verb": "glitch",
+      "form": {
+        "type": "tower",
+        "seed": 1593872,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.3,
+      "solid": true
+    },
+    {
+      "name": "loop gathering",
+      "desc-on-touch": "A circular clearing where structures repeat endlessly around you. Each building is the place you just left, rendered slightly different. You have been here before you arrived.",
+      "verb": "ripple",
+      "form": {
+        "type": "arch",
+        "seed": 4716293,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.7,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "perimeter fence",
+      "desc-on-touch": "A fence that circles the settlement, but following its perimeter, you end up at the centre. The boundary has learned to contain arrival, not departure.",
+      "verb": "scatter",
+      "form": {
+        "type": "wireframe",
+        "seed": 3821765,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "dust track",
+      "desc-on-touch": "A single worn path, spiralling inward. Dust rises from it in the breeze. Something has walked this route many times. Something keeps returning here and calling it new.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 5629847,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.85,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "records stacked",
+      "desc-on-touch": "Settlement ledgers arranged in a spiral on a table. The first entry and the last entry describe the same day. The handwriting gets slower, more certain, as if repeating something remembered.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 2715943,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "the spiral tightens and arriving becomes indistinguishable from home",
+  "file": {
+    "name": "Settlement_Ledger_1947_to_1953.txt",
+    "note": "Records of arrivals and departures, each indistinguishable from the last. Date fields blur. Handwriting suggests the same person arriving repeatedly, each time forgetting they had arrived before."
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "the spiral loosens and you depart, but only homeward",
+      "to": "the-eternal-return-chamber"
+    },
+    {
+      "dir": "s",
+      "label": "downward where the records keep returning to themselves",
+      "to": "NEW: the-archive-s-own-first-return"
+    },
+    {
+      "dir": "w",
+      "label": "into the paddock where nothing leaves",
+      "to": "NEW: the-grass-that-knows-every-step-it-has-held"
+    },
+    {
+      "dir": "n",
+      "label": "toward a horizon that keeps arriving at the same line",
+      "to": "the-shadow-s-ground"
+    }
+  ]
+}

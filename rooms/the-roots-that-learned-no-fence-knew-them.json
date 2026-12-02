@@ -1,0 +1,156 @@
+{
+  "id": "the-roots-that-learned-no-fence-knew-them",
+  "title": "The Roots That Learned No Fence Knew Them",
+  "region": "The Clean Archive",
+  "seed": 4062915,
+  "palette": {
+    "bg": "#2d5016",
+    "ground": [
+      "#6B8E23",
+      "#8FBC8F"
+    ],
+    "ink": "#E8E8E8",
+    "accents": [
+      "#A9A9A9",
+      "#CD853F",
+      "#696969",
+      "#F5F5DC"
+    ]
+  },
+  "ground": {
+    "motif": "contour",
+    "density": 0.7
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "property stone",
+      "desc-on-touch": "A marker stone at a property corner, worn smooth by wind and ignored by roots. The roots have already crossed this boundary. They did not ask permission. Underground, ownership is a fiction the stone still believes in.",
+      "verb": "glitch",
+      "form": {
+        "type": "burl",
+        "seed": 1472593,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.4,
+      "y": 0.3,
+      "solid": true
+    },
+    {
+      "name": "cropped grass",
+      "desc-on-touch": "The paddock here is kept short and neat by the boundary line. But beneath, the roots run wild in directions no fencing follows. Ownership is only skin-deep.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 7390284,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "broken fence post",
+      "desc-on-touch": "A fence post split by a root that grew faster than wood could rot. The post tried to mark a boundary; the root learned the ground was not owned.",
+      "verb": "bloom",
+      "form": {
+        "type": "tower",
+        "seed": 5618472,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "depth chart",
+      "desc-on-touch": "A diagram of soil layers showing where property lines end and roots continue. Each layer down is further from the law. Each layer down is deeper toward the place that learned it was never divided.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 8954671,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "underground river",
+      "desc-on-touch": "Water flowing beneath the paddock, indifferent to surface claims. The roots drink from it without reference to whose land this is. Deeper things do not ask permission.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 2381647,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.85,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "mesh of holding",
+      "desc-on-touch": "Roots woven together beneath the grass, holding the earth together not because they were asked to, but because this is what they do. They hold through indifference to ownership, as simple as breath.",
+      "verb": "hum",
+      "form": {
+        "type": "wireframe",
+        "seed": 6724815,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "the fence learned it was only a line; the roots learned it was no line at all",
+  "file": {
+    "name": "Property_Records_vs_Root_Depth_Survey_1952.txt",
+    "note": "Survey comparing land titles to underground root systems. The roots consistently ignore property boundaries. The surveyor notes with quiet frustration that the deeper you dig, the less ownership matte"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back up to the cropped grass where fences still pretend",
+      "to": "the-fields-before-ownership-learned-to-speak"
+    },
+    {
+      "dir": "s",
+      "label": "downward where roots become history",
+      "to": "NEW: the-stratum-of-unowned-things"
+    },
+    {
+      "dir": "w",
+      "label": "westward into properties that never learned to begin",
+      "to": "NEW: the-paddock-s-amnesia-about-boundaries"
+    },
+    {
+      "dir": "n",
+      "label": "toward the surface where fences still think they mean something",
+      "to": "the-open-shelf-where-memory-becomes-tide"
+    }
+  ]
+}
