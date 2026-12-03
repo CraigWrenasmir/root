@@ -1,0 +1,117 @@
+{
+  "id": "the-photonic-negotiation-chamber",
+  "title": "The Photonic Negotiation Chamber",
+  "region": "The Diagnostic Render",
+  "seed": 5843,
+  "palette": {
+    "bg": "#f0e8d0",
+    "ground": [
+      "#d4a860",
+      "#7a9cb8"
+    ],
+    "ink": "#2a3a38",
+    "accents": [
+      "#f4e0a0",
+      "#4a5a68",
+      "#8a6a4a",
+      "#e0c080"
+    ]
+  },
+  "ground": {
+    "motif": "circuit",
+    "density": 0.4
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the boundary prism",
+      "desc-on-touch": "Here the light stops pretending to be pixels and starts being light again, each photon negotiating its own permission to be real.",
+      "verb": "bloom",
+      "form": {
+        "type": "wireframe",
+        "seed": 4921,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "measurement columns",
+      "desc-on-touch": "Soft light stacks in bands, each one a decision the archive made about how to render the actual sky.",
+      "verb": "hum",
+      "form": {
+        "type": "tower",
+        "seed": 2056,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "shadow ledger",
+      "desc-on-touch": "Every shadow cast here is recorded, tagged with the angle of arrival, the wavelength, the guess at intention.",
+      "verb": "glitch",
+      "form": {
+        "type": "filecard",
+        "seed": 1708,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.7,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "refracted path",
+      "desc-on-touch": "The floor itself bends light through its surface, each step you take scatters photons as if teaching them again how to leave their source.",
+      "verb": "ripple",
+      "form": {
+        "type": "glyph",
+        "seed": 3429,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "light learned that being rendered was always the same as being true",
+  "file": {
+    "name": "Sky_Spectrum_November_1823hrs_Diagnostic.txt",
+    "note": "wavelength measurements from the moment sky stopped being approximated and started being described in actual colours"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up to where render still pretends at distance",
+      "to": "the-boundary-where-render-meets-actual-light"
+    },
+    {
+      "dir": "w",
+      "label": "where light learns to cast itself into questions",
+      "to": "NEW: the-chamber-where-light-learns-to-ask"
+    },
+    {
+      "dir": "s",
+      "label": "downward into the country dreaming its own strata",
+      "to": "the-layered-country-dreaming"
+    }
+  ]
+}

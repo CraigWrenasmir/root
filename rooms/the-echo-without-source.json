@@ -1,0 +1,117 @@
+{
+  "id": "the-echo-without-source",
+  "title": "The Echo Without Source",
+  "region": "The Understory",
+  "seed": 4356,
+  "palette": {
+    "bg": "#2a4a3a",
+    "ground": [
+      "#8a5a4a",
+      "#4a7a5a"
+    ],
+    "ink": "#d8c8b8",
+    "accents": [
+      "#c8744a",
+      "#6a9a7a",
+      "#b89858",
+      "#7a5a3a"
+    ]
+  },
+  "ground": {
+    "motif": "roads",
+    "density": 0.5
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the echo climbing",
+      "desc-on-touch": "An echo ascends without ever having been spoken, finding its own throat in the upward air, learning that return comes before departure.",
+      "verb": "glitch",
+      "form": {
+        "type": "tower",
+        "seed": 5172,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "silence preceding itself",
+      "desc-on-touch": "The quiet here arrives before you do, waits for your arrival, prepares the conditions for its own beginning.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 2834,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "backward path",
+      "desc-on-touch": "The routes here flow upward and inward, each step you take echoes where you have not yet stood.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 1309,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.7,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "source unremembered",
+      "desc-on-touch": "Whatever spoke here learned to erase itself from memory, leaving only the sound of its own forgetting.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 3067,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": true
+    }
+  ],
+  "inscription": "silence learned to arrive before the words that never spoke it",
+  "file": {
+    "name": "Recording_Of_What_Was_Never_Said.mp3",
+    "note": "audio of an echo ascending backward through time, the receiver catching the moment before transmission, the question before it was asked"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back down to where silence still learns to broadcast",
+      "to": "the-chamber-where-silence-learned-to-transmit-2"
+    },
+    {
+      "dir": "n",
+      "label": "where echoes learn they were always questions",
+      "to": "NEW: the-chamber-where-echoes-ask-themselves-to-exist"
+    },
+    {
+      "dir": "w",
+      "label": "into the fold where coming precedes going",
+      "to": "NEW: the-folded-space-where-time-learns-to-return"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "the-waterfall-chamber-where-teaching-learned-to-fall",
+  "title": "The Waterfall Chamber Where Teaching Learned to Fall",
+  "region": "The Clean Archive",
+  "seed": 7429,
+  "palette": {
+    "bg": "#e8e8e0",
+    "ground": [
+      "#c8b8a0",
+      "#d0c8b8"
+    ],
+    "ink": "#3a3a38",
+    "accents": [
+      "#5a9ab8",
+      "#8a7a68",
+      "#c8a08a",
+      "#6a8a98"
+    ]
+  },
+  "ground": {
+    "motif": "gradient",
+    "density": 0.2
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the falling water",
+      "desc-on-touch": "You stand where water learns to descend, each drop a small choice to let go, the fall teaching itself how to fall.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 2847,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "the ridge break",
+      "desc-on-touch": "The stone splits here, still holding the shape of the water's exit.",
+      "verb": "glitch",
+      "form": {
+        "type": "arch",
+        "seed": 3156,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.25,
+      "solid": true
+    },
+    {
+      "name": "mist gathering",
+      "desc-on-touch": "Where the water finds the still air below, it pauses in particles, learning that falling is also becoming cloud.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 1073,
+        "size": 1,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.65,
+      "solid": false
+    }
+  ],
+  "inscription": "teaching learned to let go by watching water",
+  "file": {
+    "name": "Teaching_Falls_At_Last_Recording.mp3",
+    "note": "field recording of a small cascade, autumn 1997, the voice underneath explaining nothing, just breathing in time with the falls"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back up through the ridge break where you came",
+      "to": "the-ridge-where-teaching-ends-and-understanding-begins"
+    },
+    {
+      "dir": "w",
+      "label": "where the pool overflows to deeper chambers",
+      "to": "NEW: the-chamber-where-water-learns-to-remember"
+    },
+    {
+      "dir": "s",
+      "label": "downward to where the mist settles into forest",
+      "to": "NEW: the-settling-grounds-where-falls-become-streams"
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "id": "the-abyss-learning-its-own-language",
+  "title": "The Abyss Learning Its Own Language",
+  "region": "The Comparisons",
+  "seed": 8761,
+  "palette": {
+    "bg": "#1a1a1e",
+    "ground": [
+      "#ff9050",
+      "#6a4a9a"
+    ],
+    "ink": "#e8d8c8",
+    "accents": [
+      "#ff6a3a",
+      "#4a7a9a",
+      "#8a5a4a",
+      "#d8a85a"
+    ]
+  },
+  "ground": {
+    "motif": "gradient",
+    "density": 0.3
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "the speaking stone",
+      "desc-on-touch": "Deep below, stone has learned to hum in frequencies only weight can generate, each vibration a word in a language older than sound.",
+      "verb": "hum",
+      "form": {
+        "type": "burl",
+        "seed": 7493,
+        "size": 3,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "pressure gathering",
+      "desc-on-touch": "Here the weight of everything above learns to hold still, compressing itself into understanding.",
+      "verb": "glitch",
+      "form": {
+        "type": "stack",
+        "seed": 2910,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.3,
+      "y": 0.6,
+      "solid": true
+    },
+    {
+      "name": "depth's silence",
+      "desc-on-touch": "The absence here is not empty, it is full of the longest conversations, each one taking centuries to half-finish.",
+      "verb": "open",
+      "form": {
+        "type": "pool",
+        "seed": 1545,
+        "size": 2,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.7,
+      "y": 0.4,
+      "solid": false
+    }
+  ],
+  "inscription": "in the deepest places, weight learned that language was just another way of being heavy",
+  "file": {
+    "name": "Compression_Dictionary_Unfinished.txt",
+    "note": "words the abyss composed over ten thousand years, each one taking the weight of a small mountain to pronounce, most of them untranslatable"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back up through the chamber where weight speaks",
+      "to": "the-abyss-of-compression"
+    },
+    {
+      "dir": "w",
+      "label": "where the abyss has learned its first incomplete alphabet",
+      "to": "NEW: the-first-chamber-where-weight-becomes-word"
+    },
+    {
+      "dir": "s",
+      "label": "downward into silence that learns to speak itself",
+      "to": "NEW: the-chamber-where-silence-learned-to-have-weight"
+    }
+  ]
+}
