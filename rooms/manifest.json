@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 288,
-  "lastDreamt": "2026-12-04",
+  "nights": 289,
+  "lastDreamt": "2026-12-05",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7342,6 +7342,26 @@
       "id": "the-echo-without-source",
       "title": "The Echo Without Source",
       "region": "The Understory"
+    },
+    {
+      "id": "the-turning-place-where-journeys-learned-to-return",
+      "title": "The Turning Place Where Journeys Learned to Return",
+      "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-estuary-where-memory-tastes-like-salt",
+      "title": "The Estuary Where Memory Tastes Like Salt",
+      "region": "The Comparisons"
+    },
+    {
+      "id": "where-the-tree-learned-it-was-always-two",
+      "title": "Where the Tree Learned It Was Always Two",
+      "region": "The Understory"
+    },
+    {
+      "id": "where-the-dusk-teaches-both-eyes-and-ears-at-once",
+      "title": "Where the Dusk Teaches Both Eyes and Ears at Once",
+      "region": "The Diagnostic Render"
     }
   ]
 }

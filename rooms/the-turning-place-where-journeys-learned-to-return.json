@@ -1,0 +1,139 @@
+{
+  "id": "the-turning-place-where-journeys-learned-to-return",
+  "title": "The Turning Place Where Journeys Learned to Return",
+  "region": "The Diagnostic Render",
+  "seed": 847562,
+  "palette": {
+    "bg": "#0a0a1a",
+    "ground": [
+      "#1a1a3a",
+      "#2a2a4a"
+    ],
+    "ink": "#e8e8ff",
+    "accents": [
+      "#ff3333",
+      "#00ff88",
+      "#ffaa00",
+      "#0088ff"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.95
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the-turning-axis",
+      "desc-on-touch": "Here the roads converge into a spindle. You trace the vector traces that show nothing leaving the same way it arrived.",
+      "verb": "glitch",
+      "form": {
+        "type": "chip",
+        "seed": 123,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "arrival-registers",
+      "desc-on-touch": "Stacked cards recording every approach. You flip one and find your own handwriting inside, dated tomorrow.",
+      "verb": "scatter",
+      "form": {
+        "type": "filecard",
+        "seed": 456,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.2,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "the-reversal-mirror",
+      "desc-on-touch": "A wireframe rectangle hung at an angle. Its surface shows the path behind you reflected as the path ahead.",
+      "verb": "bloom",
+      "form": {
+        "type": "wireframe",
+        "seed": 789,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.75,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the-distance-counter",
+      "desc-on-touch": "A pale glyph ticking downward. The number has been decreasing for longer than it's ever been increasing.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 234,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.35,
+      "y": 0.72,
+      "solid": true
+    },
+    {
+      "name": "the-convergence-pool",
+      "desc-on-touch": "A dark circle where all the traced paths gather and still. Light ripples outward from it in directions that have no names.",
+      "verb": "open",
+      "form": {
+        "type": "pool",
+        "seed": 567,
+        "size": 3,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.6,
+      "y": 0.35,
+      "solid": false
+    }
+  ],
+  "inscription": "every arrival here turns into a departure; both feet mark the same ground",
+  "file": {
+    "name": "LogisticRecords_AllComings_1987-2024.txt",
+    "note": "A ledger of comings and goings at the turning place, but each return is filed before its departure, and the numbers don't add up in ways that make linear sense"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back along the roads that all converge here but never pass",
+      "to": "the-refused-arrival-where-distance-learned-to-say-no"
+    },
+    {
+      "dir": "n",
+      "label": "northward to where repetition becomes ritual",
+      "to": "NEW: the-chamber-where-every-arrival-learns-its-shadow"
+    },
+    {
+      "dir": "w",
+      "label": "into the diagnostic forest where symmetries still refuse symmetry",
+      "to": "NEW: the-grove-where-paths-learned-to-disagree-with-themselves"
+    },
+    {
+      "dir": "s",
+      "label": "downward to the bedrock where all returns go to sleep",
+      "to": "the-bedrock-where-growth-becomes-legend"
+    }
+  ]
+}

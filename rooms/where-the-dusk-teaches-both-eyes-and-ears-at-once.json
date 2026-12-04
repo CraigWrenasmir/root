@@ -1,0 +1,139 @@
+{
+  "id": "where-the-dusk-teaches-both-eyes-and-ears-at-once",
+  "title": "Where the Dusk Teaches Both Eyes and Ears at Once",
+  "region": "The Diagnostic Render",
+  "seed": 621847,
+  "palette": {
+    "bg": "#2a1a3a",
+    "ground": [
+      "#4a3a5a",
+      "#6a5a7a"
+    ],
+    "ink": "#f0d8c0",
+    "accents": [
+      "#ff9944",
+      "#aa44ff",
+      "#44ccff",
+      "#ffdd44"
+    ]
+  },
+  "ground": {
+    "motif": "gradient",
+    "density": 0.5
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "the-day-reader-s-alcove",
+      "desc-on-touch": "A small shed facing west where light still teaches the alphabet. Inside, the books are growing eyes, page by page learning to see.",
+      "verb": "open",
+      "form": {
+        "type": "house",
+        "seed": 441,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.25,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "the-night-listener-s-tower",
+      "desc-on-touch": "A structure rising into dusk where ears form, learning. The air here is thick with frequencies you hadn't yet learned the words for.",
+      "verb": "bloom",
+      "form": {
+        "type": "tower",
+        "seed": 773,
+        "size": 2,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.7,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "the-threshold-mirror",
+      "desc-on-touch": "A wireframe plane hung between the two structures. On one side it reflects the words books don't finish; on the other, it reflects the silence sounds can't quite complete.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 652,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.48,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "the-liminal-pool",
+      "desc-on-touch": "Still water that holds both sky and earth, day and dusk. You cannot tell if you're reading its surface or listening to its depth.",
+      "verb": "scatter",
+      "form": {
+        "type": "pool",
+        "seed": 886,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.68,
+      "solid": false
+    },
+    {
+      "name": "the-dual-script",
+      "desc-on-touch": "A filecard standing at the exact middle of dusk. One edge says what your eyes are learning; the other side holds what your ears become.",
+      "verb": "hum",
+      "form": {
+        "type": "filecard",
+        "seed": 335,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.6,
+      "y": 0.72,
+      "solid": true
+    }
+  ],
+  "inscription": "here reading learns to hear itself; here listening learns to see the words it was never taught",
+  "file": {
+    "name": "DuskMoment_Where_SightAndSoundConverge.tmp",
+    "note": "An unverified temporary file where a person stood still long enough that the difference between reading and listening dissolved, and they couldn't remember which sense had spoken first"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "northward to where reading still happens in complete daylight",
+      "to": "the-threshold-between-day-reading-and-night-listening"
+    },
+    {
+      "dir": "s",
+      "label": "southward to where listening becomes its own form of reading",
+      "to": "NEW: the-dark-chamber-where-hearing-learns-to-read-in-silence"
+    },
+    {
+      "dir": "e",
+      "label": "deeper into the render where senses begin to exchange places",
+      "to": "NEW: the-inversion-chamber-where-eyes-become-ears-and-ears-become-eyes"
+    },
+    {
+      "dir": "w",
+      "label": "back toward day where both senses haven't yet learned to doubt",
+      "to": "the-rendered-certainty-before-it-broke"
+    }
+  ]
+}

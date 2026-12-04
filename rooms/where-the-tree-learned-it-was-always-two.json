@@ -1,0 +1,155 @@
+{
+  "id": "where-the-tree-learned-it-was-always-two",
+  "title": "Where the Tree Learned It Was Always Two",
+  "region": "The Understory",
+  "seed": 734219,
+  "palette": {
+    "bg": "#a89a7a",
+    "ground": [
+      "#c4b494",
+      "#8a7a5a"
+    ],
+    "ink": "#1a1a0a",
+    "accents": [
+      "#3a7a9a",
+      "#1a3a1a",
+      "#c4a010",
+      "#6a4a2a"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.4
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "the-split-burl",
+      "desc-on-touch": "A eucalyptus node cracked down the middle, each half a perfect heartwood. You place your palm in the gap and feel the tree breathing in two directions at once.",
+      "verb": "reverie",
+      "form": {
+        "type": "burl",
+        "seed": 112,
+        "size": 3,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the-root-argument",
+      "desc-on-touch": "Two root systems woven so tight they became one thing, but neither one forgot they were two. The pattern below follows no logic that divided things usually follow.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 334,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.3,
+      "y": 0.68,
+      "solid": false
+    },
+    {
+      "name": "the-shadow-twins",
+      "desc-on-touch": "Two pools of shade beneath a single crown. Light cannot decide which one deserves to be bright, so both stay dim and in conversation.",
+      "verb": "scatter",
+      "form": {
+        "type": "pool",
+        "seed": 556,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.65,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the-duality-script",
+      "desc-on-touch": "A glyph carved by time into the bark, two scripts overlapping: one reading up, one reading down, the same message either way.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 778,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "the-convergence-scar",
+      "desc-on-touch": "Where the two halves learned to live together. The scar tissue glows faintly in dusk; healed, but the memory of breaking still teaches what it means to be whole.",
+      "verb": "bloom",
+      "form": {
+        "type": "stack",
+        "seed": 889,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.8,
+      "y": 0.72,
+      "solid": false
+    }
+  ],
+  "inscription": "here one tree learned it was two; then it learned one was always two; then it stopped counting",
+  "file": {
+    "name": "GrowthRings_Split_TreeSample_Age427_Years.txt",
+    "note": "An analysis of the annual rings showing the tree grew as two entities from its first year, the proof visible in the heartwood long before the split became visible"
+  },
+  "reverie": {
+    "title": "REVERIE — where the tree showed you two hearts",
+    "narr": [
+      "She put her hand in the split the same moment",
+      "you did. Your fingers almost touched in the dark.",
+      "She said: it was always broken. You said: or",
+      "always two. She pulled her hand back slowly,",
+      "as if the tree might close if you startled it.",
+      "One becomes two, she whispered. Then what?"
+    ],
+    "sky": "day",
+    "land": "forest",
+    "structure": "tree",
+    "weather": "none",
+    "pose": "stand"
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back into deeper forest where the splitting began",
+      "to": "the-dual-heartwood"
+    },
+    {
+      "dir": "n",
+      "label": "upward to the canopy where unity is not yet broken",
+      "to": "NEW: the-high-convergence-where-trees-still-believe-they-are-one"
+    },
+    {
+      "dir": "e",
+      "label": "deeper into the understory where multiplication is the only way to grow",
+      "to": "NEW: the-fractal-grove-where-duality-learned-to-make-duality"
+    },
+    {
+      "dir": "s",
+      "label": "to the deeper roots where all trees are already divided",
+      "to": "the-chamber-beneath-all-weaving"
+    }
+  ]
+}
