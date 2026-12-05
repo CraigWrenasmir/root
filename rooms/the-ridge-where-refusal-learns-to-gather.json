@@ -1,0 +1,156 @@
+{
+  "id": "the-ridge-where-refusal-learns-to-gather",
+  "title": "The Ridge Where Refusal Learns to Gather",
+  "region": "The Clean Archive",
+  "seed": 2847561,
+  "palette": {
+    "bg": "#2a2419",
+    "ground": [
+      "#8b4513",
+      "#cd8500"
+    ],
+    "ink": "#e8dcc8",
+    "accents": [
+      "#a0522d",
+      "#daa520",
+      "#556b2f",
+      "#8b7355"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.6
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "weathered post",
+      "desc-on-touch": "You touch the gray wood and splinters fall like years. The post holds nothing now, but held everything once.",
+      "verb": "glitch",
+      "form": {
+        "type": "burl",
+        "seed": 1294847,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "heap of dismissed",
+      "desc-on-touch": "Broken chairs, torn cloth, bent metal. Things the town decided were finished. They've begun to agree.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 5847263,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.55,
+      "solid": true
+    },
+    {
+      "name": "abandoned shed",
+      "desc-on-touch": "A small weatherboard shelter, roof sagging. Inside, the ridge keeps its refusals organized by season.",
+      "verb": "hum",
+      "form": {
+        "type": "house",
+        "seed": 7382946,
+        "size": 1,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.75,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "mirror shard",
+      "desc-on-touch": "Broken glass half-buried in clay. It reflects nothing anymore, but the ridge remembers what it showed.",
+      "verb": "glitch",
+      "form": {
+        "type": "sprite",
+        "seed": 3029481,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "runoff pattern",
+      "desc-on-touch": "Where water pools and thinks. The refusals teach it to gather too, to stay, to become part of the ridge's argument.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 9284756,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.6,
+      "y": 0.7,
+      "solid": false
+    },
+    {
+      "name": "carved refusal",
+      "desc-on-touch": "Deep letters in stone: NO NO NO, worn smooth by fingers. Someone's refusal became patient.",
+      "verb": "open",
+      "form": {
+        "type": "glyph",
+        "seed": 4756293,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.42,
+      "y": 0.25,
+      "solid": true
+    }
+  ],
+  "inscription": "here every refusal gathers and learns it was never alone",
+  "file": {
+    "name": "CastOff_Ridge_1987_Season_Inventory.jpg",
+    "note": "photograph of things the town discarded that autumn; items are still there"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "downslope back to the watershed gathering its refusals",
+      "to": "the-watershed-where-all-refusals-eventually-gather"
+    },
+    {
+      "dir": "w",
+      "label": "further ridge-spine, climbing toward refuse's first cousin",
+      "to": "NEW: the-height-where-only-the-unwanted-see-clearly"
+    },
+    {
+      "dir": "s",
+      "label": "into scrub where refusal becomes root-tongue",
+      "to": "NEW: where-the-discarded-learn-to-speak-to-each-other"
+    },
+    {
+      "dir": "n",
+      "label": "downward into the cleaner side, where acceptance still holds the ridge",
+      "to": "the-beach-where-things-learn-to-let-go"
+    }
+  ]
+}

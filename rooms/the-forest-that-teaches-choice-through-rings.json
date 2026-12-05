@@ -1,0 +1,155 @@
+{
+  "id": "the-forest-that-teaches-choice-through-rings",
+  "title": "The Forest That Teaches Choice Through Rings",
+  "region": "The Understory",
+  "seed": 7493856,
+  "palette": {
+    "bg": "#1a2a1a",
+    "ground": [
+      "#3d6b3d",
+      "#4a3728"
+    ],
+    "ink": "#b8c99a",
+    "accents": [
+      "#8b7355",
+      "#9acd32",
+      "#6b8e23",
+      "#666666"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.35
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "cross-section",
+      "desc-on-touch": "A tree cut to show its rings. You count them like a calendar. Each ring is a year the tree chose to hold.",
+      "verb": "reverie",
+      "form": {
+        "type": "stack",
+        "seed": 2938475,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "reader's calipers",
+      "desc-on-touch": "Measuring tools, worn smooth. Someone has been learning to read what the rings mean. The question is older than any tree here.",
+      "verb": "open",
+      "form": {
+        "type": "chip",
+        "seed": 5748293,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.25,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the fork",
+      "desc-on-touch": "Where one trunk split into two. The tree chose to divide rather than choose a direction. Both branches grew strong.",
+      "verb": "glitch",
+      "form": {
+        "type": "burl",
+        "seed": 8392746,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "drought year",
+      "desc-on-touch": "A thin ring, nearly invisible. The year the tree chose to hold on with almost nothing. The forest did not burn because of choices like this.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 1947385,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.35,
+      "y": 0.25,
+      "solid": false
+    },
+    {
+      "name": "growing-place",
+      "desc-on-touch": "Moss on stone where new saplings root. The forest teaches choice to its own children, one ring at a time.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 6284759,
+        "size": 1,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.6,
+      "y": 0.7,
+      "solid": false
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — the forest's fingertip reading",
+    "narr": [
+      "you kneel with her beside the split trunk, her hand on the bark.",
+      "she traces the rings like a blind reader with stone.",
+      "\"each one is a yes,\" she says. \"the tree says yes to every year.",
+      "not brave. just... committed. choosing again, each layer.\"",
+      "the light is leaving the forest in rings too—concentric,",
+      "each one a choice the day made to end itself the same way."
+    ],
+    "sky": "dusk",
+    "land": "forest",
+    "structure": "tree",
+    "weather": "none",
+    "pose": "kneel"
+  },
+  "inscription": "each ring is a choice the tree has already chosen by the time you read it",
+  "file": {
+    "name": "RingCores_1992_Growth_Analysis_Handwritten.txt",
+    "note": "notes on ring spacing, drought markers, years of standing; some pages note whether rings 'seem to choose rather than merely grow'"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back down to the standing trees choosing again",
+      "to": "the-standing-where-trees-choose-not-to-fall"
+    },
+    {
+      "dir": "w",
+      "label": "deeper forest where choice becomes inheritance",
+      "to": "NEW: the-genealogy-written-in-wood-and-time"
+    },
+    {
+      "dir": "e",
+      "label": "toward the edge where forest-knowledge meets weather",
+      "to": "NEW: the-storm-line-where-rings-become-prophecy"
+    },
+    {
+      "dir": "n",
+      "label": "up to the canopy where choices learn to sing",
+      "to": "the-canopy-listening-place-where-roots-learn-to-sing-togethe"
+    }
+  ]
+}

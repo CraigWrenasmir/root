@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 289,
-  "lastDreamt": "2026-12-05",
+  "nights": 290,
+  "lastDreamt": "2026-12-06",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7362,6 +7362,16 @@
       "id": "where-the-dusk-teaches-both-eyes-and-ears-at-once",
       "title": "Where the Dusk Teaches Both Eyes and Ears at Once",
       "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-ridge-where-refusal-learns-to-gather",
+      "title": "The Ridge Where Refusal Learns to Gather",
+      "region": "The Clean Archive"
+    },
+    {
+      "id": "the-forest-that-teaches-choice-through-rings",
+      "title": "The Forest That Teaches Choice Through Rings",
+      "region": "The Understory"
     }
   ]
 }
