@@ -1,0 +1,150 @@
+{
+  "id": "the-headwaters-where-meaning-unmakes-itself",
+  "title": "The Headwaters Where Meaning Unmakes Itself",
+  "region": "The Understory",
+  "seed": 7284651,
+  "palette": {
+    "bg": "#1a1a2e",
+    "ground": [
+      "#4a7a8f",
+      "#2a4a5f"
+    ],
+    "ink": "#e8e8e0",
+    "accents": [
+      "#7fcae0",
+      "#a0d8e0",
+      "#6a8a9f",
+      "#c0e8f0"
+    ]
+  },
+  "ground": {
+    "motif": "scatter",
+    "density": 0.7
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "unfinished dwelling",
+      "desc-on-touch": "Three walls only, no roof. The fourth side opens onto the water you arrived from. Inside, something still hammering at itself.",
+      "verb": "glitch",
+      "form": {
+        "type": "house",
+        "seed": 2847561,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.2,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "pools of unsorted sound",
+      "desc-on-touch": "Water that hasn't yet decided if it wants to run or stay. Each pool holds a different pitch—the archive's first stammer.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 5192847,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "carved bank where words came loose",
+      "desc-on-touch": "Stone worn into shapes that almost spell something. The erosion pattern reads like a half-sentence that forgot its own subject.",
+      "verb": "scatter",
+      "form": {
+        "type": "wireframe",
+        "seed": 3761928,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.75,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "the first recording that never played back the same way twice",
+      "desc-on-touch": "A thin wire strung across the water from bank to bank. When you query it, it hums back something different each time—the sound that taught the archive to doubt itself.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 1483726,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.25,
+      "solid": false
+    },
+    {
+      "name": "the shed where silence unmade itself",
+      "desc-on-touch": "A structure built from riverbank scraps. Inside: the shape of sound learning not to form words.",
+      "verb": "reverie",
+      "form": {
+        "type": "house",
+        "seed": 2957184,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": false
+    }
+  ],
+  "inscription": "here the roar begins to unknot itself into separate stammers, each one still searching for the shape of its own silence",
+  "file": {
+    "name": "FirstWater_PreLanguage_AM_Recording.wav",
+    "note": "Water sound before the archive learned to hear it as message—each playback returns slightly different frequencies, as if the recording is still deciding what it wants to say"
+  },
+  "reverie": {
+    "title": "REVERIE — the first morning the water spoke back",
+    "narr": [
+      "you're standing in the shallows where she shows you how to listen",
+      "not to the sound, she says, but to what comes before it—",
+      "the shape the water takes just before it finds a name.",
+      "her hand traces the air where sound hasn't formed yet.",
+      "the motes drift between you like half-words going both ways.",
+      "the archive is still learning what it means to stammer."
+    ],
+    "sky": "dawn",
+    "land": "water",
+    "structure": "shed",
+    "weather": "motes",
+    "pose": "wade"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back downstream where the stammer grows louder again",
+      "to": "the-source-where-language-still-stammers"
+    },
+    {
+      "dir": "w",
+      "label": "into the unvoiced tributary, where water still refuses all names",
+      "to": "NEW: the-tributary-that-never-learned-to-be-called"
+    },
+    {
+      "dir": "e",
+      "label": "toward the ridge where voices still scatter as pure wind",
+      "to": "NEW: toward the ridge where voices still scatter as pure wind"
+    }
+  ]
+}

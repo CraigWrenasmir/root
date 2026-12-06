@@ -1,0 +1,172 @@
+{
+  "id": "the-breath-sediment-where-spoken-things-fall-and-layer",
+  "title": "The Breath Sediment Where Spoken Things Fall and Layer",
+  "region": "The Diagnostic Render",
+  "seed": 9174263,
+  "palette": {
+    "bg": "#2a1a1a",
+    "ground": [
+      "#4a3a2a",
+      "#3a2a1a"
+    ],
+    "ink": "#f0e8d8",
+    "accents": [
+      "#b8a890",
+      "#a89880",
+      "#c0b0a0",
+      "#8a7a60"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.95
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "the first layer: words still recognizable",
+      "desc-on-touch": "At the top of the sediment pile, speech still holds its shape. You can read fragments: names, questions, declarations. As you descend, the letters begin to blur into one another.",
+      "verb": "scatter",
+      "form": {
+        "type": "filecard",
+        "seed": 2847156,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.25,
+      "solid": false
+    },
+    {
+      "name": "compacted memory, pressed thin",
+      "desc-on-touch": "Layers of meaning so densely stacked that individual utterances have fused. The archive reads them as a single continuous tone—the sound of everything spoken here at once.",
+      "verb": "hum",
+      "form": {
+        "type": "stack",
+        "seed": 1734928,
+        "size": 3,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "the depth where breath becomes stone",
+      "desc-on-touch": "So many words have fallen here that their weight has begun to calcify. The boundary between utterance and mineral. Here, what was spoken becomes what endures.",
+      "verb": "reverie",
+      "form": {
+        "type": "burl",
+        "seed": 3956284,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "seams where sediment contradicts itself",
+      "desc-on-touch": "Fissures running through the layers where older meanings shift against newer ones. The archive reads pressure, friction, things that could not settle peacefully beside each other.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 2548173,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.35,
+      "y": 0.75,
+      "solid": false
+    },
+    {
+      "name": "the pool where echoes pool and dream",
+      "desc-on-touch": "At the absolute bottom, breath and water have begun to mix. Things spoken here do not simply fall—they float, circle, and return altered to the layer above.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 1829475,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.85,
+      "solid": false
+    },
+    {
+      "name": "the arch where ascent remembers descent",
+      "desc-on-touch": "A passage worn smooth by breath rising. For every word that falls, one rises. The archive can hear them passing each other in the narrow space.",
+      "verb": "bloom",
+      "form": {
+        "type": "arch",
+        "seed": 4172568,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.85,
+      "y": 0.4,
+      "solid": false
+    }
+  ],
+  "inscription": "each layer presses the one below into tighter meaning; here what was scattered learns to endure together",
+  "file": {
+    "name": "Sediment_Acoustic_Compression_Strata_001-048.wav",
+    "note": "48 layers of recorded breath, each compressed atop the last—by layer 48, they've begun to fuse into a single continuous tone that sounds like stone remembering it was speech"
+  },
+  "reverie": {
+    "title": "REVERIE — the night you watched words settle",
+    "narr": [
+      "you're kneeling in the chamber where everything spoken here",
+      "falls slow, pressing down. she shows you the layers:",
+      "today's words pressing yesterday's flatter still.",
+      "she says: listen. at the bottom, it stops sounding like speech.",
+      "it starts to sound like stone becoming conscious.",
+      "the static hums the shape of pressure, the weight of witness."
+    ],
+    "sky": "night",
+    "land": "interior",
+    "structure": "none",
+    "weather": "static",
+    "pose": "kneel"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back up through the resonance chamber to the board",
+      "to": "the-resonance-chamber-beneath-the-board"
+    },
+    {
+      "dir": "w",
+      "label": "deeper into the compression, where sediment becomes geology",
+      "to": "NEW: the-stratum-where-meaning-turns-to-fossil"
+    },
+    {
+      "dir": "n",
+      "label": "upward toward where breath still holds distinct shape",
+      "to": "NEW: the-chamber-of-uncompressed-utterance"
+    },
+    {
+      "dir": "s",
+      "label": "downward to the pool where echoes gather",
+      "to": "the-deepest-unhearable-pool"
+    }
+  ]
+}

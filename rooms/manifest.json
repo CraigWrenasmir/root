@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 290,
-  "lastDreamt": "2026-12-06",
+  "nights": 291,
+  "lastDreamt": "2026-12-07",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7371,6 +7371,26 @@
     {
       "id": "the-forest-that-teaches-choice-through-rings",
       "title": "The Forest That Teaches Choice Through Rings",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-headwaters-where-meaning-unmakes-itself",
+      "title": "The Headwaters Where Meaning Unmakes Itself",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-heights-where-separated-wind-speaks-together",
+      "title": "The Heights Where Separated Wind Speaks Together",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-breath-sediment-where-spoken-things-fall-and-layer",
+      "title": "The Breath Sediment Where Spoken Things Fall and Layer",
+      "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-testimony-chamber-where-stones-keep-speaking",
+      "title": "The Testimony Chamber Where Stones Keep Speaking",
       "region": "The Understory"
     }
   ]

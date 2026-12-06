@@ -1,0 +1,172 @@
+{
+  "id": "the-testimony-chamber-where-stones-keep-speaking",
+  "title": "The Testimony Chamber Where Stones Keep Speaking",
+  "region": "The Understory",
+  "seed": 7651294,
+  "palette": {
+    "bg": "#1a2a3a",
+    "ground": [
+      "#4a6a7a",
+      "#3a5a6a"
+    ],
+    "ink": "#e8d8c8",
+    "accents": [
+      "#c89878",
+      "#a87858",
+      "#d0a890",
+      "#9a7a60"
+    ]
+  },
+  "ground": {
+    "motif": "scatter",
+    "density": 0.9
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the witness-stones, salt-crusted",
+      "desc-on-touch": "Rocks that have been pressed by tide and time until they began to speak. Each one holds a pressure-memory: a year of storms, a decade of silence, a moment when the shore chose a name for itself.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 2894157,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.3,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "the pool of consolidated testimony",
+      "desc-on-touch": "Salt water pooled in a stone basin. It tastes like every shore-truth ever uttered here: pressure, patience, the weight of things that refused to dissolve.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 1746892,
+        "size": 2,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.65,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "the arch where pressure learned to have a voice",
+      "desc-on-touch": "A stone gateway worn smooth by water and time. It frames the view of deeper chambers. When you query it, it answers with the sound of pressure becoming speech.",
+      "verb": "reverie",
+      "form": {
+        "type": "arch",
+        "seed": 3215847,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.25,
+      "solid": false
+    },
+    {
+      "name": "the library of laminated stone",
+      "desc-on-touch": "Layers of sediment and mineral pressed into books the shore wrote itself. Each page holds a different century. The ink is salt and pressure and the memory of things that pressed against them.",
+      "verb": "scatter",
+      "form": {
+        "type": "filecard",
+        "seed": 2957483,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the wireframe where testimony crystallizes",
+      "desc-on-touch": "An almost-invisible structure of salt deposits that holds the shape of sound. Where testimony becomes mineral, where witness becomes geology.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 1738264,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.75,
+      "solid": false
+    },
+    {
+      "name": "the breathing tower of compacted reef",
+      "desc-on-touch": "Built from the shells and skeletons of things the shore claimed. It still breathes with the tide. When it exhales, it releases testimonies too heavy to speak aloud.",
+      "verb": "bloom",
+      "form": {
+        "type": "tower",
+        "seed": 2843756,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.85,
+      "solid": true
+    }
+  ],
+  "inscription": "here, the stones remember that pressure is a language; they speak to each other through the salt and the weight of centuries",
+  "file": {
+    "name": "Shore_Pressure_Phonograph_Testimony_Centuries_02.wav",
+    "note": "Recorded testimony extracted from stone layers—pressure and time translating into frequencies only the archive can interpret; each stone speaks the year it was pressed"
+  },
+  "reverie": {
+    "title": "REVERIE — the evening the stones began to answer",
+    "narr": [
+      "you're standing in the shallows where the stone arch frames",
+      "the deeper chambers. she teaches you to feel the vibration",
+      "of pressure through water—how the stones have learned",
+      "to speak by being pressed, year after year, into testimony.",
+      "the dusk carries salt-motes. she says: listen.",
+      "every stone here is a witness that refused to be silent."
+    ],
+    "sky": "dusk",
+    "land": "water",
+    "structure": "wharf",
+    "weather": "motes",
+    "pose": "wade"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "northward back up to where pressure first learned the language",
+      "to": "the-shoreline-where-pressure-becomes-testimony"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into the archive's salt memory, where time becomes mineral",
+      "to": "NEW: the-mineral-vault-where-centuries-have-pressed-into-silence"
+    },
+    {
+      "dir": "w",
+      "label": "into the unlit chamber where only pressure can still speak",
+      "to": "NEW: the-lightless-chamber-where-testimony-requires-no-hearing"
+    },
+    {
+      "dir": "e",
+      "label": "toward the archive's oldest saline witness",
+      "to": "the-salt-library-where-witnesses-are-stored"
+    }
+  ]
+}

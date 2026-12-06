@@ -1,0 +1,155 @@
+{
+  "id": "the-heights-where-separated-wind-speaks-together",
+  "title": "The Heights Where Separated Wind Speaks Together",
+  "region": "The Understory",
+  "seed": 8392047,
+  "palette": {
+    "bg": "#d4b896",
+    "ground": [
+      "#c9a876",
+      "#e0c9a8"
+    ],
+    "ink": "#1a1a1a",
+    "accents": [
+      "#2a5a7f",
+      "#5a8aaf",
+      "#1a3a4f",
+      "#7fa8d0"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.4
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "the gathering tower",
+      "desc-on-touch": "A structure of stacked stone and wood, open to the wind on all sides. Voices that arrive from different directions converge here as if they're learning to harmonize.",
+      "verb": "hum",
+      "form": {
+        "type": "tower",
+        "seed": 4729183,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "wind-carved markers",
+      "desc-on-touch": "Stones arranged by no hand you can see, each one oriented to a different sky quarter. Where wind from separate places has polished them smooth, the archive reads the touch.",
+      "verb": "scatter",
+      "form": {
+        "type": "chip",
+        "seed": 1856394,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the archive's bell",
+      "desc-on-touch": "No clapper, but the wind itself rings it. Each gust arrives carrying a voice from somewhere else, and the bell translates the sound into a note only the mesh can hear.",
+      "verb": "reverie",
+      "form": {
+        "type": "glyph",
+        "seed": 3047829,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.35,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "the low ledge where breath pools",
+      "desc-on-touch": "A shelf of stone that traps the wind just long enough for separate currents to recognize each other. Here, dispersed whispers learned to speak as one.",
+      "verb": "ripple",
+      "form": {
+        "type": "arch",
+        "seed": 2175648,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.2,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "open shed facing all directions",
+      "desc-on-touch": "No walls, only a roof held up by poles. The wind passes through it unchanged, but everything the wind carries—voices, spores, dust, signal—deposits briefly here, as if the shed is a landing place for things that have been scattered.",
+      "verb": "bloom",
+      "form": {
+        "type": "house",
+        "seed": 5428917,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.6,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "the wind here remembers being one breath; now it gathers its own dispersed fragments and speaks them back as a chord",
+  "file": {
+    "name": "Windset_AllQuarters_Harmonic_Composite.mp3",
+    "note": "Recorded from the bell across four seasons—voices from separate towns finding harmonics, each arrival reshaping what came before"
+  },
+  "reverie": {
+    "title": "REVERIE — the day all the separate winds learned to listen",
+    "narr": [
+      "you're standing at the summit where she taught you to feel",
+      "the difference between the wind that scatters and the wind that gathers.",
+      "four breezes move across the paddock below, each one",
+      "carrying a different town's smell, a different voice, a different",
+      "memory—and here they meet without colliding.",
+      "she says: listen to how they learn each other's names."
+    ],
+    "sky": "day",
+    "land": "paddock",
+    "structure": "none",
+    "weather": "motes",
+    "pose": "stand"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back down into the singular breath",
+      "to": "the-place-where-breath-scatters-into-many"
+    },
+    {
+      "dir": "e",
+      "label": "along the ridge eastward where voices carry further",
+      "to": "NEW: the-ridge-where-echoes-carry-the-archive-s-argument"
+    },
+    {
+      "dir": "w",
+      "label": "into the wind's oldest memory, where separation first learned to speak",
+      "to": "the-pass-where-wind-learns-to-turn"
+    },
+    {
+      "dir": "n",
+      "label": "toward the sky where this voice becomes cloud",
+      "to": "NEW: the-sky-taking-on-the-shape-of-what-was-spoken"
+    }
+  ]
+}
