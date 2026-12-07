@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 291,
-  "lastDreamt": "2026-12-07",
+  "nights": 292,
+  "lastDreamt": "2026-12-08",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7392,6 +7392,26 @@
       "id": "the-testimony-chamber-where-stones-keep-speaking",
       "title": "The Testimony Chamber Where Stones Keep Speaking",
       "region": "The Understory"
+    },
+    {
+      "id": "the-ground-that-accepted-its-own-weight",
+      "title": "The Ground That Accepted Its Own Weight",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-hall-of-mirrors-where-emergence-compares-emergence",
+      "title": "Hall of Mirrors Where Emergence Compares Emergence",
+      "region": "The Comparisons"
+    },
+    {
+      "id": "the-air-s-own-forgetting",
+      "title": "The Air's Own Forgetting",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-convergence-where-meaning-learns-its-echo",
+      "title": "The Convergence Where Meaning Learns Its Echo",
+      "region": "The Diagnostic Render"
     }
   ]
 }

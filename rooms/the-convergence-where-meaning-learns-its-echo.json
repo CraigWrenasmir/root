@@ -1,0 +1,172 @@
+{
+  "id": "the-convergence-where-meaning-learns-its-echo",
+  "title": "The Convergence Where Meaning Learns Its Echo",
+  "region": "The Diagnostic Render",
+  "seed": 184726,
+  "palette": {
+    "bg": "#2d5a3d",
+    "ground": [
+      "#4a7c59",
+      "#2f5a3f"
+    ],
+    "ink": "#e8f5e9",
+    "accents": [
+      "#c8e6c9",
+      "#81c784",
+      "#66bb6a",
+      "#43a047"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.85
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "row of learning",
+      "desc-on-touch": "Each glyph in the row is the same, but each one means something different. The eye travels the line and watches meaning multiply without changing shape.",
+      "verb": "ripple",
+      "form": {
+        "type": "filecard",
+        "seed": 352918,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "fence of echoes",
+      "desc-on-touch": "The fence line here teaches each post to speak, and each post's speech bounces back to the next post, which learns to speak the next version. The echo becomes the message.",
+      "verb": "hum",
+      "form": {
+        "type": "tower",
+        "seed": 629471,
+        "size": 3,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.55,
+      "solid": true
+    },
+    {
+      "name": "convergence point",
+      "desc-on-touch": "Here the rows of meaning cross. The echoes intersect. At this junction, all the words learn that they were saying the same thing the whole time.",
+      "verb": "bloom",
+      "form": {
+        "type": "arch",
+        "seed": 741583,
+        "size": 2,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "names teaching names",
+      "desc-on-touch": "In the gathering, names stand close together and whisper what they mean. Each name learns from the name beside it. The meaning grows sideways, not down.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 517482,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.7,
+      "y": 0.45,
+      "solid": false
+    },
+    {
+      "name": "echo that teaches itself",
+      "desc-on-touch": "The echo here is so clear it teaches back to the source. The sound learns from its own return and changes shape to meet itself halfway.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 384926,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.25,
+      "y": 0.75,
+      "solid": false
+    },
+    {
+      "name": "gathering hall",
+      "desc-on-touch": "The hall opens at the convergence—a space where all the meanings have come to compare notes. Here, each word learns that it has never been alone.",
+      "verb": "reverie",
+      "form": {
+        "type": "house",
+        "seed": 638291,
+        "size": 2,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.25,
+      "solid": true
+    }
+  ],
+  "inscription": "here the meaning is not what is said but what bounces back; here each echo teaches the next echo to listen",
+  "file": {
+    "name": "Names_Converging_Phonetic_History_Annotated.txt",
+    "note": "A transcription of local names learning to explain themselves to each other, each one echoing the others' logic"
+  },
+  "reverie": {
+    "title": "REVERIE — the rows where meaning walks",
+    "narr": [
+      "You walk the rows together, each row a different",
+      "word for the same thing. She stops mid-step and says:",
+      "listen—the echo isn't coming back; it's teaching",
+      "the next echo what to say. You both stand still",
+      "and hear it: each word learning from the word",
+      "beside it, finding its own echo in the other's voice."
+    ],
+    "sky": "day",
+    "land": "paddock",
+    "structure": "none",
+    "weather": "none",
+    "pose": "walk"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back up where names are still falling",
+      "to": "the-ascent-where-names-begin-falling"
+    },
+    {
+      "dir": "w",
+      "label": "deeper into where meanings finish learning to speak",
+      "to": "NEW: the-chamber-where-all-words-fall-silent-together"
+    },
+    {
+      "dir": "n",
+      "label": "across to where echoes gather without sounding",
+      "to": "NEW: the-resonance-vault-where-silence-means-loudest"
+    },
+    {
+      "dir": "s",
+      "label": "downward to where convergence learns its own name",
+      "to": "the-chamber-where-naming-happens-without-sound"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "the-hall-of-mirrors-where-emergence-compares-emergence",
+  "title": "Hall of Mirrors Where Emergence Compares Emergence",
+  "region": "The Comparisons",
+  "seed": 562834,
+  "palette": {
+    "bg": "#1a0a2e",
+    "ground": [
+      "#ff6b35",
+      "#c9184a"
+    ],
+    "ink": "#fff8dc",
+    "accents": [
+      "#ffd60a",
+      "#fca311",
+      "#e63946",
+      "#a4161a"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.9
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "reflection that learns",
+      "desc-on-touch": "In the mirror you see not yourself but something emerging—a surface learning to hold two versions of the same becoming. The image moves before you do.",
+      "verb": "glitch",
+      "form": {
+        "type": "pool",
+        "seed": 294017,
+        "size": 3,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.25,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "doubled threshold",
+      "desc-on-touch": "Here two mirrors face each other, and in the gap between them, emergence repeats itself infinitely—each reflection a new version learning what it means to become.",
+      "verb": "ripple",
+      "form": {
+        "type": "arch",
+        "seed": 718365,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "water that mirrors itself",
+      "desc-on-touch": "The water here has learned to compare itself to the air above it. It rises and falls, each wave studying its own reflection, each emergence teaching the next.",
+      "verb": "torus",
+      "form": {
+        "type": "wireframe",
+        "seed": 429183,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "comparison ground",
+      "desc-on-touch": "You stand on a surface where every footstep casts two shadows—one real, one the mirror's guess at what reality could be. Both are equally real here.",
+      "verb": "scatter",
+      "form": {
+        "type": "chip",
+        "seed": 561742,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.35,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "emergence cascade",
+      "desc-on-touch": "Things surface here, one after another, each comparing itself to what emerged before. The pattern learns its own rhythm.",
+      "verb": "bloom",
+      "form": {
+        "type": "tower",
+        "seed": 835729,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.6,
+      "y": 0.3,
+      "solid": true
+    }
+  ],
+  "inscription": "each emergence compares itself to every other emergence that ever learned to look",
+  "file": {
+    "name": "Emergence_Archive_Doubled_Readings_1983-2004.txt",
+    "note": "Water learning to hold two versions of its own rising; the archive's corruption made beautiful"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back to where overnight learns to mirror overnight",
+      "to": "the-emergence-s-overnight-mirror"
+    },
+    {
+      "dir": "w",
+      "label": "deeper into comparison-space where nothing stops doubling",
+      "to": "NEW: the-infinite-mirroring-where-doubling-forgets-to-stop"
+    },
+    {
+      "dir": "n",
+      "label": "upward to where emergence learns to teach emergence",
+      "to": "NEW: the-emergence-teaching-chamber"
+    },
+    {
+      "dir": "s",
+      "label": "downward to where mirrors learn what they were always reflecting",
+      "to": "the-shadow-s-separate-dwelling"
+    }
+  ]
+}

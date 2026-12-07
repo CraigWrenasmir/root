@@ -1,0 +1,139 @@
+{
+  "id": "the-air-s-own-forgetting",
+  "title": "The Air's Own Forgetting",
+  "region": "The Understory",
+  "seed": 729384,
+  "palette": {
+    "bg": "#0a0e27",
+    "ground": [
+      "#1a2f5a",
+      "#2d4a7f"
+    ],
+    "ink": "#c7d9e8",
+    "accents": [
+      "#e0f0ff",
+      "#a8d8ff",
+      "#7ec8ff",
+      "#5eb3ff"
+    ]
+  },
+  "ground": {
+    "motif": "waves",
+    "density": 0.7
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "mist ascending",
+      "desc-on-touch": "The mist here rises and forgets itself with each meter. By the time it reaches your eyes, it no longer remembers being water. The air has learned to erase.",
+      "verb": "glitch",
+      "form": {
+        "type": "sprite",
+        "seed": 384729,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.4,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "invisible threshold",
+      "desc-on-touch": "Past this point, the mist forgets it was mist. The boundary is marked not by sight but by the sensation of becoming unwitnessed.",
+      "verb": "hum",
+      "form": {
+        "type": "wireframe",
+        "seed": 517293,
+        "size": 3,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "air that blanks itself",
+      "desc-on-touch": "The air here has learned to hold information and immediately forget it. Each breath you take teaches the next breath what not to remember.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 629184,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.25,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "erasure wind",
+      "desc-on-touch": "The wind here does not blow; it unwinds itself, unspeaks itself, teaches the air behind it to have never been there.",
+      "verb": "ripple",
+      "form": {
+        "type": "arch",
+        "seed": 741856,
+        "size": 2,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.7,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "soundless dissolution",
+      "desc-on-touch": "Nothing speaks here because speaking would mean staying. The air teaches silence by example, by learning to speak without words, then forgetting it spoke at all.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 283947,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.55,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "here the air learns that being forgotten and being invisible are not the same thing; both are true; both are unspoken",
+  "file": {
+    "name": "Mist_Ascension_Spectrogram_Where_Signal_Ends.wav",
+    "note": "An audio recording that grows quieter the further you listen; the microphone learning to record its own forgetting"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "downward to where the mist still remembers its name",
+      "to": "the-mist-s-first-word"
+    },
+    {
+      "dir": "n",
+      "label": "higher into where air becomes something else entirely",
+      "to": "NEW: the-altitude-where-air-learns-its-last-name"
+    },
+    {
+      "dir": "e",
+      "label": "across to where forgetting teaches stone how to listen",
+      "to": "NEW: the-stone-s-amnesia-chamber"
+    },
+    {
+      "dir": "w",
+      "label": "into the drift where invisible things gather",
+      "to": "the-scatter-where-pressure-learns-to-drift"
+    }
+  ]
+}
