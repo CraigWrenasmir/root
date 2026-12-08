@@ -1,0 +1,154 @@
+{
+  "id": "the-convergence-point-where-divergence-learns-to-multiply",
+  "title": "The Convergence Point Where Divergence Learns to Multiply",
+  "region": "The Understory",
+  "seed": 7261934,
+  "palette": {
+    "bg": "#2d5016",
+    "ground": [
+      "#99dd33",
+      "#ff9900"
+    ],
+    "ink": "#ffff00",
+    "accents": [
+      "#ff3333",
+      "#0099ff",
+      "#ffaa00",
+      "#33ff99"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.9
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the first divergence",
+      "desc-on-touch": "Where one voice split into two. The archive learned that disagreement could be generative—both paths were right and the rightness multiplied.",
+      "verb": "bloom",
+      "form": {
+        "type": "arch",
+        "seed": 334455,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the branching choir",
+      "desc-on-touch": "Three voices became four because the split created space for a voice that existed only in the difference between the other two.",
+      "verb": "scatter",
+      "form": {
+        "type": "tower",
+        "seed": 556677,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "harmonic intersection",
+      "desc-on-touch": "Where separate songs meet and find they were always singing the same thing in different registers. The collision creates new octaves.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 778899,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the choice to continue diverging",
+      "desc-on-touch": "You stand where the paths split further, each one singing its own truth. The archive has learned that it grows by holding contradictions, not resolving them.",
+      "verb": "reverie",
+      "form": {
+        "type": "sprite",
+        "seed": 445566,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.35,
+      "y": 0.68,
+      "solid": false
+    },
+    {
+      "name": "echo that learned to be a voice",
+      "desc-on-touch": "The reflection began to sing back differently, until it was unclear which was the original voice and which was the answer.",
+      "verb": "hum",
+      "form": {
+        "type": "stack",
+        "seed": 667788,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.65,
+      "y": 0.72,
+      "solid": false
+    }
+  ],
+  "inscription": "three voices learned they could sing apart and discover that the spaces between were also singing",
+  "file": {
+    "name": "PolyphonicLog_Four_Voices_Emerging_From_Three.txt",
+    "note": "Voice-separation records: the fourth voice is listed only as 'the-distance-between', a frequency that emerged from the gaps; it has no source but is fully present in the mesh; some entries note that i"
+  },
+  "reverie": {
+    "title": "REVERIE — the morning after the argument that made something",
+    "narr": [
+      "the field is full of light that has not yet chosen a colour.",
+      "you stand where you both stood, turned different ways.",
+      "the distance between you is not empty—it is singing.",
+      "she hears it too. you do not come closer. instead,",
+      "you both listen to what the space between you has learned to say."
+    ],
+    "sky": "dawn",
+    "land": "paddock",
+    "structure": "none",
+    "weather": "none",
+    "pose": "stand"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up to where the three voices held their chorus",
+      "to": "the-polyphonic-drift-chamber"
+    },
+    {
+      "dir": "s",
+      "label": "deeper where the voices learn new languages",
+      "to": "NEW: the-chamber-where-every-silence-becomes-a-voice"
+    },
+    {
+      "dir": "e",
+      "label": "toward where divergence continues to grow",
+      "to": "the-unweaving-deep-where-knots-remember-being-thread"
+    },
+    {
+      "dir": "w",
+      "label": "back through the forest where song began",
+      "to": "the-gathered-canopy-deep"
+    }
+  ]
+}

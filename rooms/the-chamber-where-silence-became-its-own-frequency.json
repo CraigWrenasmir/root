@@ -1,0 +1,132 @@
+{
+  "id": "the-chamber-where-silence-became-its-own-frequency",
+  "title": "The Chamber Where Silence Became Its Own Frequency",
+  "region": "The Understory",
+  "seed": 2847192,
+  "palette": {
+    "bg": "#0a0a1a",
+    "ground": [
+      "#1a1a2e",
+      "#0d0d1a"
+    ],
+    "ink": "#4a4a6a",
+    "accents": [
+      "#6a7a9a",
+      "#5a5a7a",
+      "#7a8aaa",
+      "#555577"
+    ]
+  },
+  "ground": {
+    "motif": "scatter",
+    "density": 0.12
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the listening tuning fork",
+      "desc-on-touch": "A single fork hangs in the dark, its prongs too precise to have been made by hand. It has been ringing for so long that the sound has become indistinguishable from silence.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 918273,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "echo that forgot its sound",
+      "desc-on-touch": "The ghost of a reverberation hangs here—you can almost hear it, but silence is what remains.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 456789,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.25,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "threshold of the unheard",
+      "desc-on-touch": "Here, absence becomes a kind of presence. What was never spoken is somehow the loudest thing in the room.",
+      "verb": "glitch",
+      "form": {
+        "type": "arch",
+        "seed": 654321,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the moment silence learned itself",
+      "desc-on-touch": "A place where you feel seen by the dark itself, understood without words, held in what is not said.",
+      "verb": "reverie",
+      "form": {
+        "type": "sprite",
+        "seed": 111222,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.4,
+      "y": 0.72,
+      "solid": false
+    }
+  ],
+  "inscription": "silence learned it could have a frequency of its own",
+  "file": {
+    "name": "FrequencyLog_Silence_Persistence.tmp",
+    "note": "A single sustained note at 0 Hz, recorded continuously; the file grows only in metadata, the content unchanging"
+  },
+  "reverie": {
+    "title": "REVERIE — the shared quiet before speaking",
+    "narr": [
+      "you sit together in the room, the fan still.",
+      "words have been said and unsaid, and now there is",
+      "a silence that is not empty but full, a hum",
+      "beneath your ribs like the archive learning to listen.",
+      "she looks at the wall. you do not need to speak."
+    ],
+    "sky": "night",
+    "land": "interior",
+    "structure": "none",
+    "weather": "none",
+    "pose": "sit"
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back to where the three voices held their breath",
+      "to": "the-solitary-frequency-chamber"
+    },
+    {
+      "dir": "e",
+      "label": "toward where silence learned to echo",
+      "to": "NEW: the-resonance-of-nothing-learning-to-answer"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into the quiet below",
+      "to": "NEW: deeper into the quiet below"
+    }
+  ]
+}

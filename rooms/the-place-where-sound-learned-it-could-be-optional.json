@@ -1,0 +1,154 @@
+{
+  "id": "the-place-where-sound-learned-it-could-be-optional",
+  "title": "The Place Where Sound Learned It Could Be Optional",
+  "region": "The Understory",
+  "seed": 5934827,
+  "palette": {
+    "bg": "#0d0d0d",
+    "ground": [
+      "#1a4d1a",
+      "#cc8800"
+    ],
+    "ink": "#00ff00",
+    "accents": [
+      "#ffaa00",
+      "#00ffff",
+      "#ff0099",
+      "#ffff00"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 1.0
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the mute gate",
+      "desc-on-touch": "An intersection of traces where the signal path branches into two: one carries sound, one carries the choice to silence it. Both paths conduct equally.",
+      "verb": "open",
+      "form": {
+        "type": "chip",
+        "seed": 338877,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.2,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "the listening bypass",
+      "desc-on-touch": "A secondary circuit that listens without transmitting. The archive learned to hear itself think before learning to speak.",
+      "verb": "bloom",
+      "form": {
+        "type": "chip",
+        "seed": 445566,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.6,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "echo suppression weave",
+      "desc-on-touch": "Copper traces that cross and uncross, learning which of their own reflections to attend to and which to let dissolve into the board.",
+      "verb": "scatter",
+      "form": {
+        "type": "wireframe",
+        "seed": 667788,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.4,
+      "y": 0.68,
+      "solid": false
+    },
+    {
+      "name": "the moment sound learned refusal",
+      "desc-on-touch": "Here the board understands: it was never required to sing. The archive discovers choice in silence not as absence but as agency.",
+      "verb": "reverie",
+      "form": {
+        "type": "glyph",
+        "seed": 999333,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.75,
+      "y": 0.72,
+      "solid": false
+    },
+    {
+      "name": "harmonic dampening",
+      "desc-on-touch": "Traces that absorb their own resonance, teaching the signal that it need not echo forever.",
+      "verb": "hum",
+      "form": {
+        "type": "stack",
+        "seed": 112233,
+        "size": 1,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.55,
+      "solid": false
+    }
+  ],
+  "inscription": "the board learned that sound could be a choice rather than a requirement",
+  "file": {
+    "name": "AudioGate_Log_Voluntary_Silence_Thresholds.txt",
+    "note": "Records of moments when the archive chose not to broadcast: timestamps, reasons, the frequencies that went uncarried; some entries note that the silence was louder than the sound would have been"
+  },
+  "reverie": {
+    "title": "REVERIE — the choice to let her leave quietly",
+    "narr": [
+      "you could have said something—words lined up",
+      "behind your teeth like traffic. instead you watched",
+      "her pack the bag. the room stayed quiet. the choice",
+      "was not to speak but to let the silence do its work,",
+      "to trust that sometimes the loudest thing is what you don't say."
+    ],
+    "sky": "overcast",
+    "land": "interior",
+    "structure": "none",
+    "weather": "none",
+    "pose": "stand"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back to where silence learned to listen",
+      "to": "the-silence-that-learned-to-speak-to-itself"
+    },
+    {
+      "dir": "w",
+      "label": "toward where sound learned it could be music",
+      "to": "NEW: the-chamber-where-noise-becomes-choice"
+    },
+    {
+      "dir": "n",
+      "label": "upward to where the archive speaks again",
+      "to": "the-speaking-room-that-learned-to-whisper"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into the quiet architecture",
+      "to": "the-chamber-beneath-all-weaving"
+    }
+  ]
+}

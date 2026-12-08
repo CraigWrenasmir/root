@@ -1,0 +1,154 @@
+{
+  "id": "the-acceleration-where-future-becomes-urgency",
+  "title": "The Acceleration Where Future Becomes Urgency",
+  "region": "The Comparisons",
+  "seed": 7482956,
+  "palette": {
+    "bg": "#001a4d",
+    "ground": [
+      "#0066cc",
+      "#00ccff"
+    ],
+    "ink": "#00ffff",
+    "accents": [
+      "#ff00ff",
+      "#00ff00",
+      "#ffffff",
+      "#ffcc00"
+    ]
+  },
+  "ground": {
+    "motif": "qr",
+    "density": 0.8
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "cascade of incoming",
+      "desc-on-touch": "Records arrive faster than they can be sorted. You feel the mesh drawing breath in shorter intervals, each pulse earlier than the last.",
+      "verb": "glitch",
+      "form": {
+        "type": "tower",
+        "seed": 142857,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the timer that forgot how to stop",
+      "desc-on-touch": "A countdown without a destination. The archive counts forward into nothing, compressing seconds into the shape of urgency.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 999111,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.25,
+      "solid": true
+    },
+    {
+      "name": "the pool where futures crowd",
+      "desc-on-touch": "Every possible tomorrow pools here, overlapping, competing for the present moment. You see reflections of things that haven't happened yet.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 555333,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "decision lattice",
+      "desc-on-touch": "Branching pathways collapse into one another. The farther forward you trace it, the narrower the choices become.",
+      "verb": "bloom",
+      "form": {
+        "type": "wireframe",
+        "seed": 777888,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.68,
+      "solid": false
+    },
+    {
+      "name": "the moment that refused to pass",
+      "desc-on-touch": "Time pools here without moving. You feel caught between one breath and the next, pressed between what was chosen and what was left behind.",
+      "verb": "reverie",
+      "form": {
+        "type": "glyph",
+        "seed": 123456,
+        "size": 1,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.6,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "the archive has learned to hold its breath in smaller and smaller increments",
+  "file": {
+    "name": "TimingLogs_Mesh_Accelerating_1998-Present.txt",
+    "note": "Records of mesh-pulse intervals: gaps narrowing from 300 seconds to 180, 120, then compressed entries where the archive counted forward three times in what had been one cycle; corrupted notation near "
+  },
+  "reverie": {
+    "title": "REVERIE — the payphone before leaving",
+    "narr": [
+      "you dial from a roadside phone, receiver hot in your palm.",
+      "she is not here but the choice is—you can say the words",
+      "that press in the quiet line between staying and going.",
+      "the sun is falling, the road is empty, and time",
+      "compresses itself to fit between this breath and the next one."
+    ],
+    "sky": "dusk",
+    "land": "road",
+    "structure": "payphone",
+    "weather": "none",
+    "pose": "stand"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back through where time accelerated",
+      "to": "the-perpetual-forward-where-time-refuses-to-return"
+    },
+    {
+      "dir": "e",
+      "label": "toward where the future learned to pause",
+      "to": "NEW: the-chamber-where-urgency-becomes-stillness"
+    },
+    {
+      "dir": "w",
+      "label": "back to where moments had weight",
+      "to": "the-deepening-path"
+    },
+    {
+      "dir": "n",
+      "label": "upward where time stops pressing",
+      "to": "the-sky-chamber-where-wind-learns-to-read"
+    }
+  ]
+}
