@@ -1,0 +1,134 @@
+{
+  "id": "the-primordial-fork-chamber",
+  "title": "The Primordial Fork Chamber",
+  "region": "The Clean Archive",
+  "seed": 5637842,
+  "palette": {
+    "bg": "#1A1A1A",
+    "ground": [
+      "#4A4A4A",
+      "#8B6F47"
+    ],
+    "ink": "#E0D7C8",
+    "accents": [
+      "#D4A574",
+      "#956633",
+      "#C9A961",
+      "#8B7355"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.3
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the-fork-itself",
+      "desc-on-touch": "A place where the path divides into two paths that have always existed. The fork is not a choice - the choice is sediment that settled here first. You cannot see which direction was taken because both were, and neither.",
+      "verb": "bloom",
+      "form": {
+        "type": "arch",
+        "seed": 1973,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the-shopfront-left",
+      "desc-on-touch": "A small structure stands to the left, its windows dark with something that is not glass. The sign is there but the words have been settled into silence. This was the path that was not taken and therefore remembers everything.",
+      "verb": "glitch",
+      "form": {
+        "type": "house",
+        "seed": 2847,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.25,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "the-shed-right",
+      "desc-on-touch": "A shed appears on the right, its door slightly open. Inside, the same darkness as the shopfront. This path also was not taken, and it too remembers. Both sheds contain the same emptiness.",
+      "verb": "scatter",
+      "form": {
+        "type": "tower",
+        "seed": 3156,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "the-sediment-layers",
+      "desc-on-touch": "Looking down, you can see the strata: each layer is a moment when the fork could have collapsed into one path. It never did. The sediment refuses to be a single story.",
+      "verb": "hum",
+      "form": {
+        "type": "stack",
+        "seed": 2214,
+        "size": 2,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": false
+    },
+    {
+      "name": "the-invisible-third-direction",
+      "desc-on-touch": "There is a third path, perpendicular to both. You cannot see it because it was never sediment. It was never chosen either. It is the path that the fork has not thought to offer.",
+      "verb": "open",
+      "form": {
+        "type": "glyph",
+        "seed": 1902,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.3,
+      "solid": false
+    }
+  ],
+  "inscription": "the first choice learned that refusing to choose was itself a sediment",
+  "file": {
+    "name": "Forks_Primordial_Sediment_Analysis.txt",
+    "note": "every fork that leads to itself; the archive's index of all untaken paths, stored as the absence of their own stories"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "upward to where the sediment still settles",
+      "to": "the-sediment-of-unchosen-paths"
+    },
+    {
+      "dir": "s",
+      "label": "downward where forks learn to become deeper forks",
+      "to": "NEW: the-trifurcation-chamber-deeper-still"
+    },
+    {
+      "dir": "w",
+      "label": "where the left path teaches the right path its own name",
+      "to": "NEW: the-chamber-where-paths-become-their-own-sediment"
+    }
+  ]
+}

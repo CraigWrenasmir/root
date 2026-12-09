@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 293,
-  "lastDreamt": "2026-12-09",
+  "nights": 294,
+  "lastDreamt": "2026-12-10",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7432,6 +7432,26 @@
       "id": "the-convergence-point-where-divergence-learns-to-multiply",
       "title": "The Convergence Point Where Divergence Learns to Multiply",
       "region": "The Understory"
+    },
+    {
+      "id": "the-weightless-country-where-gravity-forgot-to-fall",
+      "title": "The Weightless Country Where Gravity Forgot to Fall",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-kitchen-clock-at-the-fence-line",
+      "title": "The Kitchen Clock at the Fence Line",
+      "region": "The Clean Archive"
+    },
+    {
+      "id": "the-primordial-fork-chamber",
+      "title": "The Primordial Fork Chamber",
+      "region": "The Clean Archive"
+    },
+    {
+      "id": "the-pressure-song-that-does-not-echo",
+      "title": "The Pressure-Song That Does Not Echo",
+      "region": "The Diagnostic Render"
     }
   ]
 }

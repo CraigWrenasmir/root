@@ -1,0 +1,149 @@
+{
+  "id": "the-weightless-country-where-gravity-forgot-to-fall",
+  "title": "The Weightless Country Where Gravity Forgot to Fall",
+  "region": "The Understory",
+  "seed": 7284651,
+  "palette": {
+    "bg": "#4A90E2",
+    "ground": [
+      "#D4A574",
+      "#E8E8E8"
+    ],
+    "ink": "#1A1A1A",
+    "accents": [
+      "#F5E6D3",
+      "#7CB9E8",
+      "#C0C0C0",
+      "#FFE4B5"
+    ]
+  },
+  "ground": {
+    "motif": "scatter",
+    "density": 0.4
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the-sky-beneath-your-feet",
+      "desc-on-touch": "The air below holds your weight as if it never forgot what ground was. When you look down at the scattered earth-tones, they drift as slowly as clouds might.",
+      "verb": "open",
+      "form": {
+        "type": "pool",
+        "seed": 1842,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "the-pale-rod",
+      "desc-on-touch": "An antenna rod floats past at eye height, its bark still holding moisture. The LED behind its loose plate pulses slowly, as if the signal has learned to breathe instead of broadcast.",
+      "verb": "reverie",
+      "form": {
+        "type": "burl",
+        "seed": 2951,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.75,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the-scatter-of-small-stones",
+      "desc-on-touch": "Pebbles hang at different heights, each one catching light that falls upward. They haven't forgotten the ground, but the ground has forgotten them.",
+      "verb": "glitch",
+      "form": {
+        "type": "sprite",
+        "seed": 3074,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.3,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the-held-breath-chamber",
+      "desc-on-touch": "A space of air so still it has become a room. You can almost see the weight of silence gathering at its center.",
+      "verb": "bloom",
+      "form": {
+        "type": "wireframe",
+        "seed": 1456,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "the-line-where-falling-stops",
+      "desc-on-touch": "A pencil-thin mark in the air, running horizontal through everything. It is not a barrier. It is where every falling thing decided it had fallen far enough.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 2847,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "here the air learned that holding weight is the same as being it",
+  "file": {
+    "name": "Flotsam_And_Weightlessness_Late20thCent.mp3",
+    "note": "field recording of the ridge's silence after gravity stopped; occasional creaks of wood remembering downward"
+  },
+  "reverie": {
+    "title": "REVERIE — the air that learned to hold",
+    "narr": [
+      "She reached up to touch the rod as it drifted past,",
+      "and the two of you stood there suspended, knowing that",
+      "nothing was holding anything. The archive had no weight.",
+      "She smiled: weight is memory, she said. The trees remember",
+      "how much they should pull down. Here, they let go."
+    ],
+    "sky": "day",
+    "land": "interior",
+    "structure": "none",
+    "weather": "none",
+    "pose": "stand"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back down toward stone that knows its own weight",
+      "to": "the-ridge-dissolving-into-possibility"
+    },
+    {
+      "dir": "w",
+      "label": "further into air that has learned to dream",
+      "to": "NEW: the-horizon-chamber-where-falling-reverses-direction"
+    },
+    {
+      "dir": "n",
+      "label": "where the last motes of gravity gather to remember",
+      "to": "NEW: the-high-country-where-the-sky-makes-its-own-ground"
+    }
+  ]
+}

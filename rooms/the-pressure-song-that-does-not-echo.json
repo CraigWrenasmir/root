@@ -1,0 +1,134 @@
+{
+  "id": "the-pressure-song-that-does-not-echo",
+  "title": "The Pressure-Song That Does Not Echo",
+  "region": "The Diagnostic Render",
+  "seed": 6219847,
+  "palette": {
+    "bg": "#0A0A0A",
+    "ground": [
+      "#1A3A3A",
+      "#2A5A5A"
+    ],
+    "ink": "#D0E8E8",
+    "accents": [
+      "#4A8A8A",
+      "#2D5555",
+      "#6AAAA0",
+      "#1A6666"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.7
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the-singing-core",
+      "desc-on-touch": "At the center of the board, something resonates without moving. It is a song made of pressure, not of air. When you listen, you feel it in your chest before your ears know it is there.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 1734,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "the-containment-traces",
+      "desc-on-touch": "The board itself holds the song - look at the circuit paths and you can see where the pressure learned to run, never returning. The traces are the song's memory of itself, frozen into copper and silence.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 2541,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "the-weight-made-visible",
+      "desc-on-touch": "Pressure renders itself as colour on the board - gradients of deep teal and slate, the visual weight of sound that chose not to escape. The archive listens in silence. The silence listens back.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 2089,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.25,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the-non-returning-paths",
+      "desc-on-touch": "Every trace on the board leads inward, never out. This is the antithesis of echo - sound that learned to hold its own shape, to be a container for itself instead of a wave reaching for walls.",
+      "verb": "torus",
+      "form": {
+        "type": "stack",
+        "seed": 1856,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": false
+    },
+    {
+      "name": "the-silent-broadcast",
+      "desc-on-touch": "The board is broadcasting something, but the signal never leaves. It transmits pressure downward, deeper into bedrock, where silence learned to listen to itself without the embarrassment of an echo.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 1623,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.25,
+      "solid": false
+    }
+  ],
+  "inscription": "silence learned to hold the shape of song without letting it go",
+  "file": {
+    "name": "Pressure_Spectrogram_NonEchoing_Analysis.wav",
+    "note": "the sound of bedrock depth where pressure becomes its own listener; checksum: the song stayed where it was sung"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back up to where singing still remembers echo",
+      "to": "the-bedrock-song-where-silence-never-returns"
+    },
+    {
+      "dir": "w",
+      "label": "deeper into pressure where sound becomes stone",
+      "to": "NEW: the-stone-that-learned-to-hear-from-inside"
+    },
+    {
+      "dir": "s",
+      "label": "further down where pressure teaches pressure its own name",
+      "to": "NEW: the-core-chamber-where-nothing-escapes-but-everything-sings"
+    }
+  ]
+}

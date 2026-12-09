@@ -1,0 +1,131 @@
+{
+  "id": "the-kitchen-clock-at-the-fence-line",
+  "title": "The Kitchen Clock at the Fence Line",
+  "region": "The Clean Archive",
+  "seed": 4829156,
+  "palette": {
+    "bg": "#E8D4B8",
+    "ground": [
+      "#C9A961",
+      "#F0E8DC"
+    ],
+    "ink": "#2A2A2A",
+    "accents": [
+      "#D97D3E",
+      "#4A6FA5",
+      "#6B4423",
+      "#F5D5B8"
+    ]
+  },
+  "ground": {
+    "motif": "roads",
+    "density": 0.5
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the-palings",
+      "desc-on-touch": "Weathered fence slats, grey and split with age. Through the gaps you can see the neighbour's yard - the same grass, the same slant of light, impossibly close and impossibly far.",
+      "verb": "glitch",
+      "form": {
+        "type": "arch",
+        "seed": 2763,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.7,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the-sync-pulse",
+      "desc-on-touch": "A sound you can almost hear through the fence: tick, tick, tick - the kitchen clock next door, keeping time with the clock inside this yard. They are the same clock, somehow. The pulse is the same.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 1845,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.4,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "the-kitchen-window",
+      "desc-on-touch": "Beyond the fence, a window holds its reflection of the same yard. Inside, someone moves - but when you look, you can see yourself there, also moving, also still.",
+      "verb": "reverie",
+      "form": {
+        "type": "house",
+        "seed": 3092,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "the-line-of-sight",
+      "desc-on-touch": "A direct path through the fence slats to something you cannot name. What you see depends on which eye you close.",
+      "verb": "bloom",
+      "form": {
+        "type": "wireframe",
+        "seed": 2104,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.25,
+      "y": 0.65,
+      "solid": false
+    }
+  ],
+  "inscription": "the fence learned that two yards are only one yard holding its breath",
+  "file": {
+    "name": "Kitchen_Clock_Sync_SyncPulse_Recording.mp3",
+    "note": "sync pulses from both sides of the fence, arriving at the same instant; impossible unless the clock is both clocks, or neither"
+  },
+  "reverie": {
+    "title": "REVERIE — the identical yard on both sides",
+    "narr": [
+      "She stopped at the fence and listened. You could hear it",
+      "too: the clock ticking in both kitchens at once. How is",
+      "that possible? she asked. It isn't, you said. She smiled",
+      "and leaned against the palings. I think they know that too."
+    ],
+    "sky": "day",
+    "land": "suburb",
+    "structure": "none",
+    "weather": "none",
+    "pose": "stand"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back toward the willow where the singing began",
+      "to": "the-willow-in-the-yard"
+    },
+    {
+      "dir": "n",
+      "label": "deeper into the neighbourhood's doubled roads",
+      "to": "NEW: the-street-that-knows-both-directions"
+    },
+    {
+      "dir": "e",
+      "label": "where the fences learn to hold their own reflection",
+      "to": "NEW: the-palings-where-every-gap-is-a-window"
+    }
+  ]
+}
