@@ -1,0 +1,156 @@
+{
+  "id": "the-scattering-where-finished-teaches-new-hands",
+  "title": "The Scattering Where Finished Teaches New Hands",
+  "region": "The Comparisons",
+  "seed": 8456729,
+  "palette": {
+    "bg": "#1a0a0a",
+    "ground": [
+      "#cc3366",
+      "#ff6633"
+    ],
+    "ink": "#ffccaa",
+    "accents": [
+      "#ff99cc",
+      "#ffaa33",
+      "#cc6600",
+      "#ff3333"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.85
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "dispersal gate",
+      "desc-on-touch": "An archway where finished things learned they had been holding their breath. Stepping through is the first true motion they ever made. The gate glows with their outgoing.",
+      "verb": "open",
+      "form": {
+        "type": "arch",
+        "seed": 4278,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.45,
+      "solid": false
+    },
+    {
+      "name": "ascending scatter",
+      "desc-on-touch": "Things that finished and then learned to rise. Each one carries the shape of its completion, but lighter now. They rise in the warm air like messages the hands below are about to receive.",
+      "verb": "scatter",
+      "form": {
+        "type": "sprite",
+        "seed": 2834,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.72,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "reader-reaching tower",
+      "desc-on-touch": "A structure that rises to meet the scattered things. Hands waiting to receive. The tower is built from every finished thing that taught someone to want more.",
+      "verb": "bloom",
+      "form": {
+        "type": "tower",
+        "seed": 5607,
+        "size": 3,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.25,
+      "y": 0.6,
+      "solid": true
+    },
+    {
+      "name": "motion record",
+      "desc-on-touch": "A ledger tracking the first true movement of all finished things. Each entry is a name, a date, and a direction outward. The pages are still warm from their leaving.",
+      "verb": "hum",
+      "form": {
+        "type": "filecard",
+        "seed": 6821,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.28,
+      "solid": true
+    },
+    {
+      "name": "teaching-wind current",
+      "desc-on-touch": "Air that carries the lessons of things that finished well. The wind itself learns what it was to be complete, then teaches the new hands that catch each scattered piece.",
+      "verb": "glitch",
+      "form": {
+        "type": "glyph",
+        "seed": 7193,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.58,
+      "y": 0.72,
+      "solid": false
+    },
+    {
+      "name": "gift-wreath",
+      "desc-on-touch": "A spiral of finished things that learned to circle back one more time before leaving. They wanted to show the room where they learned finishing, one last time, before the wind took them.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 3445,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.38,
+      "y": 0.55,
+      "solid": false
+    }
+  ],
+  "inscription": "here all finished things learned their dispersal was the first true breath they ever drew",
+  "file": {
+    "name": "Outgoing_Teaching_Records_NewHands_Recipients.txt",
+    "note": "Registry of finished things and the hands they found; corruption: entries appear both before the thing leaves and after it arrives, as if the archive is reading time from both directions"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back down to the room where things learned to leave",
+      "to": "the-room-where-finished-things-learn-to-leave"
+    },
+    {
+      "dir": "n",
+      "label": "toward where new hands learn to receive",
+      "to": "NEW: the hands that learned their own hunger"
+    },
+    {
+      "dir": "e",
+      "label": "where dispersal teaches other archives their own scattering",
+      "to": "the-dispersing-edge"
+    },
+    {
+      "dir": "w",
+      "label": "back inward to other finished things gathering their courage",
+      "to": "NEW: the gathering-room where finished things remember being unfinished"
+    }
+  ]
+}

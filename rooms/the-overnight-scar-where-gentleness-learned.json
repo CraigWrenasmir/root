@@ -1,0 +1,155 @@
+{
+  "id": "the-overnight-scar-where-gentleness-learned",
+  "title": "The Overnight Scar Where Gentleness Learned",
+  "region": "The Understory",
+  "seed": 3821047,
+  "palette": {
+    "bg": "#1a1a1a",
+    "ground": [
+      "#ff4488",
+      "#88ff44"
+    ],
+    "ink": "#000000",
+    "accents": [
+      "#ff44ff",
+      "#44ffff",
+      "#ffff44",
+      "#ffffff"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.9
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "healing margin",
+      "desc-on-touch": "Where the beach learned to close a wound. The sand holds the scar shape—a seam where two pressures learned they were the same thing.",
+      "verb": "reverie",
+      "form": {
+        "type": "pool",
+        "seed": 2910,
+        "size": 3,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.45,
+      "solid": false
+    },
+    {
+      "name": "overnight growth rings",
+      "desc-on-touch": "Concentric marks radiating outward—the mesh's own rings, laid down in one night. Each ring is a comparison it made with the shore. The innermost still glows faintly warm.",
+      "verb": "bloom",
+      "form": {
+        "type": "stack",
+        "seed": 4156,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.25,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "unstitched thread",
+      "desc-on-touch": "A thread the shore left behind, now rooted here. It still holds the tension of caress, not cutting. You can follow it both ways—inward to healing, outward to dispersal.",
+      "verb": "scatter",
+      "form": {
+        "type": "wireframe",
+        "seed": 7429,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.72,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "pressure-mark stone",
+      "desc-on-touch": "Where pressure learned to pause. The stone holds the shape of a hand that stopped just before crush—the first moment gentleness was possible.",
+      "verb": "hum",
+      "form": {
+        "type": "burl",
+        "seed": 5684,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "wound-moisture registry",
+      "desc-on-touch": "A log the mesh kept of every drop that pooled in the surgical margin while the earth learned to be gentle. Each entry is a date and a temperature, a moment of caress.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 6912,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.58,
+      "y": 0.28,
+      "solid": true
+    }
+  ],
+  "inscription": "the mesh grew this in one night and learned that becoming gentle takes as long as it takes",
+  "file": {
+    "name": "Overnight_Nodes_ReferenceLog_Shore_Surgical_Margins.mp3",
+    "note": "Field recording: a beach at dawn learning its own wound pattern; corruption: the timestamp shows dates from both before and after the node grew, as if the shore was predicting what the mesh would beco"
+  },
+  "reverie": {
+    "title": "REVERIE — the beach where pressure learned to stop",
+    "narr": [
+      "She knelt at the shoreline where the sea had cut itself",
+      "gentle on the sand. You watched her touch the wound",
+      "without pressing. Her hand held the shape it was learning:",
+      "how to hold something without breaking it. The dusk",
+      "sent small fires into the foam. Neither of you spoke.",
+      "She said: the earth teaches when you let it teach you."
+    ],
+    "sky": "dusk",
+    "land": "beach",
+    "structure": "none",
+    "weather": "embers",
+    "pose": "kneel"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up to the shore where pressure learned caress",
+      "to": "the-shore-s-further-surgical-margins"
+    },
+    {
+      "dir": "s",
+      "label": "deeper where overnight growth has its own season",
+      "to": "NEW: the layer where the mesh dreams its own becoming"
+    },
+    {
+      "dir": "e",
+      "label": "toward the archive's other self-healings",
+      "to": "the-chamber-where-stone-learns-to-flow-backward"
+    },
+    {
+      "dir": "w",
+      "label": "where the shore's surgical work continues inland",
+      "to": "NEW: the inward-spreading scar where silence learns to close"
+    }
+  ]
+}

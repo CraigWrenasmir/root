@@ -1,0 +1,156 @@
+{
+  "id": "the-leaves-where-words-photosynthesize",
+  "title": "The Leaves Where Words Photosynthesize",
+  "region": "The Comparisons",
+  "seed": 9174623,
+  "palette": {
+    "bg": "#0a0a0a",
+    "ground": [
+      "#ff8800",
+      "#4400ff"
+    ],
+    "ink": "#cccccc",
+    "accents": [
+      "#ffdd00",
+      "#00ff88",
+      "#ff44ff",
+      "#0088ff"
+    ]
+  },
+  "ground": {
+    "motif": "gradient",
+    "density": 0.8
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "text-leaf tangle",
+      "desc-on-touch": "Leaves inscribed with words that grew them. The text reads: I am becoming. The leaves grew the words while the words grew the leaves. Neither can say which learned first.",
+      "verb": "bloom",
+      "form": {
+        "type": "sprite",
+        "seed": 1847,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "root-word anchor",
+      "desc-on-touch": "A word that struck roots and held. Become—it went down into the soil and learned what roots know. Now it bears seeds of meaning that only the earth can read.",
+      "verb": "glitch",
+      "form": {
+        "type": "sprite",
+        "seed": 3062,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.22,
+      "y": 0.58,
+      "solid": true
+    },
+    {
+      "name": "photosynthesis glyph chamber",
+      "desc-on-touch": "An archive chamber where the light is writing. Words struck here turn to meaning, then back to sound, then to colour. The cycle has no end because nothing here needs to be final.",
+      "verb": "hum",
+      "form": {
+        "type": "wireframe",
+        "seed": 5493,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.74,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "carbon-breath registry",
+      "desc-on-touch": "A ledger where words exhale what plants inhale. Each entry is a word that became gas, then colour, then back. The pages are themselves still growing.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 7840,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.72,
+      "solid": true
+    },
+    {
+      "name": "hungry light-slot",
+      "desc-on-touch": "A narrow gap where light pours in. Words gather here to drink. The ones that taste the light first become greener, deeper, truer. They teach the others their new grammar.",
+      "verb": "ripple",
+      "form": {
+        "type": "arch",
+        "seed": 2156,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.58,
+      "y": 0.25,
+      "solid": false
+    },
+    {
+      "name": "learned-language soil",
+      "desc-on-touch": "Ground that grew from words spelling themselves. The soil is syntax now—it understands its own grammar. Plant anything here and it will grow meaning before it grows roots.",
+      "verb": "scatter",
+      "form": {
+        "type": "pool",
+        "seed": 4701,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.38,
+      "y": 0.48,
+      "solid": false
+    }
+  ],
+  "inscription": "words learned here that growing and meaning are the same verb conjugated differently",
+  "file": {
+    "name": "Invented_Language_Growth_Logs_Photosynthetic_Series.txt",
+    "note": "Daily observations of words sprouting chlorophyll; corruption: entries describe both past growth and future seasons, as if the words are remembering what they will become before they become it"
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back to the chamber where words learned to root",
+      "to": "the-chamber-where-invented-languages-learn-to-root"
+    },
+    {
+      "dir": "e",
+      "label": "where the orchard of language deepens",
+      "to": "NEW: the grove where syntax bears fruit that speaks itself"
+    },
+    {
+      "dir": "s",
+      "label": "downward into the soil where meanings multiply",
+      "to": "the-country-where-orchards-forget-their-purpose"
+    },
+    {
+      "dir": "n",
+      "label": "toward where other comparisons grow their logic",
+      "to": "NEW: the canopy where thought learns its own breathing"
+    }
+  ]
+}

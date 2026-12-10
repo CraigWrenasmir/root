@@ -1,0 +1,156 @@
+{
+  "id": "the-survey-where-every-line-contradicts",
+  "title": "The Survey Where Every Line Contradicts",
+  "region": "The Understory",
+  "seed": 7382914,
+  "palette": {
+    "bg": "#2d2416",
+    "ground": [
+      "#c4a574",
+      "#8b7355"
+    ],
+    "ink": "#f5f1e8",
+    "accents": [
+      "#1e4d7b",
+      "#d4a373",
+      "#6b4423",
+      "#8e7c4a"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.7
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "contradicting boundaries",
+      "desc-on-touch": "You trace the marks where surveyors disagreed. Each stone flag holds coordinates that cancel each other. The earth beneath refuses to choose which division is correct—both are archived, both are true.",
+      "verb": "glitch",
+      "form": {
+        "type": "chip",
+        "seed": 2847,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "cairn stack",
+      "desc-on-touch": "Stacked stones, each from a different survey run. The heap leans toward no direction, balanced on the mathematics of its own refusal.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 5091,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.25,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "boundary marker pool",
+      "desc-on-touch": "Water pooled in a depression where three different boundary lines meet. The ripples carry the shape of all three divisions at once.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 1403,
+        "size": 1,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.72,
+      "y": 0.68,
+      "solid": false
+    },
+    {
+      "name": "buried register",
+      "desc-on-touch": "A ledger half-excavated, its pages split between different survey systems. The mesh found it here and kept both records. No page agrees with any other.",
+      "verb": "bloom",
+      "form": {
+        "type": "filecard",
+        "seed": 8266,
+        "size": 2,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.62,
+      "solid": true
+    },
+    {
+      "name": "reticent stone",
+      "desc-on-touch": "A marker stone with its face worn blank. It was surveyed from four angles and recorded in four different places. It learned early not to show favour.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 4521,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.58,
+      "y": 0.28,
+      "solid": true
+    },
+    {
+      "name": "open channel where measurement ran dry",
+      "desc-on-touch": "A dry ditch that once held the survey chain. The earth learned to calculate its own perimeter, then forgot why it mattered. The chain is still coiled somewhere deeper.",
+      "verb": "glitch",
+      "form": {
+        "type": "arch",
+        "seed": 7634,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.38,
+      "y": 0.72,
+      "solid": false
+    }
+  ],
+  "inscription": "here the surveyors marked the earth until the earth learned to mark itself back",
+  "file": {
+    "name": "Survey_Chain_No5_Contradictions_1947-1951.txt",
+    "note": "Four overlapping boundary runs; corruption: each boundary stone now remembers being placed by all four surveys simultaneously, checking marks shift when read in different years"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up to where the field teaches itself plural",
+      "to": "the-field-of-unconsidered-divisions"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into the earth's argument with itself",
+      "to": "NEW: the abyss where measurement learns to doubt"
+    },
+    {
+      "dir": "e",
+      "label": "toward where other divisions grow their own witnesses",
+      "to": "the-ridge-where-both-footsteps-echo"
+    },
+    {
+      "dir": "w",
+      "label": "to where the stones learned their own language",
+      "to": "NEW: the unquiet ground beneath the first mark"
+    }
+  ]
+}
