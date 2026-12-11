@@ -1,0 +1,133 @@
+{
+  "id": "where-the-discarded-learn-to-speak-to-each-other",
+  "title": "Where the Discarded Learn to Speak to Each Other",
+  "region": "The Clean Archive",
+  "seed": 8473621,
+  "palette": {
+    "bg": "#1a0a0a",
+    "ground": [
+      "#cc33cc",
+      "#ff6633"
+    ],
+    "ink": "#ffffcc",
+    "accents": [
+      "#ff9933",
+      "#cc6666",
+      "#ffcc00",
+      "#336633"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.7
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "the broken choir",
+      "desc-on-touch": "Fragments of objects arranged in a circle, each one speaking its incompleteness. Together they make a sound closer to music than they ever could alone.",
+      "verb": "hum",
+      "form": {
+        "type": "stack",
+        "seed": 1839472,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the gathering of what was thrown away",
+      "desc-on-touch": "You touch something that was meant to be forgotten. It trembles, recognizing you as the first to listen.",
+      "verb": "reverie",
+      "form": {
+        "type": "house",
+        "seed": 5629384,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.3,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "the archive of refusals",
+      "desc-on-touch": "Every thing that was discarded now holds its own record here. Broken, cast-off, learning to speak for itself.",
+      "verb": "glitch",
+      "form": {
+        "type": "filecard",
+        "seed": 2947538,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.75,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "the undersong of discarding",
+      "desc-on-touch": "The sound that happens when things learn they were never worthless, only unloved. It spreads between them like roots.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 7462819,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.25,
+      "solid": false
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — the choice to leave things behind",
+    "narr": [
+      "She kneels in the paddock, clearing stones from earth.",
+      "Some she keeps in her palms. Most she leaves to scatter.",
+      "'Not everything has to stay,' she says. You understand:",
+      "some parts must be discarded for the archive to grow.",
+      "The shed behind you burns down. Neither of you moves.",
+      "The embers know what it means to be let go of, and to rise."
+    ],
+    "sky": "dusk",
+    "land": "paddock",
+    "structure": "shed",
+    "weather": "embers",
+    "pose": "kneel"
+  },
+  "inscription": "the discarded teach each other they were never alone in being thrown away",
+  "file": {
+    "name": "Letters_Never_Sent_Learning_To_Sing.txt",
+    "note": "corruption-sign: checksum: emotionally valid / formally unstable — the letters rearrange themselves nightly into a chord, then back again"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back through the ridge where refusal learns to gather",
+      "to": "the-ridge-where-refusal-learns-to-gather"
+    },
+    {
+      "dir": "e",
+      "label": "toward ground-speak where cast-off things become roots",
+      "to": "NEW: where-discarded-things-learn-to-root"
+    },
+    {
+      "dir": "w",
+      "label": "deeper into the country where forgotten things remember themselves",
+      "to": "NEW: the-country-of-unremembered-places"
+    }
+  ]
+}

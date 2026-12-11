@@ -1,0 +1,133 @@
+{
+  "id": "the-void-chamber-where-asking-becomes-breathless",
+  "title": "The Void Chamber Where Asking Becomes Breathless",
+  "region": "The Understory",
+  "seed": 7342891,
+  "palette": {
+    "bg": "#1a1a2e",
+    "ground": [
+      "#2d4a3a",
+      "#3d6a4a"
+    ],
+    "ink": "#e8e8e8",
+    "accents": [
+      "#b8785a",
+      "#6ea46a",
+      "#c0d8e8",
+      "#a0a0c0"
+    ]
+  },
+  "ground": {
+    "motif": "static",
+    "density": 0.4
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the stillness pool",
+      "desc-on-touch": "You lean toward water that holds no reflection. The surface remembers nothing that asks reaches it. Silence keeps its own counsel.",
+      "verb": "glitch",
+      "form": {
+        "type": "pool",
+        "seed": 1298754,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "unbreathed air",
+      "desc-on-touch": "The chamber holds breath before it learns to speak. Time suspends here, waiting for the question never asked.",
+      "verb": "glitch",
+      "form": {
+        "type": "glyph",
+        "seed": 9821456,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.3,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "the echo that refused",
+      "desc-on-touch": "Stone lips sealed. Whatever spoke here learned that silence was the truest answer.",
+      "verb": "ripple",
+      "form": {
+        "type": "arch",
+        "seed": 5634129,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.7,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "the depth of not-knowing",
+      "desc-on-touch": "You stand at the edge of a question too large to ask. The void acknowledges you, then forgets.",
+      "verb": "reverie",
+      "form": {
+        "type": "sprite",
+        "seed": 2847562,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — the hold-still where speech forgets",
+    "narr": [
+      "She sits across from you in absolute silence.",
+      "No equipment hums. No carrier-static. No birds.",
+      "Your breath learns not to echo off the walls.",
+      "Ten minutes pass. She says: 'This is what I wanted.",
+      "To know if the archive could also hold the quiet.'",
+      "You understand. You stay. The room keeps both of you."
+    ],
+    "sky": "dusk",
+    "land": "interior",
+    "structure": "none",
+    "weather": "none",
+    "pose": "sit"
+  },
+  "inscription": "here the void teaches that unanswered questions are sometimes truest",
+  "file": {
+    "name": "The_Breath_Before_Speech_Learned_Not_To_Speak.txt",
+    "note": "corruption-sign: STATUS: germinating — the file grows inward, each word a silence learning to hold itself"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back through the stillness cathedral's holding",
+      "to": "the-stillness-cathedral"
+    },
+    {
+      "dir": "w",
+      "label": "into deeper void where even meaning stops echoing",
+      "to": "NEW: where-void-teaches-nothing-has-boundaries"
+    },
+    {
+      "dir": "n",
+      "label": "upward toward silence learning to dream",
+      "to": "NEW: the-chamber-without-words"
+    }
+  ]
+}

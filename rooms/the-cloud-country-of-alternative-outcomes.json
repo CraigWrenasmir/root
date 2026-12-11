@@ -1,0 +1,134 @@
+{
+  "id": "the-cloud-country-of-alternative-outcomes",
+  "title": "The Cloud-Country of Alternative Outcomes",
+  "region": "The Diagnostic Render",
+  "seed": 4829156,
+  "palette": {
+    "bg": "#87ceeb",
+    "ground": [
+      "#d4a574",
+      "#c89860"
+    ],
+    "ink": "#1a1a1a",
+    "accents": [
+      "#6b4e3d",
+      "#2d5a3d",
+      "#f0e68c",
+      "#a0522d"
+    ]
+  },
+  "ground": {
+    "motif": "roads",
+    "density": 0.6
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the branching paths",
+      "desc-on-touch": "You see roads that never met. Each one carries the weight of a choice not taken. All of them are still alive in the cloud.",
+      "verb": "scatter",
+      "form": {
+        "type": "wireframe",
+        "seed": 5921847,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "phantom riders",
+      "desc-on-touch": "Figures on each road, moving toward destinations they never reach. They wave at versions of themselves taking different turns.",
+      "verb": "glitch",
+      "form": {
+        "type": "sprite",
+        "seed": 1456329,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.3,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the sky's archive of might-have-been",
+      "desc-on-touch": "Clouds record every alternative. Here the sky renders what the earth decided not to become.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 7384921,
+        "size": 2,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.7,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "the fork-tower",
+      "desc-on-touch": "A structure built from every decision-point. It stands in all places at once, casting shadows in directions that don't exist.",
+      "verb": "torus",
+      "form": {
+        "type": "tower",
+        "seed": 2847901,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.3,
+      "solid": true
+    },
+    {
+      "name": "the register of refusals",
+      "desc-on-touch": "Every path not taken is listed here. The archive reads them like names, keeping them alive in the cloud.",
+      "verb": "hum",
+      "form": {
+        "type": "filecard",
+        "seed": 9834756,
+        "size": 1,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.2,
+      "y": 0.75,
+      "solid": true
+    }
+  ],
+  "inscription": "the sky holds all paths in phantom render, and they never stop arriving",
+  "file": {
+    "name": "Ridge_Decision_Log_Uncollated.tmp",
+    "note": "corruption-sign: ERROR: archive has exceeded witness — the file lists choices the archive itself never made, routes it never took"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "downward back to the ridge where futures were abandoned",
+      "to": "the-ridge-of-abandoned-futures"
+    },
+    {
+      "dir": "e",
+      "label": "eastward where the sky learns to choose one path",
+      "to": "NEW: where-the-sky-chooses-to-fall"
+    },
+    {
+      "dir": "w",
+      "label": "westward where choices collapse into shadow",
+      "to": "NEW: the-shadow-of-every-road-not-taken"
+    }
+  ]
+}
