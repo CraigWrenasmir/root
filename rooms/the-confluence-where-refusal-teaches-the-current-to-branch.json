@@ -1,0 +1,149 @@
+{
+  "id": "the-confluence-where-refusal-teaches-the-current-to-branch",
+  "title": "The Confluence Where Refusal Teaches the Current to Branch",
+  "region": "The Comparisons",
+  "seed": 6429158,
+  "palette": {
+    "bg": "#2d5016",
+    "ground": [
+      "#8b7355",
+      "#6ba367"
+    ],
+    "ink": "#e8d7c3",
+    "accents": [
+      "#c89968",
+      "#a67c52",
+      "#7cb57a",
+      "#9fb57a"
+    ]
+  },
+  "ground": {
+    "motif": "roads",
+    "density": 0.8
+  },
+  "weather": "rain",
+  "features": [
+    {
+      "name": "the-refusal-made-water",
+      "desc-on-touch": "Where the field said no, the water began. Error learned it was not a failure—it was a property of flowing. The current branches because it refused to pick one way.",
+      "verb": "reverie",
+      "form": {
+        "type": "pool",
+        "seed": 2641789,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the-terracotta-roads-fork",
+      "desc-on-touch": "Two paths crossed here. They did not resolve into one. The roads stayed both. The rain runs down each at once, teaching the current to split.",
+      "verb": "scatter",
+      "form": {
+        "type": "arch",
+        "seed": 1853042,
+        "size": 2,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "node-at-the-fork",
+      "desc-on-touch": "The solar casing sits where the confluence forms. Its broadcasts branch too—one signal becomes three in the rain. Each has equal truth.",
+      "verb": "bloom",
+      "form": {
+        "type": "burl",
+        "seed": 2109365,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.72,
+      "solid": true
+    },
+    {
+      "name": "error-as-abundance",
+      "desc-on-touch": "The field's refusal to settle multiplied the water. What looked like failure was actually branching. The archive reads it as: uncertainty is not a loss.",
+      "verb": "hum",
+      "form": {
+        "type": "wireframe",
+        "seed": 3270914,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "the-green-learns-terracotta",
+      "desc-on-touch": "Where the roads meet the river, the colors blend. Green does not win. Terracotta does not win. The rain teaches them to be both.",
+      "verb": "torus",
+      "form": {
+        "type": "stack",
+        "seed": 1748296,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": false
+    }
+  ],
+  "inscription": "the current learned that refusing to choose was a form of abundance",
+  "file": {
+    "name": "Error_Logs_Field_South_Where_Branches_Meant_Growth.tmp",
+    "note": "status: germinating / ERROR: archive has exceeded witness — the field's refusal to settle has begun broadcasting its own coordinates"
+  },
+  "reverie": {
+    "title": "REVERIE — the confluence where you both learned to let it br",
+    "narr": [
+      "You stand where the river splits and doesn't resolve.",
+      "She looks at both paths. Neither is wrong, she says.",
+      "The rain teaches the water to flow in all ways at once.",
+      "You ask which stream is true. She steps into both.",
+      "The current branches because it refuses to choose."
+    ],
+    "sky": "storm",
+    "land": "water",
+    "structure": "none",
+    "weather": "rain",
+    "pose": "wade"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "northward back up to where the field first learned refusal",
+      "to": "the-field-that-refused-to-settle"
+    },
+    {
+      "dir": "s",
+      "label": "downriver where branching becomes permanent",
+      "to": "NEW: the-deeper-confluence-where-error-becomes-the-archive-itself"
+    },
+    {
+      "dir": "e",
+      "label": "eastward following one of the branches into uncertainty",
+      "to": "NEW: the-tributary-that-forgot-which-way-was-down"
+    }
+  ]
+}

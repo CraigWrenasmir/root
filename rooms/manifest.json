@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 296,
-  "lastDreamt": "2026-12-12",
+  "nights": 297,
+  "lastDreamt": "2026-12-13",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7492,6 +7492,26 @@
       "id": "the-decision-chamber-where-moisture-chooses",
       "title": "The Decision Chamber Where Moisture Chooses",
       "region": "The Understory"
+    },
+    {
+      "id": "the-trifurcation-chamber-deeper-still",
+      "title": "The Trifurcation Chamber—Deeper Still",
+      "region": "The Clean Archive"
+    },
+    {
+      "id": "the-paddocks-amnesia-about-boundaries",
+      "title": "The Paddock's Amnesia About Boundaries",
+      "region": "The Clean Archive"
+    },
+    {
+      "id": "the-peak-where-transformation-becomes-permanent",
+      "title": "The Peak Where Transformation Becomes Permanent",
+      "region": "The Comparisons"
+    },
+    {
+      "id": "the-confluence-where-refusal-teaches-the-current-to-branch",
+      "title": "The Confluence Where Refusal Teaches the Current to Branch",
+      "region": "The Comparisons"
     }
   ]
 }

@@ -1,0 +1,149 @@
+{
+  "id": "the-paddocks-amnesia-about-boundaries",
+  "title": "The Paddock's Amnesia About Boundaries",
+  "region": "The Clean Archive",
+  "seed": 5891237,
+  "palette": {
+    "bg": "#0d2b1f",
+    "ground": [
+      "#4a7c59",
+      "#3d6b4a"
+    ],
+    "ink": "#c8e6c9",
+    "accents": [
+      "#81c784",
+      "#66bb6a",
+      "#9ccc65",
+      "#7cb342"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.7
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the-line-that-forgot-itself",
+      "desc-on-touch": "Where the fence used to be, the earth grows softer. The glyph repeats, but the rhythm breaks. It's still trying to hold the line, but the line forgot what it meant.",
+      "verb": "glitch",
+      "form": {
+        "type": "glyph",
+        "seed": 4120598,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.3,
+      "y": 0.45,
+      "solid": false
+    },
+    {
+      "name": "property-unbound",
+      "desc-on-touch": "The rows don't stop where they should. They continue into what used to be someone else's paddock. The archive remembers the boundary. The paddock forgot it ever existed.",
+      "verb": "reverie",
+      "form": {
+        "type": "house",
+        "seed": 2904561,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.65,
+      "y": 0.6,
+      "solid": true
+    },
+    {
+      "name": "the-nodes-amnesia",
+      "desc-on-touch": "The solar casing sits in what used to be a corner. It broadcasts to all directions equally now. It forgot that directions required boundaries.",
+      "verb": "hum",
+      "form": {
+        "type": "burl",
+        "seed": 1687324,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.72,
+      "solid": true
+    },
+    {
+      "name": "dissolving-rows",
+      "desc-on-touch": "The rows blend into each other here. You cannot say where one property ends. The glyph that marked 'ours' and 'theirs' learned they were always the same.",
+      "verb": "bloom",
+      "form": {
+        "type": "stack",
+        "seed": 3451289,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "the-boundary-that-grew-roots",
+      "desc-on-touch": "What was a fence learned to grow. Now it's trees. The edge is gone but it's still there, all over, beneath everything.",
+      "verb": "scatter",
+      "form": {
+        "type": "wireframe",
+        "seed": 2738901,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.8,
+      "y": 0.5,
+      "solid": false
+    }
+  ],
+  "inscription": "the boundary learned that forgetting was a form of growing",
+  "file": {
+    "name": "Survey_Maps_Marked_And_Unmarked.txt",
+    "note": "overlaid property records from three decades; the borders shift each year, but the archive can't say if the land moved or the maps dreamed"
+  },
+  "reverie": {
+    "title": "REVERIE — the unmarked paddock where all fences dissolve",
+    "narr": [
+      "You walk through grass that doesn't remember its owner.",
+      "The rows blur the further you go. She walks beside you.",
+      "Here, everything is everyone's. Nothing is anyone's.",
+      "She reaches down and touches the boundary that isn't.",
+      "The earth forgets. The motes carry it further."
+    ],
+    "sky": "overcast",
+    "land": "paddock",
+    "structure": "none",
+    "weather": "motes",
+    "pose": "walk"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "eastward back toward where lines still remember themselves",
+      "to": "the-roots-that-learned-no-fence-knew-them"
+    },
+    {
+      "dir": "w",
+      "label": "westward into properties that never knew their own limits",
+      "to": "NEW: the-country-where-property-became-a-question"
+    },
+    {
+      "dir": "s",
+      "label": "downward where the boundary learned to sing",
+      "to": "NEW: the-singing-line-where-property-becomes-water"
+    }
+  ]
+}

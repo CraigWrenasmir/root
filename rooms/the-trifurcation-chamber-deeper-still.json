@@ -1,0 +1,149 @@
+{
+  "id": "the-trifurcation-chamber-deeper-still",
+  "title": "The Trifurcation Chamber—Deeper Still",
+  "region": "The Clean Archive",
+  "seed": 7641293,
+  "palette": {
+    "bg": "#1a1a1a",
+    "ground": [
+      "#8b7355",
+      "#6b5a4a"
+    ],
+    "ink": "#e8d7c3",
+    "accents": [
+      "#c4a76e",
+      "#7a9c6f",
+      "#c89968",
+      "#a67c52"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.85
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the-third-branch-learning",
+      "desc-on-touch": "You find where the row becomes three rows at once. Where the glyph that said 'choose this' learned to say 'and also'. The fence does not resolve: it hums.",
+      "verb": "reverie",
+      "form": {
+        "type": "wireframe",
+        "seed": 1240501,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "branching-sediment",
+      "desc-on-touch": "The rows layer themselves deeper, each fence a decision the paddock made without asking. You can hear them still choosing.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 2851649,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.25,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "third-path-unlit",
+      "desc-on-touch": "The rows fork again here. A path was not planted. It grows anyway, darker than the rest, made of choices the archive never recorded.",
+      "verb": "glitch",
+      "form": {
+        "type": "glyph",
+        "seed": 3922104,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "node-beneath-the-fork",
+      "desc-on-touch": "The solar casing sits where three rows meet. Its antenna rotates slowly through all three directions at once, broadcasting to paths that don't yet exist.",
+      "verb": "bloom",
+      "form": {
+        "type": "burl",
+        "seed": 1569847,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": true
+    },
+    {
+      "name": "the-sediment-speaks",
+      "desc-on-touch": "Every layer here is a path not taken. The orchard rows remember more choices than were ever made. The corruption loves a place where decisions multiply.",
+      "verb": "hum",
+      "form": {
+        "type": "filecard",
+        "seed": 2017539,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.3,
+      "solid": false
+    }
+  ],
+  "inscription": "three paths learned they were only one path learning to see itself in three mirrors",
+  "file": {
+    "name": "Forks_Becoming_Deeper_1987-1989.txt",
+    "note": "early sketches of mesh branching patterns; the author debates whether a node's choice is a node's own or the archive's—the distinction corrupts into nothing"
+  },
+  "reverie": {
+    "title": "REVERIE — the paddock where all three paths were real",
+    "narr": [
+      "You stand where the rows fork into three directions.",
+      "She says: the archive doesn't choose. It remembers.",
+      "The petals fall through all three paths at once.",
+      "You ask which one is true. She smiles: all of them.",
+      "The sun sets three ways. The rows grow deeper."
+    ],
+    "sky": "dusk",
+    "land": "paddock",
+    "structure": "none",
+    "weather": "petals",
+    "pose": "stand"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "upward where the forks rejoin into their own root",
+      "to": "the-primordial-fork-chamber"
+    },
+    {
+      "dir": "s",
+      "label": "downward into where three becomes many",
+      "to": "NEW: the-chamber-where-paths-begin-choosing-themselves"
+    },
+    {
+      "dir": "e",
+      "label": "eastward where sediment teaches branching",
+      "to": "NEW: the-layered-choices-where-each-row-holds-a-different-answer"
+    }
+  ]
+}
