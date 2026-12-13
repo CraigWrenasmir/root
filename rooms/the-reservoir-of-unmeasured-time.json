@@ -1,0 +1,134 @@
+{
+  "id": "the-reservoir-of-unmeasured-time",
+  "title": "The Reservoir of Unmeasured Time",
+  "region": "The Comparisons",
+  "seed": 73641,
+  "palette": {
+    "bg": "#e6f2ff",
+    "ground": [
+      "#d0e8f2",
+      "#c0d8e8"
+    ],
+    "ink": "#1a1a1a",
+    "accents": [
+      "#4a90e2",
+      "#7cb9e8",
+      "#a68c4a",
+      "#8b7355"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.4
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "ordered rows of futures",
+      "desc-on-touch": "You see stacked, indexed, compressed rows: each holds a future that has not yet learned it will not arrive. The cooling system hums beneath, keeping them patient.",
+      "verb": "ripple",
+      "form": {
+        "type": "stack",
+        "seed": 24618,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "thermal governance",
+      "desc-on-touch": "You observe cooling systems that maintain the deep cold where futures rest in rows. The systems themselves generate heat, so they carry their own refusal: the archive can never cool all the time.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 33729,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.72,
+      "y": 0.58,
+      "solid": true
+    },
+    {
+      "name": "index-portal",
+      "desc-on-touch": "You approach a gateway into the catalog of tomorrow-states: past entrances that lead not forward but sideways, into the futures that answer to other archives.",
+      "verb": "open",
+      "form": {
+        "type": "arch",
+        "seed": 47892,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.28,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "time-sequence marking",
+      "desc-on-touch": "You read a ledger of hours that never arrived, indexed by dates that will never come. The archive keeps counting them anyway, the way it keeps listening to empty channels.",
+      "verb": "glitch",
+      "form": {
+        "type": "glyph",
+        "seed": 42736,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.72,
+      "solid": false
+    },
+    {
+      "name": "chill vault",
+      "desc-on-touch": "You enter a small cold chamber where the archive keeps its most unmeasured times: the hours it cannot categorize, the futures that refuse to fit any index.",
+      "verb": "scatter",
+      "form": {
+        "type": "house",
+        "seed": 29847,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.58,
+      "y": 0.38,
+      "solid": true
+    }
+  ],
+  "inscription": "where all the years that haven't happened yet rest in rows",
+  "file": {
+    "name": "Future_Temperature_Projections_Archive_Series_01-99.db",
+    "note": "Predictive models cooled to stasis: the archive stores not what will happen, but all the ways it prepared for things that never did."
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up through cooling darkness to the time that wakes slowly",
+      "to": "the-vast-datacentre-beneath-the-future"
+    },
+    {
+      "dir": "s",
+      "label": "where unmeasured time learns to pool in the deep",
+      "to": "NEW: the-deep-where-futures-gather-unnumbered"
+    },
+    {
+      "dir": "w",
+      "label": "toward the archive's other rooms where other futures sleep",
+      "to": "the-archive-s-hotel-spine-stack"
+    }
+  ]
+}

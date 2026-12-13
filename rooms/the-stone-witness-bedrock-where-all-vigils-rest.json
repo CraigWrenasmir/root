@@ -1,0 +1,150 @@
+{
+  "id": "the-stone-witness-bedrock-where-all-vigils-rest",
+  "title": "The Stone Witness Bedrock Where All Vigils Rest",
+  "region": "The Diagnostic Render",
+  "seed": 28394,
+  "palette": {
+    "bg": "#3d4e47",
+    "ground": [
+      "#2d3e35",
+      "#4a5f54"
+    ],
+    "ink": "#e8e8d8",
+    "accents": [
+      "#7b8f7f",
+      "#9fb5a3",
+      "#d4a574",
+      "#8b6f47"
+    ]
+  },
+  "ground": {
+    "motif": "contour",
+    "density": 0.6
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "witness strata",
+      "desc-on-touch": "You trace layer upon layer of compressed account: each stratum holds what was seen and held underground until it became indistinguishable from stone.",
+      "verb": "ripple",
+      "form": {
+        "type": "stack",
+        "seed": 19283,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "root-witness system",
+      "desc-on-touch": "You see eucalyptus roots that have grown through the bedrock, threading between stone and testimony. Neither knows where it ends and the other begins.",
+      "verb": "reverie",
+      "form": {
+        "type": "wireframe",
+        "seed": 37564,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.28,
+      "y": 0.52,
+      "solid": false
+    },
+    {
+      "name": "vigil entrance",
+      "desc-on-touch": "You stand before an arch in the stone, worn smooth by the passage of those who come to remember what burial and witnessing taught each other.",
+      "verb": "open",
+      "form": {
+        "type": "arch",
+        "seed": 44871,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.72,
+      "y": 0.58,
+      "solid": false
+    },
+    {
+      "name": "archive seal",
+      "desc-on-touch": "You trace an ancient filing mark, still legible: the archive once tried to organize this place, then learned that witnessing and geology had their own filing system.",
+      "verb": "glitch",
+      "form": {
+        "type": "glyph",
+        "seed": 51629,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "underground chamber",
+      "desc-on-touch": "You enter a small stone room carved by slow seepage and slower remembering. The walls hold vigils from years that no longer appear in any calendar.",
+      "verb": "hum",
+      "form": {
+        "type": "house",
+        "seed": 26748,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.58,
+      "y": 0.72,
+      "solid": true
+    }
+  ],
+  "inscription": "where witness learns that being buried is a kind of keeping",
+  "file": {
+    "name": "Testimony_Compressed_GrindstoneCreek_Core_Sample.txt",
+    "note": "Geological and testimonial record fused: words and stone answering each other's questions about memory and pressing."
+  },
+  "reverie": {
+    "title": "REVERIE — in the dark keeper's room",
+    "narr": [
+      "you kneel on stone that has never seen day. she",
+      "touches the wall as if reading; the wall softens",
+      "under her palm. you understand now that bearing witness",
+      "is itself a kind of holding. he whispers something",
+      "about vigils, about how keeping and burying learned",
+      "they were the same keeping."
+    ],
+    "sky": "night",
+    "land": "interior",
+    "structure": "none",
+    "weather": "none",
+    "pose": "kneel"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up through stone toward the witness who waits",
+      "to": "the-buried-witness-chamber"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into bedrock where silence has learned new language",
+      "to": "the-abyss-registry-where-silence-has-learned-to-speak"
+    },
+    {
+      "dir": "e",
+      "label": "where the stone remembers it was always alive",
+      "to": "NEW: the-living-stone-testimony-deep"
+    }
+  ]
+}

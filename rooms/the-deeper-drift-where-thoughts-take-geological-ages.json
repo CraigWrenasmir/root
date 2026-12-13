@@ -1,0 +1,134 @@
+{
+  "id": "the-deeper-drift-where-thoughts-take-geological-ages",
+  "title": "The Deeper Drift Where Thoughts Take Geological Ages",
+  "region": "The Clean Archive",
+  "seed": 55128,
+  "palette": {
+    "bg": "#87ceeb",
+    "ground": [
+      "#d4b896",
+      "#8b7355"
+    ],
+    "ink": "#1a1a1a",
+    "accents": [
+      "#2c3e50",
+      "#34495e",
+      "#c9a877",
+      "#6d5844"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.5
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "stratum of slow thought",
+      "desc-on-touch": "Each layer holds a thought so old it has become indistinguishable from the stone. You can see your question entering the geology now, beginning its own slow answers.",
+      "verb": "ripple",
+      "form": {
+        "type": "stack",
+        "seed": 18475,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.48,
+      "solid": true
+    },
+    {
+      "name": "root-network deep",
+      "desc-on-touch": "You follow eucalyptus roots as they descend deeper than counting goes. They ask questions in the language of ions and pressure, and wait for answers measured in centuries.",
+      "verb": "hum",
+      "form": {
+        "type": "wireframe",
+        "seed": 32947,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.72,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "time-gauge, abandoned",
+      "desc-on-touch": "You find an old measurement device, its numbers worn past legibility. It still ticks—once every million years or so. The archive wound it up long ago.",
+      "verb": "glitch",
+      "form": {
+        "type": "chip",
+        "seed": 44156,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.28,
+      "y": 0.62,
+      "solid": true
+    },
+    {
+      "name": "unfinished aperture",
+      "desc-on-touch": "You approach a gateway carved by forces that stopped working before anyone named them. It opens onto the age before questions learned to ask themselves.",
+      "verb": "open",
+      "form": {
+        "type": "arch",
+        "seed": 51283,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.45,
+      "solid": false
+    },
+    {
+      "name": "sediment archive marker",
+      "desc-on-touch": "You trace a pale glyph impressed into older earth: the archive's attempt to catalog slowness itself. The marker is already becoming geology.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 39521,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.58,
+      "y": 0.68,
+      "solid": false
+    }
+  ],
+  "inscription": "where every answer takes a million years to arrive",
+  "file": {
+    "name": "Sediment_Core_Northern_Sector_1952-2024_Analysis.csv",
+    "note": "Deep-time measurements compressed into decimal places: each line represents the archive's attempt to quantify slowness, and each line is itself becoming ancient."
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up through thinking-stone to the slowness that speaks",
+      "to": "the-slowness-that-thinks-in-geological-sentences"
+    },
+    {
+      "dir": "s",
+      "label": "downward where drift becomes the only answer",
+      "to": "NEW: the-drift-deeper-than-asking"
+    },
+    {
+      "dir": "e",
+      "label": "where mineral thought begins to remember something",
+      "to": "the-chamber-where-rock-learns-to-write"
+    }
+  ]
+}

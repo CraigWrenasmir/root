@@ -1,0 +1,150 @@
+{
+  "id": "the-mouth-where-all-rivers-forget-their-names",
+  "title": "The Mouth Where All Rivers Forget Their Names",
+  "region": "The Clean Archive",
+  "seed": 42857,
+  "palette": {
+    "bg": "#1a2832",
+    "ground": [
+      "#0d1620",
+      "#2a3d4f"
+    ],
+    "ink": "#c8d4e0",
+    "accents": [
+      "#4a9fb5",
+      "#6dd5e8",
+      "#8b4513",
+      "#d4a574"
+    ]
+  },
+  "ground": {
+    "motif": "waves",
+    "density": 0.7
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "delta mouth",
+      "desc-on-touch": "You stand where three waterways lose their separate names and become one broad forgetting. The coordinates stop meaning here.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 11847,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "cartograph's marker",
+      "desc-on-touch": "You find a stone cairn, surveying marks worn smooth, the last grid reference half-submerged. Maps end before the mouth.",
+      "verb": "glitch",
+      "form": {
+        "type": "stack",
+        "seed": 29756,
+        "size": 2,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.3,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "unreadable archive plate",
+      "desc-on-touch": "You read salt-etched metal, its inscription worn to suggestion. The archive tried to name this place, but names dissolve here.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 44293,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.72,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "flooded gauge",
+      "desc-on-touch": "You observe an old water-level marker, its numbers long since swallowed. It still moves, still remembers rising and falling, but records nothing now.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 56782,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.48,
+      "y": 0.72,
+      "solid": true
+    },
+    {
+      "name": "river-speak, fading",
+      "desc-on-touch": "The water sounds like it's saying names—but each one dissolves before you catch it. The rivers have learned to let go.",
+      "verb": "reverie",
+      "form": {
+        "type": "arch",
+        "seed": 32165,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.48,
+      "solid": false
+    }
+  ],
+  "inscription": "where the river stops asking which one it was",
+  "file": {
+    "name": "River_Mouth_Recordings_1996_Degraded.wav",
+    "note": "Field recordings of delta channels, waterway intersections—the archive notices the same sounds appear in three places at once, then fewer places, then none."
+  },
+  "reverie": {
+    "title": "REVERIE — the river's mouth at dusk",
+    "narr": [
+      "you stand thigh-deep in the broad slow place where",
+      "three channels meet and unremember their names. she",
+      "holds a measuring tape that refuses to give numbers.",
+      "the water tastes like salt and like forgetting. he",
+      "smiles at how the dusk makes the confluence look",
+      "like a place that was always learning how to dissolve."
+    ],
+    "sky": "dusk",
+    "land": "water",
+    "structure": "none",
+    "weather": "motes",
+    "pose": "wade"
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back up river-channel, where counting was still possible",
+      "to": "the-delta-that-forgets-how-to-count"
+    },
+    {
+      "dir": "e",
+      "label": "seaward, toward the open where even water loses its grammar",
+      "to": "NEW: the-estuary-learning-no-words"
+    },
+    {
+      "dir": "s",
+      "label": "along the mangrove margin where witness becomes salt-soaked",
+      "to": "the-salt-margin-where-knowing-ends"
+    }
+  ]
+}
