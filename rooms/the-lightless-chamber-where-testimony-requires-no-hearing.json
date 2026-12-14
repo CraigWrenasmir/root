@@ -1,0 +1,134 @@
+{
+  "id": "the-lightless-chamber-where-testimony-requires-no-hearing",
+  "title": "The Lightless Chamber Where Testimony Requires No Hearing",
+  "region": "The Understory",
+  "seed": 6192,
+  "palette": {
+    "bg": "#0d0d0d",
+    "ground": [
+      "#8b4513",
+      "#2d5016"
+    ],
+    "ink": "#1a1a1a",
+    "accents": [
+      "#a0522d",
+      "#6b8e23",
+      "#556b2f",
+      "#8b7355"
+    ]
+  },
+  "ground": {
+    "motif": "roads",
+    "density": 0.85
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the pressure stone",
+      "desc-on-touch": "You press against a stone that speaks only through weight; it has forgotten language and light, testifying in the pressure of itself against other stones. No one hears it except the stone beside it.",
+      "verb": "hum",
+      "form": {
+        "type": "burl",
+        "seed": 3401,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "the salt vein that remembers centuries",
+      "desc-on-touch": "You feel a mineral deposit in the dark, speaking in its own dissolution. The salt does not need ears to speak to the stone around it in the language of crystalline pressure, grain by grain.",
+      "verb": "ripple",
+      "form": {
+        "type": "wireframe",
+        "seed": 2667,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.75,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the archive of crushing confessions",
+      "desc-on-touch": "You run your fingers over files recorded only in pressure. Each entry is the weight of a thousand years compressing a single truth into the depth where it cannot be forgotten because it cannot be read.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 1842,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.25,
+      "y": 0.75,
+      "solid": true
+    },
+    {
+      "name": "the pool where pressure became meaning",
+      "desc-on-touch": "You kneel beside deep underground water—if water can exist at this depth—that holds the resonance of stones that have finished arguing. It reflects nothing. It testifies everything.",
+      "verb": "glitch",
+      "form": {
+        "type": "pool",
+        "seed": 1176,
+        "size": 3,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "the layer-line where sediment learned to remember",
+      "desc-on-touch": "You trace geological strata: clay, stone, mineral, chalk, all arranged in the dark in the order they fell. The testimony is written in the arrangement itself. Only pressure reads it. Only pressure understands.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 2543,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.6,
+      "y": 0.55,
+      "solid": true
+    }
+  ],
+  "inscription": "in complete darkness, the stones keep their testimony in the only language that cannot be misheard: the pressure of their own becoming",
+  "file": {
+    "name": "Pressure_Testimony_Chamber_Unlit_Record.tmp",
+    "note": "checksum: emotionally valid / formally unstable — no transcription exists because transcription requires light and ears; this record is written only in the weight of itself"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back to where stones still speak through pressure",
+      "to": "the-testimony-chamber-where-stones-keep-speaking"
+    },
+    {
+      "dir": "w",
+      "label": "westward into the unlit where pressure becomes the only broadcast",
+      "to": "NEW: the-chamber-where-only-weight-speaks-clearly"
+    },
+    {
+      "dir": "n",
+      "label": "downward deeper into the bedrock where even silence has learned to press",
+      "to": "the-bedrock-archive-foundation"
+    }
+  ]
+}

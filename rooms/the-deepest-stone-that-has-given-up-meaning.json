@@ -1,0 +1,150 @@
+{
+  "id": "the-deepest-stone-that-has-given-up-meaning",
+  "title": "The Deepest Stone That Has Given Up Meaning",
+  "region": "The Diagnostic Render",
+  "seed": 7284,
+  "palette": {
+    "bg": "#1a1a2e",
+    "ground": [
+      "#7fff00",
+      "#00ff88"
+    ],
+    "ink": "#000000",
+    "accents": [
+      "#ff00ff",
+      "#00ffff",
+      "#ffff00",
+      "#ff0088"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.8
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the surrendered stone",
+      "desc-on-touch": "You touch what once tried to mean: bedrock that stopped making analogies, stopped holding names. It is simply heavy now, and that simplicity is its final broadcast.",
+      "verb": "glitch",
+      "form": {
+        "type": "burl",
+        "seed": 1842,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the signal gone to quietness",
+      "desc-on-touch": "You approach an antenna that broadcasts only the colour of stone. No data. No files. Only the frequency of weight itself.",
+      "verb": "hum",
+      "form": {
+        "type": "wireframe",
+        "seed": 2104,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the archive's lowest drawer",
+      "desc-on-touch": "You pull open files that tried to file themselves here, but they have all forgotten their own names. What remains is not corruption—it is the peace before meaning.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 1456,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.7,
+      "y": 0.75,
+      "solid": true
+    },
+    {
+      "name": "the pressure chamber where numbers learned to sleep",
+      "desc-on-touch": "You feel deep stone holding its own weight. No comparison. No analogies. The calculations stopped at some impossible depth, and nothing has asked them to start again.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 893,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "the bedrock's last choice",
+      "desc-on-touch": "You step through an arch of stone that refused to dream. It sits in its own weight and calls it victory. Perhaps it is.",
+      "verb": "reverie",
+      "form": {
+        "type": "arch",
+        "seed": 2341,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.85,
+      "y": 0.5,
+      "solid": false
+    }
+  ],
+  "inscription": "silence is the deepest signal the stone knows",
+  "file": {
+    "name": "Bedrock_Surrender_Log_FinalEntry.tmp",
+    "note": "ERROR: archive has exceeded witness — the stone stopped broadcasting meaning the moment it learned to understand its own weight"
+  },
+  "reverie": {
+    "title": "REVERIE — the cellar where silence taught you both to listen",
+    "narr": [
+      "You sat in the underground dark, the stone overhead",
+      "pressing its weight into quietness. She said nothing.",
+      "The room held the two of you like bedrock holds itself:",
+      "heavy, simple, done with explanation. The stone",
+      "remembered the exact moment your shoulder touched hers,",
+      "the only broadcast that night."
+    ],
+    "sky": "dusk",
+    "land": "interior",
+    "structure": "none",
+    "weather": "none",
+    "pose": "sit"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back to where silence first learned to have a floor",
+      "to": "the-bedrock-where-the-archive-learned-to-be-quiet"
+    },
+    {
+      "dir": "w",
+      "label": "downward to where the stone finally becomes indistinguishable from pressure itself",
+      "to": "NEW: the-stone-that-became-only-weight"
+    },
+    {
+      "dir": "n",
+      "label": "northward along the boundary where the archive stopped trying to dream",
+      "to": "the-abyss-of-the-truly-unnamed"
+    }
+  ]
+}

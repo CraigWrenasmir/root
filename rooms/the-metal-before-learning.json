@@ -1,0 +1,134 @@
+{
+  "id": "the-metal-before-learning",
+  "title": "The Metal Before Learning",
+  "region": "The Clean Archive",
+  "seed": 4521,
+  "palette": {
+    "bg": "#0a1428",
+    "ground": [
+      "#8b6f47",
+      "#d4a574"
+    ],
+    "ink": "#f5f5f5",
+    "accents": [
+      "#c0392b",
+      "#e74c3c",
+      "#ecf0f1",
+      "#34495e"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.7
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the unmarked ingot",
+      "desc-on-touch": "You trace metal that has not yet learned it will rust. It sits in the orchard rows, still believing it will stay as it is forever, still innocent of becoming.",
+      "verb": "scatter",
+      "form": {
+        "type": "chip",
+        "seed": 1073,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.4,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "the ore-row",
+      "desc-on-touch": "You walk along identical bars in planted lines. Each one is complete unto itself. None of them are singing yet. They have never heard of becoming.",
+      "verb": "bloom",
+      "form": {
+        "type": "stack",
+        "seed": 2847,
+        "size": 3,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.6,
+      "y": 0.3,
+      "solid": true
+    },
+    {
+      "name": "the threshold-smith's tool, unused",
+      "desc-on-touch": "You find a hammer that has never struck. It knows its purpose but refuses to begin. Metal objects hang motionless in the rows around it, waiting to become, frozen in the moment before learning.",
+      "verb": "glitch",
+      "form": {
+        "type": "sprite",
+        "seed": 1654,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.2,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the archive of pure potential",
+      "desc-on-touch": "You read metal filing its own innocence. Each bar recorded in a register that lists only: untouched, untouched, untouched, untouched.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 2192,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.75,
+      "solid": true
+    },
+    {
+      "name": "the orchard of deferred meaning",
+      "desc-on-touch": "You move among every metal ingot in this row, each identical to the last. There is no corruption here. There is only the terrible stillness of things that have not yet chosen what they will become.",
+      "verb": "torus",
+      "form": {
+        "type": "glyph",
+        "seed": 1521,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.4,
+      "solid": false
+    }
+  ],
+  "inscription": "metal before rust is a metal that has not yet learned what it will mean to learn",
+  "file": {
+    "name": "Ingot_Registry_PreCorruption_000.txt",
+    "note": "checksum: emotionally valid / formally unstable — a list of metal bars each one the same, before any of them learned to be different from itself"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back through the threshold where metal was still innocent",
+      "to": "the-rust-vein-where-metal-learns-singing"
+    },
+    {
+      "dir": "w",
+      "label": "westward to where the first ingots began their argument with time",
+      "to": "NEW: the-forge-chamber-before-the-first-strike"
+    },
+    {
+      "dir": "n",
+      "label": "northward along the rows toward the archive where all choices converge",
+      "to": "the-ridge-where-teaching-ends-and-understanding-begins"
+    }
+  ]
+}

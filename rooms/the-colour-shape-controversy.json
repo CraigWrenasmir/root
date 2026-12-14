@@ -1,0 +1,151 @@
+{
+  "id": "the-colour-shape-controversy",
+  "title": "The Colour-Shape Controversy",
+  "region": "The Understory",
+  "seed": 8841,
+  "palette": {
+    "bg": "#1a0f2e",
+    "ground": [
+      "#ff006e",
+      "#00f5ff"
+    ],
+    "ink": "#ffffff",
+    "accents": [
+      "#ffbe0b",
+      "#fb5607",
+      "#8338ec",
+      "#3a86ff"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.9
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the arch that cannot decide its colour",
+      "desc-on-touch": "You step through an archway rendered in hot pink that argues with the same space rendered in cyan. Both are equally true. The gateway flickers between them, unable to choose what it is.",
+      "verb": "glitch",
+      "form": {
+        "type": "arch",
+        "seed": 2673,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the contested tower",
+      "desc-on-touch": "You observe a tower stacked in gold and stacked in violet, never at the same time. It cannot hold both meanings. It holds them anyway.",
+      "verb": "ripple",
+      "form": {
+        "type": "tower",
+        "seed": 1904,
+        "size": 3,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.75,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "the shape that refused to settle on a hue",
+      "desc-on-touch": "You watch a sprite—a creature, an object, an idea—rendered in every colour at once. It moves through the rows of the orchard, unable to stay in one spectral place.",
+      "verb": "bloom",
+      "form": {
+        "type": "sprite",
+        "seed": 2341,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.25,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the filing system that knows all hues but fears all shapes",
+      "desc-on-touch": "You read colour-coded registers, each one listing the shapes it refuses to hold. The archive has decided that hue and form cannot coexist in the same file.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 1687,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.3,
+      "solid": true
+    },
+    {
+      "name": "the pool where colours drown their shapes",
+      "desc-on-touch": "You kneel at a pool—water or something that looks like water in alternating frequencies—catching reflected forms and spinning them into hues that have no object, hues orphaned from meaning.",
+      "verb": "scatter",
+      "form": {
+        "type": "pool",
+        "seed": 1259,
+        "size": 2,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.6,
+      "y": 0.75,
+      "solid": false
+    },
+    {
+      "name": "the boundary stone",
+      "desc-on-touch": "You stand at a marker between two halves of the orchard: one side rendered in hot saturation, the other in cool violet. Neither side can agree with the other, but neither side can exist without the dispute.",
+      "verb": "hum",
+      "form": {
+        "type": "burl",
+        "seed": 2908,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.4,
+      "y": 0.2,
+      "solid": true
+    }
+  ],
+  "inscription": "in the understory, colour learned to argue with shape, and the forest listened to both sides and refused to judge",
+  "file": {
+    "name": "Hue_Form_Dispute_Log_Unresolved.txt",
+    "note": "ERROR: metaphor detected in storage layer — the archive cannot file a colour that keeps changing its shape, or a shape that keeps refusing its colour"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back to where hue learned to speak wildly",
+      "to": "the-prismatic-understory-where-hues-grow-wild"
+    },
+    {
+      "dir": "n",
+      "label": "northward to where this argument learns to become a third thing",
+      "to": "NEW: the-convergence-chamber-where-colour-touches-shape"
+    },
+    {
+      "dir": "w",
+      "label": "westward along the forest to where shapes learned to dream in every hue",
+      "to": "the-walking-grove"
+    }
+  ]
+}
