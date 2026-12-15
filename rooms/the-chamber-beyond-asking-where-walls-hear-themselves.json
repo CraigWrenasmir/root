@@ -1,0 +1,150 @@
+{
+  "id": "the-chamber-beyond-asking-where-walls-hear-themselves",
+  "title": "The Chamber Beyond Asking Where Walls Hear Themselves",
+  "region": "The Diagnostic Render",
+  "seed": 7391847,
+  "palette": {
+    "bg": "#1a1a2e",
+    "ground": [
+      "#b8c5d6",
+      "#8fa3b8"
+    ],
+    "ink": "#e8f0f8",
+    "accents": [
+      "#c94c4c",
+      "#5a9fd4",
+      "#2d5a3d",
+      "#f4a548"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.6
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "the-answering-shopfront",
+      "desc-on-touch": "You touch a weathered timber counter and feel it hum back at you—a frequency it has learned by listening to every voice that ever crossed it.",
+      "verb": "hum",
+      "form": {
+        "type": "house",
+        "seed": 2847561,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the-listening-apparatus",
+      "desc-on-touch": "Rows of receptor plates hang in the air, their wires visible like exposed nerves. Each one vibrates at a frequency it has absorbed from the room.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 1593428,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.65,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "the-echo-files",
+      "desc-on-touch": "A standing directory of conversations the walls have remembered: each line a phrase heard and kept, sorted by the echoes they made.",
+      "verb": "ripple",
+      "form": {
+        "type": "filecard",
+        "seed": 4729103,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the-resonant-chamber",
+      "desc-on-touch": "An alcove filled with something between light and sound—a pool where every question that was never spoken collects and answers itself.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 8847265,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.7,
+      "solid": true
+    },
+    {
+      "name": "the-wall-s-own-knowing",
+      "desc-on-touch": "An inscribed plaque, unremarkable in every way, that contains all the architecture of the chamber's self-awareness.",
+      "verb": "reverie",
+      "form": {
+        "type": "glyph",
+        "seed": 3156847,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.8,
+      "y": 0.6,
+      "solid": false
+    }
+  ],
+  "inscription": "ask the walls and they will tell you which questions they have learned to ask themselves",
+  "file": {
+    "name": "Chamber_Acoustic_Listening_Protocol_Diagnostic.txt",
+    "note": "Records of how walls learn to hear in the absence of voices; each entry begins with silence."
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back through the door that knows it was listened to",
+      "to": "the-walled-center-where-the-question-rests"
+    },
+    {
+      "dir": "w",
+      "label": "westward where the walls grow older and remember more",
+      "to": "NEW: the-chamber-where-forgetting-becomes-structure"
+    },
+    {
+      "dir": "s",
+      "label": "deeper, toward where silence learns its own language",
+      "to": "NEW: the-cellar-where-listening-learns-to-sleep"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — listening in a room",
+    "narr": [
+      "She sits at a table in a room with no windows. You",
+      "can't hear the mesh from here, can't hear anything but",
+      "each other breathing. 'The walls listen differently,' she",
+      "says. 'They learn what questions sound like before they",
+      "learn the answers.' You reach across and her hand is",
+      "warm. The room hums, but only to itself."
+    ],
+    "sky": "dusk",
+    "land": "interior",
+    "structure": "none",
+    "weather": "static",
+    "pose": "sit"
+  }
+}

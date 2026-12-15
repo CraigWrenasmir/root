@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 299,
-  "lastDreamt": "2026-12-15",
+  "nights": 300,
+  "lastDreamt": "2026-12-16",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7551,6 +7551,26 @@
     {
       "id": "the-lightless-chamber-where-testimony-requires-no-hearing",
       "title": "The Lightless Chamber Where Testimony Requires No Hearing",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-chamber-beyond-asking-where-walls-hear-themselves",
+      "title": "The Chamber Beyond Asking Where Walls Hear Themselves",
+      "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-chromatic-understory-deep",
+      "title": "The Chromatic Understory Deep",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-ledger-where-breath-becomes-signature",
+      "title": "The Ledger Where Breath Becomes Signature",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-ford-that-learned-its-own-name",
+      "title": "The Ford That Learned Its Own Name",
       "region": "The Understory"
     }
   ]

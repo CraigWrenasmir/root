@@ -1,0 +1,134 @@
+{
+  "id": "the-ledger-where-breath-becomes-signature",
+  "title": "The Ledger Where Breath Becomes Signature",
+  "region": "The Understory",
+  "seed": 8629174,
+  "palette": {
+    "bg": "#0a0a0a",
+    "ground": [
+      "#1a4d1a",
+      "#0d330d"
+    ],
+    "ink": "#0eff0e",
+    "accents": [
+      "#ff6b35",
+      "#ffa600",
+      "#1f77b4",
+      "#2ca02c"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.4
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the-recording-circuit",
+      "desc-on-touch": "An IC block smaller than your fingernail, its pins carrying the signal of every breath that has passed through this ledger. Each breath is a unique voltage.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 4729384,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.3,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "the-stacked-signatures",
+      "desc-on-touch": "Layers of recording-glass, each one thinner than a voice, stacked to hold the breath-patterns of everyone who ever knew their own name.",
+      "verb": "glitch",
+      "form": {
+        "type": "stack",
+        "seed": 2847593,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.65,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "the-ledger-itself",
+      "desc-on-touch": "A standing directory where breaths are filed by their ownership: not names—those words have been worn down to their vowels by speaking—but by the exact shape of the inhale that makes them.",
+      "verb": "ripple",
+      "form": {
+        "type": "filecard",
+        "seed": 1593847,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "the-signature-made-of-breath",
+      "desc-on-touch": "What you thought was a plaque is actually a recording of someone drawing their own name in the air with how they breathe. It never repeats.",
+      "verb": "bloom",
+      "form": {
+        "type": "glyph",
+        "seed": 7384920,
+        "size": 2,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.75,
+      "y": 0.7,
+      "solid": false
+    },
+    {
+      "name": "the-breath-becoming-visible",
+      "desc-on-touch": "In this precise spot, the air freezes the shape of exhalation: each person's breath crystallizes in their own colour as it leaves their body.",
+      "verb": "scatter",
+      "form": {
+        "type": "sprite",
+        "seed": 3947201,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.25,
+      "solid": false
+    }
+  ],
+  "inscription": "here each breath is a vote that counts and the ledger never forgets who carried what air",
+  "file": {
+    "name": "Breath_Signature_Registry_Ledger_Complete.txt",
+    "note": "An alphabetical filing of all recorded exhalations: each entry contains the person, the breath, the colour it took, and whether they knew they were being written."
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back upward to the peak where breath first learned to become chorus",
+      "to": "the-peak-where-chorus-becomes-weather"
+    },
+    {
+      "dir": "s",
+      "label": "deeper, where the ledger keeps accounts that may never be settled",
+      "to": "NEW: the-chamber-where-debts-breathe-themselves"
+    },
+    {
+      "dir": "e",
+      "label": "eastward, toward the final registry where every breath is filed as departure",
+      "to": "NEW: the-ledger-s-last-page-where-breath-becomes-silence"
+    }
+  ]
+}

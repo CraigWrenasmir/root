@@ -1,0 +1,116 @@
+{
+  "id": "the-ford-that-learned-its-own-name",
+  "title": "The Ford That Learned Its Own Name",
+  "region": "The Understory",
+  "seed": 1847293,
+  "palette": {
+    "bg": "#c4b8a0",
+    "ground": [
+      "#8b7765",
+      "#5a7a8a"
+    ],
+    "ink": "#2d2416",
+    "accents": [
+      "#1f4d6d",
+      "#8b6f47",
+      "#4a7c5a",
+      "#d4a574"
+    ]
+  },
+  "ground": {
+    "motif": "ripple",
+    "density": 0.2
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "the-naming-stone",
+      "desc-on-touch": "A flat rock worn into a seat by water and use. The first time someone sat here and thought their own name, the stone remembered it. Now it carries all the names this ford has learned about itself.",
+      "verb": "reverie",
+      "form": {
+        "type": "pool",
+        "seed": 2938471,
+        "size": 2,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the-crossing-mark",
+      "desc-on-touch": "Where the water wears a path through the stones: a line the ford drew of itself, the first letter of its own unspoken name.",
+      "verb": "open",
+      "form": {
+        "type": "glyph",
+        "seed": 1847293,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.25,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the-shallow-knowing",
+      "desc-on-touch": "The water here runs clear enough that you can see to the bottom: it shows you the ford's own reflection of itself, a mirror held up by the learned act of flowing.",
+      "verb": "ripple",
+      "form": {
+        "type": "arch",
+        "seed": 3729483,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.5,
+      "solid": false
+    }
+  ],
+  "inscription": "the ford learned its own name the moment it realized it was not the water and not the stone but the place where they agreed to meet",
+  "file": {
+    "name": "Ford_Naming_Moment_Water_Testament.txt",
+    "note": "A single entry, undated, that the ford wrote about itself: how it knew it had become something that could be called."
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back upstream to where paths remember they are water",
+      "to": "the-road-s-memory-of-being-stone"
+    },
+    {
+      "dir": "n",
+      "label": "northward, deeper into the country where other waters have learned to speak their own names",
+      "to": "NEW: the-confluence-where-names-gather-and-become-river"
+    },
+    {
+      "dir": "e",
+      "label": "eastward, where the ford leads into lands that reflect what they are called",
+      "to": "NEW: the-country-where-names-teach-the-earth-its-shape"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — in the ford at grey water",
+    "narr": [
+      "You're both in the shallow, the water cold on your",
+      "legs. She stands still, looking down at the stones. 'What",
+      "do you think it calls itself?' she asks. You can't answer.",
+      "She reaches down, traces a line in the sand with her",
+      "finger. 'I think it learned to listen before it learned",
+      "to speak. That's how naming really works.'"
+    ],
+    "sky": "overcast",
+    "land": "water",
+    "structure": "none",
+    "weather": "none",
+    "pose": "wade"
+  }
+}

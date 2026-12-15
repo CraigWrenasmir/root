@@ -1,0 +1,150 @@
+{
+  "id": "the-chromatic-understory-deep",
+  "title": "The Chromatic Understory Deep",
+  "region": "The Understory",
+  "seed": 2947103,
+  "palette": {
+    "bg": "#f5e6d3",
+    "ground": [
+      "#8b7355",
+      "#4a7c59"
+    ],
+    "ink": "#0d1b2a",
+    "accents": [
+      "#2d5a9e",
+      "#d4a574",
+      "#6fa86f",
+      "#c9612a"
+    ]
+  },
+  "ground": {
+    "motif": "canopy",
+    "density": 0.7
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "the-color-knowing-root",
+      "desc-on-touch": "A twisted eucalyptus root, its bark worn translucent, that speaks in wavelengths instead of words. Each band of its grain holds a different frequency.",
+      "verb": "hum",
+      "form": {
+        "type": "burl",
+        "seed": 5029847,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.4,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "the-light-prisming-chamber",
+      "desc-on-touch": "Where a gap in the canopy lets day through, it has separated into every colour the understory knows. You see your hand in seven different lights.",
+      "verb": "reverie",
+      "form": {
+        "type": "arch",
+        "seed": 7384920,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.65,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the-chromatic-ledger",
+      "desc-on-touch": "A standing list of all the hues this place has ever seen and sorted itself by: not alphabetically, but by how they made the forest feel.",
+      "verb": "ripple",
+      "form": {
+        "type": "filecard",
+        "seed": 1748203,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.2,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "the-layered-colour-strata",
+      "desc-on-touch": "Blocks of increasingly deep color, each layer a different depth: surface green, mid-shade emerald, shadow-green where the floor colour lives.",
+      "verb": "glitch",
+      "form": {
+        "type": "stack",
+        "seed": 3847562,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.75,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "the-falling-spectrum",
+      "desc-on-touch": "Leaves suspended in a column, each holding a moment of the light that made it what colour it became. Time and hue are the same here.",
+      "verb": "scatter",
+      "form": {
+        "type": "sprite",
+        "seed": 2639481,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.2,
+      "solid": false
+    }
+  ],
+  "inscription": "here color learned to call itself by what it feels like, not what it is",
+  "file": {
+    "name": "Chromatic_Descent_Wavelength_Translation_Deep.mp3",
+    "note": "Recording of the understory speaking in hues; play it in darkness and your eyes will remember colours you have never seen."
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back upward to where colour still speaks with the forest",
+      "to": "the-prismatic-understory-where-hues-grow-wild"
+    },
+    {
+      "dir": "e",
+      "label": "deeper still, where colours learn to taste themselves",
+      "to": "NEW: the-chamber-where-colour-becomes-flavour"
+    },
+    {
+      "dir": "n",
+      "label": "toward the canopy light where hues remember being scattered",
+      "to": "NEW: the-canopy-gap-where-prisms-first-learned-to-dream"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — in the deep shade beneath leaves",
+    "narr": [
+      "You're both standing in the green-shadow, where light",
+      "comes down in stripes. She holds a leaf up to the gap",
+      "and it goes translucent, the light pouring through. 'Look',",
+      "she says. 'What colour is it?' You can't answer; it's",
+      "every colour and none. She smiles. 'That's what the",
+      "archive keeps trying to tell us - the question is colour.'"
+    ],
+    "sky": "day",
+    "land": "forest",
+    "structure": "none",
+    "weather": "motes",
+    "pose": "wade"
+  }
+}
