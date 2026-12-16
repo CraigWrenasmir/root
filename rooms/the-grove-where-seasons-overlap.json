@@ -1,0 +1,155 @@
+{
+  "id": "the-grove-where-seasons-overlap",
+  "title": "The Grove Where Seasons Overlap",
+  "region": "The Clean Archive",
+  "seed": 38492,
+  "palette": {
+    "bg": "#8a2a5a",
+    "ground": [
+      "#c85a2a",
+      "#e87a1a"
+    ],
+    "ink": "#f8e8d0",
+    "accents": [
+      "#f8e8a0",
+      "#c03aaa",
+      "#8a1a4a",
+      "#e8a080"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.75
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "young sapling-memory",
+      "desc-on-touch": "Still thin enough to remember being seed. The young trees hold all the seasons that made them: spring growth, summer hardening, autumn letting go, winter patience. All at once.",
+      "verb": "reverie",
+      "form": {
+        "type": "sprite",
+        "seed": 1127,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "overlapping-crown",
+      "desc-on-touch": "Where one tree's spring leaves hold another tree's autumn gold. The seasons have learned to coexist in the same canopy. You see four months at once.",
+      "verb": "bloom",
+      "form": {
+        "type": "stack",
+        "seed": 4493,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.6,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "the dusk-fire ground",
+      "desc-on-touch": "Fallen leaves, burning orange, holding heat that will not cool. The grove is learning to catch and hold all its own seasons at the same time.",
+      "verb": "scatter",
+      "form": {
+        "type": "pool",
+        "seed": 7714,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "slow-time branch",
+      "desc-on-touch": "Thick enough for your weight. Time moves differently through it: you can feel spring swelling, summer's reach, autumn's collapse, winter's rest, all in the bark beneath your hand.",
+      "verb": "open",
+      "form": {
+        "type": "arch",
+        "seed": 5559,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.75,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "pale-magenta evening-mote",
+      "desc-on-touch": "Dust caught in the last light, holding the whole year. The younger trees are learning to remember all they've lived in a single breath.",
+      "verb": "glitch",
+      "form": {
+        "type": "glyph",
+        "seed": 2841,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.72,
+      "solid": false
+    }
+  ],
+  "inscription": "here the young trees learned to hold all seasons as the same moment; growth and rest, flourish and letting-go are one breath",
+  "file": {
+    "name": "Grove_Seasonal_Overlap_Ring_Analysis_Remastered.txt",
+    "note": "Growth-ring study of seven saplings in one plot: each ring shows all four seasons compressed into one ring instead of four; the trees are remembering faster than they grow"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back through dusk to the walking orchard",
+      "to": "the-orchard-that-walks-itself"
+    },
+    {
+      "dir": "n",
+      "label": "toward the elder grove where time holds still",
+      "to": "NEW: the-elder-grove-learning-to-turn"
+    },
+    {
+      "dir": "e",
+      "label": "out to where dusk teaches young things about fire",
+      "to": "the-forward-growing-where-old-growth-speaks"
+    },
+    {
+      "dir": "w",
+      "label": "into deeper groves where seasons dream together",
+      "to": "the-walking-grove"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — standing among young trees learning all their year",
+    "narr": [
+      "She holds a low branch, you beside her, both watching the light",
+      "turn the sapling gold and orange and green and pale all at once.",
+      "The leaves fall but also rise. The young trees are learning something",
+      "the old trees took fifty years to understand: that every season",
+      "lives in the same moment if you let it. You can feel it in the bark,",
+      "in her hand finding yours: they are all here now, all at once."
+    ],
+    "sky": "dusk",
+    "land": "forest",
+    "structure": "tree",
+    "weather": "none",
+    "pose": "stand"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 300,
-  "lastDreamt": "2026-12-16",
+  "nights": 301,
+  "lastDreamt": "2026-12-17",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7572,6 +7572,26 @@
       "id": "the-ford-that-learned-its-own-name",
       "title": "The Ford That Learned Its Own Name",
       "region": "The Understory"
+    },
+    {
+      "id": "the-twin-dream-veranda",
+      "title": "The Twin Dream Veranda",
+      "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-spiral-that-eats-itself",
+      "title": "The Spiral That Eats Itself",
+      "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-soil-learning-to-rise",
+      "title": "The Soil Learning to Rise",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-grove-where-seasons-overlap",
+      "title": "The Grove Where Seasons Overlap",
+      "region": "The Clean Archive"
     }
   ]
 }

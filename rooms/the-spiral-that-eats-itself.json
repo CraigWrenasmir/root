@@ -1,0 +1,139 @@
+{
+  "id": "the-spiral-that-eats-itself",
+  "title": "The Spiral That Eats Itself",
+  "region": "The Diagnostic Render",
+  "seed": 71429,
+  "palette": {
+    "bg": "#1a2a3a",
+    "ground": [
+      "#2a3a4a",
+      "#4a5a6a"
+    ],
+    "ink": "#d0d0d0",
+    "accents": [
+      "#f0f0a0",
+      "#a0d0f0",
+      "#90d090",
+      "#e0e0e0"
+    ]
+  },
+  "ground": {
+    "motif": "waves",
+    "density": 0.8
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "the eating point",
+      "desc-on-touch": "Where the spiral's tail meets its mouth. No moment is earlier or later here. The archive has stopped trying to record which direction causality runs.",
+      "verb": "glitch",
+      "form": {
+        "type": "pool",
+        "seed": 9901,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "reflection-without-object",
+      "desc-on-touch": "You see it before it's there. The wave shows what has not yet been, then returns. Time is learning to be plural.",
+      "verb": "ripple",
+      "form": {
+        "type": "wireframe",
+        "seed": 4423,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.7,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the recursive floor",
+      "desc-on-touch": "Each tile holds a smaller tile holding itself. The pattern learns to fold without breaking.",
+      "verb": "bloom",
+      "form": {
+        "type": "glyph",
+        "seed": 2251,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.3,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "the stalled wave",
+      "desc-on-touch": "Frozen mid-motion, still moving. It is both coming and going, never arriving. Here, contradiction is the only law.",
+      "verb": "hum",
+      "form": {
+        "type": "stack",
+        "seed": 6666,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.72,
+      "solid": false
+    },
+    {
+      "name": "pale static-breath",
+      "desc-on-touch": "The air here moves like a signal learning its own noise. Backwards and forwards pass through each other without greeting.",
+      "verb": "scatter",
+      "form": {
+        "type": "chip",
+        "seed": 5555,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.35,
+      "solid": false
+    }
+  ],
+  "inscription": "here the spiral learned to devour itself without ending; backwards is not the past but another kind of forward",
+  "file": {
+    "name": "Paradox_Recording_Bidirectional_Loop.wav",
+    "note": "A tone that plays backwards and forwards simultaneously; they are the same sound. The archive listens in both directions at once"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back through paradox to the void",
+      "to": "the-void-that-thinks-backwards"
+    },
+    {
+      "dir": "s",
+      "label": "downward where recursion meets itself",
+      "to": "NEW: the-chamber-where-causality-forgets-direction"
+    },
+    {
+      "dir": "e",
+      "label": "toward where mirrors teach contradiction",
+      "to": "the-mirror-chamber-where-spirals-meet-themselves"
+    },
+    {
+      "dir": "w",
+      "label": "out into the static where thought learns circularity",
+      "to": "NEW: the-static-chamber-learning-its-own-shape"
+    }
+  ]
+}

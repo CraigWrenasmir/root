@@ -1,0 +1,155 @@
+{
+  "id": "the-twin-dream-veranda",
+  "title": "The Twin Dream Veranda",
+  "region": "The Diagnostic Render",
+  "seed": 42857,
+  "palette": {
+    "bg": "#a8c5a0",
+    "ground": [
+      "#7cb87c",
+      "#6fa86f"
+    ],
+    "ink": "#3a4a3a",
+    "accents": [
+      "#e8d8a0",
+      "#a8c8e8",
+      "#b8d8b8",
+      "#9db89d"
+    ]
+  },
+  "ground": {
+    "motif": "canopy",
+    "density": 0.6
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "mirrored threshold",
+      "desc-on-touch": "You stand where two veranda-dreams learned the same silence. The boards beneath hold both dawns at once.",
+      "verb": "bloom",
+      "form": {
+        "type": "arch",
+        "seed": 7721,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the sleep-chair",
+      "desc-on-touch": "Woven rush, holding the weight of two separate sleeps. The fabric remembers which direction each dream entered from.",
+      "verb": "reverie",
+      "form": {
+        "type": "house",
+        "seed": 3344,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.3,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "pale railing",
+      "desc-on-touch": "Weathered wood learning to hold two gazes at once. Where the rail bends, the light bends with it.",
+      "verb": "hum",
+      "form": {
+        "type": "stack",
+        "seed": 5509,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.7,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "dappled floor",
+      "desc-on-touch": "Shadows of canopy-leaves, never settling on a single shape. Here, light learned to hold itself uncertain.",
+      "verb": "scatter",
+      "form": {
+        "type": "pool",
+        "seed": 1188,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.68,
+      "solid": false
+    },
+    {
+      "name": "silver-green fern",
+      "desc-on-touch": "Growing between the boards. The frond reads both directions; both are home.",
+      "verb": "open",
+      "form": {
+        "type": "sprite",
+        "seed": 8847,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.25,
+      "y": 0.72,
+      "solid": false
+    }
+  ],
+  "inscription": "here two sleeps learned to dream in unison; the veranda holds both dawns without choosing",
+  "file": {
+    "name": "Twin_Dream_Recording_Composite_Low.mp3",
+    "note": "Two sleep-breath channels overlaid: neither one alone, both at once; the deck-boards creak in one rhythm"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back through daylight to the lattice",
+      "to": "the-dream-lattice-center"
+    },
+    {
+      "dir": "e",
+      "label": "deeper toward where shadows learn to hold colour",
+      "to": "NEW: the-chamber-where-dusk-becomes-waking"
+    },
+    {
+      "dir": "w",
+      "label": "out to the veranda's edge where birds return",
+      "to": "the-pale-archive-zenith"
+    },
+    {
+      "dir": "n",
+      "label": "upward where the canopy learns its own shape",
+      "to": "NEW: the-high-leaf-chamber"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — the veranda where both sleeps held",
+    "narr": [
+      "She sits in the rush chair, you on the rail, both looking",
+      "out at the same light cutting the same way across the boards.",
+      "Neither of you speaking, but the silence is two silences",
+      "learning to be one. Petals fall through the candlelight,",
+      "settling on her shoulder, on your hand, in the same soft pile.",
+      "You have never felt so separate and so held."
+    ],
+    "sky": "dusk",
+    "land": "interior",
+    "structure": "none",
+    "weather": "petals",
+    "pose": "sit"
+  }
+}
