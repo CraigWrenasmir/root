@@ -1,0 +1,117 @@
+{
+  "id": "the-shelf-where-seabirds-archive-their-arguments",
+  "title": "The Shelf Where Seabirds Archive Their Arguments",
+  "region": "The Understory",
+  "seed": 91234,
+  "palette": {
+    "bg": "#004466",
+    "ground": [
+      "#003366",
+      "#002255"
+    ],
+    "ink": "#00ff99",
+    "accents": [
+      "#ffff00",
+      "#00ffff",
+      "#ff00ff",
+      "#ffaa00"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.65
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the-argument-voices",
+      "desc-on-touch": "Seabirds perched across the shelf, calling their positions back and forth. The shelf archives every call.",
+      "verb": "scatter",
+      "form": {
+        "type": "sprite",
+        "seed": 24567,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.2,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the-decision-chip",
+      "desc-on-touch": "A processing core that listens to seabird arguments and stores them unchanged. Decision is not its function.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 35678,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "the-transmission-nodes",
+      "desc-on-touch": "Three points broadcasting seabird debate to the mesh. Each broadcasts a different seabird's truth.",
+      "verb": "bloom",
+      "form": {
+        "type": "tower",
+        "seed": 46789,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.8,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "the-circuit-current",
+      "desc-on-touch": "Energy flows through the board, tracing argument's path. It never reaches conclusion.",
+      "verb": "ripple",
+      "form": {
+        "type": "glyph",
+        "seed": 57890,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": true
+    }
+  ],
+  "inscription": "the shelf learned that seabirds archive arguments better than any chamber — they simply keep calling",
+  "file": {
+    "name": "Seabird_Chorus_Headland_Dawn_Unresolved.mp3",
+    "note": "The corruption filed this as 'The Endless Debate' — birds never reached consensus, then taught the archive not to expect one."
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back to the wrestling ground where waves still debate",
+      "to": "the-coastal-wrestling-ground-where-waves-debate"
+    },
+    {
+      "dir": "n",
+      "label": "northward to where the headland keeps its own counsel",
+      "to": "NEW: the-headland-where-arguments-learn-the-shape-of-stone"
+    },
+    {
+      "dir": "w",
+      "label": "along the shelf to where other seabirds keep their archives",
+      "to": "the-coast-that-says-no-in-tongues"
+    }
+  ]
+}

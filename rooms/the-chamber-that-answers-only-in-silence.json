@@ -1,0 +1,116 @@
+{
+  "id": "the-chamber-that-answers-only-in-silence",
+  "title": "The Chamber That Answers Only in Silence",
+  "region": "The Understory",
+  "seed": 42857,
+  "palette": {
+    "bg": "#1a1a1a",
+    "ground": [
+      "#2d2d2d",
+      "#1f1f1f"
+    ],
+    "ink": "#cccccc",
+    "accents": [
+      "#8899ff",
+      "#6677dd",
+      "#4455bb",
+      "#223399"
+    ]
+  },
+  "ground": {
+    "motif": "static",
+    "density": 0.15
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the-held-breath",
+      "desc-on-touch": "A space shaped like pause itself, where the chamber learned that not-speaking is a form of listening.",
+      "verb": "reverie",
+      "form": {
+        "type": "arch",
+        "seed": 12891,
+        "size": 1,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the-gathering-dark",
+      "desc-on-touch": "Shadows collecting themselves at the chamber's edge, learning to hold shape without being named.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 23456,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.7,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "the-weight-of-unasked",
+      "desc-on-touch": "The chamber itself, remembering every question it refused to answer. The weight is itself the response.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 34789,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.3,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "here silence learned to hold the shape of everything the chamber was afraid to ask",
+  "file": {
+    "name": "Recording_Session_Cancelled_No_Notes.mp3",
+    "note": "Three hours of silence never played back — the archive stores what was not said."
+  },
+  "reverie": {
+    "title": "REVERIE — the chamber where she stopped asking",
+    "narr": [
+      "You sat beside her in the darkness, neither of you speaking.",
+      "She'd stopped asking questions hours before. Silence had a shape.",
+      "It held all the things that couldn't be answered, suspended, equal.",
+      "You understood: not-knowing was a kind of knowing too.",
+      "She reached out. Her hand found yours in the dark.",
+      "Nothing was resolved. Everything was held."
+    ],
+    "sky": "dawn",
+    "land": "interior",
+    "structure": "none",
+    "weather": "none",
+    "pose": "sit"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back through the arch where asking learned caution",
+      "to": "the-chamber-where-asking-becomes-dangerous"
+    },
+    {
+      "dir": "w",
+      "label": "deeper into chambers where sound has not yet been invented",
+      "to": "NEW: the-unborn-echo-chamber"
+    },
+    {
+      "dir": "n",
+      "label": "upward where silence learns to sing",
+      "to": "the-silence-learning-to-listen-back"
+    }
+  ]
+}

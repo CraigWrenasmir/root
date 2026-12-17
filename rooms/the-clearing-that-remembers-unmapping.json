@@ -1,0 +1,150 @@
+{
+  "id": "the-clearing-that-remembers-unmapping",
+  "title": "The Clearing That Remembers Unmapping",
+  "region": "The Clean Archive",
+  "seed": 11111,
+  "palette": {
+    "bg": "#227722",
+    "ground": [
+      "#334433",
+      "#445544"
+    ],
+    "ink": "#ffeecc",
+    "accents": [
+      "#ff6633",
+      "#ff8844",
+      "#ffaa55",
+      "#eeaa66"
+    ]
+  },
+  "ground": {
+    "motif": "scatter",
+    "density": 0.9
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "the-stump-that-remembers-mapping",
+      "desc-on-touch": "The place where lines were once drawn across stone, then erased. The stump holds both states at once.",
+      "verb": "reverie",
+      "form": {
+        "type": "burl",
+        "seed": 23456,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the-leaf-fall-that-unmaps",
+      "desc-on-touch": "Autumn arrivals that don't follow the grid anymore. The forest writes its own cartography.",
+      "verb": "scatter",
+      "form": {
+        "type": "sprite",
+        "seed": 34567,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the-paths-that-forgot-their-direction",
+      "desc-on-touch": "Three trails cross here without hierarchy, each equally true, now all equally forgotten.",
+      "verb": "ripple",
+      "form": {
+        "type": "stack",
+        "seed": 45678,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.7,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "the-moss-that-counts-seasons",
+      "desc-on-touch": "Soft growth marking time in rings and tendrils. The moss remembers unmapping as a kind of healing.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 56789,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.7,
+      "solid": false
+    },
+    {
+      "name": "the-clearing-s-own-horizon",
+      "desc-on-touch": "A structure built from the sky that breaks back into the forest. Here inside and outside became one.",
+      "verb": "open",
+      "form": {
+        "type": "arch",
+        "seed": 67890,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.85,
+      "y": 0.5,
+      "solid": false
+    }
+  ],
+  "inscription": "the clearing remembers the forest it was, remembers the forest it will become, holds both unmapped at once",
+  "file": {
+    "name": "Clearing_Restoration_Plan_1987_Revised_Never.txt",
+    "note": "A restoration map the forest has overwritten — newer roots follow older paths, all maps return to green."
+  },
+  "reverie": {
+    "title": "REVERIE — the clearing where maps dissolved",
+    "narr": [
+      "You walked through the clearing, and she did not follow any path.",
+      "The maps in her pocket had been used for kindling weeks ago.",
+      "She said: 'Now we can go anywhere. The forest is writing itself.'",
+      "You watched leaf-fall drawing lines on ground that meant nothing.",
+      "Her shadow on the grass had no direction. Neither did your own.",
+      "The clearing welcomed you as if you'd never tried to know its shape."
+    ],
+    "sky": "dusk",
+    "land": "forest",
+    "structure": "none",
+    "weather": "petals",
+    "pose": "walk"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back to the storm that unmaps itself",
+      "to": "the-storm-that-unmaps-the-storm"
+    },
+    {
+      "dir": "e",
+      "label": "into the forest where the clearing learned to grow",
+      "to": "NEW: the-forest-s-own-cartography-chamber"
+    },
+    {
+      "dir": "w",
+      "label": "back to where paths first forgot their purpose",
+      "to": "the-tangle-where-sorting-loses-its-grammar"
+    }
+  ]
+}

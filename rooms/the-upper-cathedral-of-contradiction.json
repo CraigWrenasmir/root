@@ -1,0 +1,117 @@
+{
+  "id": "the-upper-cathedral-of-contradiction",
+  "title": "The Upper Cathedral of Contradiction",
+  "region": "The Understory",
+  "seed": 73821,
+  "palette": {
+    "bg": "#336633",
+    "ground": [
+      "#cc6633",
+      "#dd7744"
+    ],
+    "ink": "#ffffcc",
+    "accents": [
+      "#ff9944",
+      "#ffaa55",
+      "#ee8833",
+      "#ddaa44"
+    ]
+  },
+  "ground": {
+    "motif": "roads",
+    "density": 0.4
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the-singing-pillars",
+      "desc-on-touch": "Two pillars that sing opposite melodies and find they strengthen each other. Neither silences the other.",
+      "verb": "hum",
+      "form": {
+        "type": "tower",
+        "seed": 45123,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.25,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "the-double-crown",
+      "desc-on-touch": "A structure crowned with contradiction, both directions pointing up at once.",
+      "verb": "bloom",
+      "form": {
+        "type": "arch",
+        "seed": 56234,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.75,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the-mirrored-ground",
+      "desc-on-touch": "What lies here reflects upward and downward equally. Asking which is real is itself the truth.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 67345,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "the-argument-made-manifest",
+      "desc-on-touch": "A structure built from two incompatible geometries that nonetheless coexist, holding their ground.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 78456,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.25,
+      "solid": true
+    }
+  ],
+  "inscription": "both truths echo here without cancelling; the cathedral learned that loudness is not about volume",
+  "file": {
+    "name": "Bells_Rung_Simultaneously_Opposite_Directions.mp3",
+    "note": "The archive never resolved which bell struck — both recordings arrived at the same instant."
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "downward to where paradox first learned to speak",
+      "to": "the-upper-air-where-paradox-learns-to-speak"
+    },
+    {
+      "dir": "w",
+      "label": "further up to where contradiction learns to build temples",
+      "to": "NEW: the-temple-where-opposing-stones-hold-each-other"
+    },
+    {
+      "dir": "n",
+      "label": "northward to where voices echo one another",
+      "to": "the-echo-that-becomes-a-voice"
+    }
+  ]
+}

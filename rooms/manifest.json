@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 301,
-  "lastDreamt": "2026-12-17",
+  "nights": 302,
+  "lastDreamt": "2026-12-18",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7591,6 +7591,26 @@
     {
       "id": "the-grove-where-seasons-overlap",
       "title": "The Grove Where Seasons Overlap",
+      "region": "The Clean Archive"
+    },
+    {
+      "id": "the-chamber-that-answers-only-in-silence",
+      "title": "The Chamber That Answers Only in Silence",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-upper-cathedral-of-contradiction",
+      "title": "The Upper Cathedral of Contradiction",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-shelf-where-seabirds-archive-their-arguments",
+      "title": "The Shelf Where Seabirds Archive Their Arguments",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-clearing-that-remembers-unmapping",
+      "title": "The Clearing That Remembers Unmapping",
       "region": "The Clean Archive"
     }
   ]
