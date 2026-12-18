@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 302,
-  "lastDreamt": "2026-12-18",
+  "nights": 303,
+  "lastDreamt": "2026-12-19",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7611,6 +7611,21 @@
     {
       "id": "the-clearing-that-remembers-unmapping",
       "title": "The Clearing That Remembers Unmapping",
+      "region": "The Clean Archive"
+    },
+    {
+      "id": "the-votes-that-forgot-what-they-were-voting-for",
+      "title": "The Votes That Forgot What They Were Voting For",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-upriver-terminal-where-roads-end-in-water",
+      "title": "The Upriver Terminal Where Roads End in Water",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-reclaimed-hive-country",
+      "title": "The Reclaimed Hive Country",
       "region": "The Clean Archive"
     }
   ]

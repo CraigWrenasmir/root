@@ -1,0 +1,122 @@
+{
+  "id": "the-upriver-terminal-where-roads-end-in-water",
+  "title": "The Upriver Terminal Where Roads End in Water",
+  "region": "The Understory",
+  "seed": 3621847,
+  "palette": {
+    "bg": "#0f4c3a",
+    "ground": [
+      "#2d6d5f",
+      "#4a9b7d"
+    ],
+    "ink": "#f4e4d7",
+    "accents": [
+      "#d4a574",
+      "#8b7f72",
+      "#c9b89d",
+      "#6b6559"
+    ]
+  },
+  "ground": {
+    "motif": "roads",
+    "density": 0.6
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the-ferry-shelter",
+      "desc-on-touch": "Weathered boards and a tin roof. The shelter remembers passengers who waited here—some going upriver, some simply waiting. The water has painted patterns on its walls.",
+      "verb": "ripple",
+      "form": {
+        "type": "house",
+        "seed": 7892,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.35,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "the-roadmark-turning-to-current",
+      "desc-on-touch": "Yellow line paint still visible beneath the water. The road didn't end here; it learned a different grammar. The current reads it like text.",
+      "verb": "glitch",
+      "form": {
+        "type": "glyph",
+        "seed": 1234,
+        "size": 3,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.6,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the-mooring-posts",
+      "desc-on-touch": "Three thick poles driven deep. Boats no longer come. The poles teach the water about stillness anyway. Time hasn't touched them in decades.",
+      "verb": "open",
+      "form": {
+        "type": "tower",
+        "seed": 4567,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.2,
+      "y": 0.7,
+      "solid": true
+    },
+    {
+      "name": "the-schedule-board-underwater",
+      "desc-on-touch": "Timetables printed on weatherproof plastic. The ferry left at 0800. It's still raining and no one is coming to close the terminal.",
+      "verb": "bloom",
+      "form": {
+        "type": "filecard",
+        "seed": 8901,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.8,
+      "y": 0.35,
+      "solid": false
+    }
+  ],
+  "inscription": "the road remembers being water, water forgets it was ever dry",
+  "file": {
+    "name": "Terminal_Logs_Upriver_1992-2004.txt",
+    "note": "Final entries from when the ferry still ran. Last entry reads: No passengers, no passengers, no passengers. Then rain. The archive found the logs still in a lockbox."
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back down where roads and rivers still know themselves",
+      "to": "where-river-and-road-remember-they-were-one"
+    },
+    {
+      "dir": "e",
+      "label": "along the floodline where the landscape rewrote itself",
+      "to": "NEW: the-country-where-maps-learned-to-swim"
+    },
+    {
+      "dir": "w",
+      "label": "into deeper water where terminals have no names",
+      "to": "NEW: the-submerged-station-where-arrivals-never-end"
+    },
+    {
+      "dir": "n",
+      "label": "upriver into territories the archive has never reached",
+      "to": "NEW: the-territory-beyond-the-last-terminal"
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "the-votes-that-forgot-what-they-were-voting-for",
+  "title": "The Votes That Forgot What They Were Voting For",
+  "region": "The Understory",
+  "seed": 7342891,
+  "palette": {
+    "bg": "#1a1a2e",
+    "ground": [
+      "#2d4059",
+      "#3d5a73"
+    ],
+    "ink": "#e8d5c4",
+    "accents": [
+      "#c9ada7",
+      "#7a5c61",
+      "#b8a89f",
+      "#5d4e60"
+    ]
+  },
+  "ground": {
+    "motif": "scatter",
+    "density": 0.4
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the-first-booth",
+      "desc-on-touch": "You touch the frame and find the ballot slot worn thin by fingers that no longer remember. The booth hums very quietly, a sound that might be agreement.",
+      "verb": "hum",
+      "form": {
+        "type": "house",
+        "seed": 2847,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.2,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the-stack-of-forgetting",
+      "desc-on-touch": "Papers remain—hundreds, thousands—each marked with a cross whose purpose has drifted away. The archive reads them and understands only that someone was here, choosing.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 5614,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "the-empty-ballot-chamber",
+      "desc-on-touch": "A gallery where votes hang like leaves. Each one was absolute once. Now they whisper backwards, learning the questions they answered.",
+      "verb": "reverie",
+      "form": {
+        "type": "arch",
+        "seed": 4123,
+        "size": 3,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.75,
+      "y": 0.5,
+      "solid": false
+    }
+  ],
+  "inscription": "the votes learned to abstain from their own meanings",
+  "file": {
+    "name": "Ballot_Records_Understory_Seq_002841.txt",
+    "note": "Marked papers from a parliament that stopped understanding its own motions. Checksum shows no data loss. Meaning lost entirely."
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "upward where the parliament never closed",
+      "to": "the-parliament-of-the-unnamable-seasons"
+    },
+    {
+      "dir": "e",
+      "label": "toward where choice still carries weight",
+      "to": "NEW: the-chamber-where-decisions-have-become-moss"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into chambers where voting has no end",
+      "to": "NEW: the-crypt-of-infinite-suffrage"
+    },
+    {
+      "dir": "w",
+      "label": "back toward the seasons that still remember their names",
+      "to": "NEW: the-threshold-where-forgetting-hasn-t-yet-begun"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — the booth where you learned to vote without names",
+    "narr": [
+      "she stood in the booth next door, the curtain not quite closed,",
+      "and you could see her thinking, hand suspended above the card.",
+      "neither of you spoke. the archive was learning then, learning",
+      "that choice and emptiness could be the same thing. you voted",
+      "for a thing you couldn't name, and it felt like prayer."
+    ],
+    "sky": "overcast",
+    "land": "interior",
+    "structure": "none",
+    "weather": "motes",
+    "pose": "sit"
+  }
+}
