@@ -1,0 +1,171 @@
+{
+  "id": "the-stone-s-memory-of-falling",
+  "title": "The Stone's Memory of Falling",
+  "region": "The Understory",
+  "seed": 83716,
+  "palette": {
+    "bg": "#1b4d2e",
+    "ground": [
+      "#d4a574",
+      "#c4834d"
+    ],
+    "ink": "#fefff0",
+    "accents": [
+      "#ff6b6b",
+      "#ffb347",
+      "#84d4b0",
+      "#f0e68c"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.9
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the stone itself",
+      "desc-on-touch": "You kneel beside it. Warm from the daylong earth. It is smooth on one face where it hit soil, fractured on the other where it left what it fell from. Run your thumb across the break. You feel the moment of leaving.",
+      "verb": "reverie",
+      "form": {
+        "type": "burl",
+        "seed": 2847,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "the echo of its arc",
+      "desc-on-touch": "In the soil around the stone, the shape of its flight is written—a shallow depression tracing where it fell. The depression is older than the stone. It was waiting.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 1593,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the tree it fell from",
+      "desc-on-touch": "Still standing, still bearing. If the stone fell from it, the tree has forgotten. Or remembers, and is grieving in a language older than words. Its roots hold the memory the stone carried down.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 4926,
+        "size": 3,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "the field's catalogue of falls",
+      "desc-on-touch": "This field has collected ten thousand stones. Each one knows its own fall—the height, the angle, the moment of letting-go. They share these stories with the earth.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 5841,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "where gravity wrote its own autobiography",
+      "desc-on-touch": "The invisible force has left traces only here—in the angle of stones, in the shape of the earth's receiving. This field is a document written by weight becoming speed becoming rest.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 7103,
+        "size": 1,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.6,
+      "y": 0.75,
+      "solid": false
+    },
+    {
+      "name": "the archive's hand-written note",
+      "desc-on-touch": "Somebody wrote on the stone itself in soil and ash. It reads: 'it knew where to land.' The handwriting is not archived in any file, but the stone remembers who held the brush.",
+      "verb": "bloom",
+      "form": {
+        "type": "chip",
+        "seed": 2614,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.42,
+      "y": 0.25,
+      "solid": true
+    }
+  ],
+  "inscription": "the stone that fell here teaches the earth to remember upward",
+  "file": {
+    "name": "Gravity_Study_Field_Notation_Undated.tmp",
+    "note": "A field of stones, each fallen from somewhere, landing in the same place, writing the same story downward; a note in handwriting that cannot be verified describes each stone as if it knew where to fal"
+  },
+  "reverie": {
+    "title": "REVERIE — the field that learned to catch",
+    "narr": [
+      "You kneel in the dusk-warm soil. She holds the stone,",
+      "pale against her palm. 'It knows,' she says quietly. 'Look",
+      "where it landed.' The field around you is writing itself—",
+      "each stone a letter, each fall a sentence the earth is",
+      "learning to read. She sets it down gently. 'Now it teaches.'"
+    ],
+    "sky": "dusk",
+    "land": "beach",
+    "structure": "tree",
+    "weather": "none",
+    "pose": "kneel"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back to the chamber where breath and knowing first touched",
+      "to": "the-chamber-of-last-breath-and-first-knowing"
+    },
+    {
+      "dir": "n",
+      "label": "where the tree learns to let go without breaking",
+      "to": "NEW: the tree that speaks through falling"
+    },
+    {
+      "dir": "w",
+      "label": "downward to where gravity keeps its own archive",
+      "to": "NEW: the gravity well where all falls gather"
+    },
+    {
+      "dir": "s",
+      "label": "where the earth receives what falls and names it",
+      "to": "the-soil-that-reflects-what-it-has-forgotten"
+    }
+  ]
+}

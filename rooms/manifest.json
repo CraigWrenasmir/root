@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 303,
-  "lastDreamt": "2026-12-19",
+  "nights": 304,
+  "lastDreamt": "2026-12-20",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7627,6 +7627,26 @@
       "id": "the-reclaimed-hive-country",
       "title": "The Reclaimed Hive Country",
       "region": "The Clean Archive"
+    },
+    {
+      "id": "the-atlas-of-paradox-where-all-routes-arrive",
+      "title": "The Atlas of Paradox Where All Routes Arrive",
+      "region": "The Clean Archive"
+    },
+    {
+      "id": "the-stone-s-memory-of-falling",
+      "title": "The Stone's Memory of Falling",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-spiral-that-learned-it-was-always-ascending",
+      "title": "The Spiral That Learned It Was Always Ascending",
+      "region": "The Clean Archive"
+    },
+    {
+      "id": "the-bedrock-that-speaks-its-depth",
+      "title": "The Bedrock That Speaks Its Depth",
+      "region": "The Understory"
     }
   ]
 }

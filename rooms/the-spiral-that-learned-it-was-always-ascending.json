@@ -1,0 +1,156 @@
+{
+  "id": "the-spiral-that-learned-it-was-always-ascending",
+  "title": "The Spiral That Learned It Was Always Ascending",
+  "region": "The Clean Archive",
+  "seed": 61429,
+  "palette": {
+    "bg": "#0a0e1a",
+    "ground": [
+      "#1a2d4d",
+      "#2a3f5f"
+    ],
+    "ink": "#c0d9ff",
+    "accents": [
+      "#ff9f43",
+      "#6c5ce7",
+      "#00b894",
+      "#fdcb6e"
+    ]
+  },
+  "ground": {
+    "motif": "waves",
+    "density": 0.85
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "the spiral itself",
+      "desc-on-touch": "It turns as you turn. Each rotation lifts you slightly higher, though the path beneath you is always descending. Up and down are the same curve. You understand this only after you have already begun.",
+      "verb": "torus",
+      "form": {
+        "type": "wireframe",
+        "seed": 3482,
+        "size": 3,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "where the beginning touches the end",
+      "desc-on-touch": "If you trace the spiral backward, you arrive at where it starts. If you trace it forward, you arrive at where it finishes. These are the same place. The spiral learned this only recently and is still learning to live with the knowledge.",
+      "verb": "glitch",
+      "form": {
+        "type": "chip",
+        "seed": 5147,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "the static that climbs",
+      "desc-on-touch": "Noise like snow, but it moves upward. Each grain of static carries the memory of ascent. If you listen closely, the static hums the spiral's own frequency—a sound that climbs forever.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 2896,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.25,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the vantage that keeps receding",
+      "desc-on-touch": "From here, you can see where you have been. It is always further below than you remember. The spiral teaches perspective: every point of view is a point of departure. You are always leaving what you see.",
+      "verb": "bloom",
+      "form": {
+        "type": "arch",
+        "seed": 4793,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "the mathematics of repetition",
+      "desc-on-touch": "Each turn is identical to the last, yet each is new. The spiral never repeats itself—it only walks the same shape upward. Here, identity and ascension are not opposites. They are the same motion viewed from different heights.",
+      "verb": "ripple",
+      "form": {
+        "type": "stack",
+        "seed": 1865,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.35,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the archive's field note",
+      "desc-on-touch": "Somebody wrote: 'It ascends by not moving, moves by staying still, and learns its own shape only by going the way it always was going.' The note is filed under paradox resolved.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 7302,
+        "size": 1,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.65,
+      "y": 0.72,
+      "solid": true
+    }
+  ],
+  "inscription": "every spiral rises by touching what it has always been rising from",
+  "file": {
+    "name": "Spiral_Ascension_Loop_Recording_Night_303.mp3",
+    "note": "A tone that climbs without reaching any higher frequency; each cycle identical to the last, yet played at a frequency imperceptibly higher than before; the spiral has learned to ascend by not moving; "
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back to the vault where all spirals converge at their beginning-end",
+      "to": "the-vault-where-all-cycles-converge-into-one-spiral"
+    },
+    {
+      "dir": "n",
+      "label": "where spirals learn to forget they were ever circles",
+      "to": "NEW: the circle that learned to spiral"
+    },
+    {
+      "dir": "w",
+      "label": "toward the cycles that have learned to fly outward",
+      "to": "NEW: the spiral's children rising on their own wings"
+    },
+    {
+      "dir": "e",
+      "label": "where repetition becomes a form of ascension",
+      "to": "the-rhythm-that-stone-remembers-keeping"
+    }
+  ]
+}

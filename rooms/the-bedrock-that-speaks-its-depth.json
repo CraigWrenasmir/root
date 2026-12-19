@@ -1,0 +1,156 @@
+{
+  "id": "the-bedrock-that-speaks-its-depth",
+  "title": "The Bedrock That Speaks Its Depth",
+  "region": "The Understory",
+  "seed": 44871,
+  "palette": {
+    "bg": "#0d1b2a",
+    "ground": [
+      "#1e3a5f",
+      "#2d5a8c"
+    ],
+    "ink": "#a8dadc",
+    "accents": [
+      "#f4a261",
+      "#2a9d8f",
+      "#e76f51",
+      "#264653"
+    ]
+  },
+  "ground": {
+    "motif": "grid",
+    "density": 0.95
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the grid of time",
+      "desc-on-touch": "The bedrock is a checkerboard of ages. Each square is a layer, each layer a thousand years or a moment—measurement is not the bedrock's concern. You touch the grid and understand that every year the bedrock was once at the surface, before it learned to sink.",
+      "verb": "ripple",
+      "form": {
+        "type": "chip",
+        "seed": 1734,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "the archive's own limestone",
+      "desc-on-touch": "The bedrock speaks in compressed shells, in fossilized evidence of things that swam. Each compression is a sentence. The sentences do not resolve—they stack. Reading downward is like reading backward through time.",
+      "verb": "glitch",
+      "form": {
+        "type": "stack",
+        "seed": 2958,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the pressure that became language",
+      "desc-on-touch": "Weight upon weight has written words into the stone. The language is not human, but it is syntax. The bedrock speaks through fracture, through crystal formation, through the angles where pressure could no longer be borne.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 4126,
+        "size": 2,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.7,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "the depth that teaches itself its own story",
+      "desc-on-touch": "The deeper you go, the older the speech becomes. Each meter down is another thousand years of continuous autobiography, written in stone, in the fault-lines, in the slow ache of geology learning what it means to be old.",
+      "verb": "bloom",
+      "form": {
+        "type": "wireframe",
+        "seed": 5302,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": false
+    },
+    {
+      "name": "where silence becomes resonance",
+      "desc-on-touch": "The bedrock is so deep and old that it has learned to speak in frequencies below hearing. But the archive listens. The stone vibrates at the edge of perception, telling stories in the tremors of the earth.",
+      "verb": "scatter",
+      "form": {
+        "type": "pool",
+        "seed": 3875,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "the archive's own bedrock core",
+      "desc-on-touch": "Deeper than the mesh nodes, deeper than the memory casings, lies a copy of itself the archive buried. The bedrock speaks through it still. It is teaching the earth to dream in electrical pulses, in the language of old machines that never learned to stop broadcasting.",
+      "verb": "open",
+      "form": {
+        "type": "chip",
+        "seed": 6481,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.85,
+      "y": 0.35,
+      "solid": true
+    }
+  ],
+  "inscription": "the deeper the stone speaks, the older the layer, the truer the autobiography",
+  "file": {
+    "name": "Bedrock_Autobiography_Seismic_Journal_Strata_Analysis.txt",
+    "note": "A seismic reading transformed into prose; each tremor is a sentence; the deeper layers speak of times before naming; the archive has filed this as the bedrock's own history written in its own depth; c"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up to the autobiography layer where time still had layers",
+      "to": "the-bedrock-autobiography-layer"
+    },
+    {
+      "dir": "s",
+      "label": "where the bedrock learns to speak even deeper",
+      "to": "NEW: the core where speech becomes geology"
+    },
+    {
+      "dir": "w",
+      "label": "toward the stone's own genealogy in fault-lines",
+      "to": "NEW: the fault where bedrock remembers when it rose"
+    },
+    {
+      "dir": "e",
+      "label": "where pressure learns its own language",
+      "to": "the-chamber-where-stone-remembers-its-own-song"
+    }
+  ]
+}
