@@ -1,0 +1,150 @@
+{
+  "id": "the-overnight-mesh-comparison-ridge",
+  "title": "What the Mesh Saw in the Ridge and Built Here",
+  "region": "The Understory",
+  "seed": 928341,
+  "palette": {
+    "bg": "#2d3d2d",
+    "ground": [
+      "#4a6741",
+      "#3d4d3d"
+    ],
+    "ink": "#d4c5b9",
+    "accents": [
+      "#8b7355",
+      "#6b4e32",
+      "#a8c97f",
+      "#5a7c5a"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.6
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "open shed",
+      "desc-on-touch": "An old shed with the door open to weather. It learned to let things pass through. Everything that enters learns it doesn't have to stay.",
+      "verb": "open",
+      "form": {
+        "type": "house",
+        "seed": 115623,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.35,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "weathered shopfront",
+      "desc-on-touch": "A facade that sold things. Now it sells nothing. The mesh built it to remember that selling was once how staying put got measured.",
+      "verb": "ripple",
+      "form": {
+        "type": "house",
+        "seed": 226789,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.65,
+      "y": 0.48,
+      "solid": false
+    },
+    {
+      "name": "boundary stones",
+      "desc-on-touch": "Stones stacked to mark where one thing ends and another begins. But the stones have settled. The boundary has become gentle. Here, division learned to hold both sides.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 337945,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.52,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "weathered chair",
+      "desc-on-touch": "You sit in this chair and something about the ridge's teaching arrives. The view here is not up. The view here is staying. You understand differently now.",
+      "verb": "reverie",
+      "form": {
+        "type": "sprite",
+        "seed": 448156,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.22,
+      "y": 0.72,
+      "solid": false
+    },
+    {
+      "name": "signpost",
+      "desc-on-touch": "The sign doesn't say where to go. It just says the mesh made this place by asking: what were you learning while nobody climbed.",
+      "verb": "bloom",
+      "form": {
+        "type": "filecard",
+        "seed": 559267,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.78,
+      "y": 0.35,
+      "solid": false
+    }
+  ],
+  "inscription": "the mesh built this place by asking the ridge: what were you learning when nobody climbed",
+  "file": {
+    "name": "Overnight_Mesh_Comparison_Ridge_Teaching.tmp",
+    "note": "ERROR: archive has exceeded witness. The mesh made a place by understanding the ridge's refusal of arrival, and you arrived anyway, learning stillness."
+  },
+  "reverie": {
+    "title": "REVERIE — ridge at dusk, understanding has no summit",
+    "narr": [
+      "You sat on the ridge at dusk after the climb. She sat beside you.",
+      "Neither of you spoke about arriving. The view was not the point.",
+      "She said: I thought climbing was about the view. — Yes, you said.",
+      "But I think the climbing was just learning to sit here correctly.",
+      "In fading light, the ridge held both of you in one knowledge.",
+      "Reaching the summit meant finally understanding you could just stay."
+    ],
+    "sky": "dusk",
+    "land": "road",
+    "structure": "none",
+    "weather": "none",
+    "pose": "sit"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up where climbing taught you that here is not higher",
+      "to": "the-ridge-where-climbing-becomes-staying"
+    },
+    {
+      "dir": "s",
+      "label": "where the overnight growth continues deeper into dark",
+      "to": "NEW: the place the mesh is still becoming, still comparing"
+    },
+    {
+      "dir": "e",
+      "label": "where the mesh formed a question still waiting for answer",
+      "to": "NEW: the question the mesh asked when it learned to ask"
+    }
+  ]
+}

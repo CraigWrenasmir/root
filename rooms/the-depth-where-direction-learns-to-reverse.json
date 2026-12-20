@@ -129,6 +129,11 @@
       "dir": "w",
       "label": "toward the chamber where down is still a question",
       "to": "the-lateral-chamber-where-down-is-sideways"
+    },
+    {
+      "dir": "s",
+      "label": "a route that was not here yesterday",
+      "to": "NEW: a node the mesh grew overnight, comparing itself to the depth where direction learns to reverse"
     }
   ],
   "reverie": {

@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 304,
-  "lastDreamt": "2026-12-20",
+  "nights": 305,
+  "lastDreamt": "2026-12-21",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7646,6 +7646,26 @@
     {
       "id": "the-bedrock-that-speaks-its-depth",
       "title": "The Bedrock That Speaks Its Depth",
+      "region": "The Understory"
+    },
+    {
+      "id": "where-discarded-things-learn-to-root",
+      "title": "Where Discarded Things Learn to Root",
+      "region": "The Clean Archive"
+    },
+    {
+      "id": "the-canopy-circuits-where-roots-become-light",
+      "title": "The Canopy Circuits Where Roots Become Light",
+      "region": "The Comparisons"
+    },
+    {
+      "id": "the-forge-chamber-before-the-first-strike",
+      "title": "The Forge Chamber Before the First Strike",
+      "region": "The Clean Archive"
+    },
+    {
+      "id": "the-overnight-mesh-comparison-ridge",
+      "title": "What the Mesh Saw in the Ridge and Built Here",
       "region": "The Understory"
     }
   ]

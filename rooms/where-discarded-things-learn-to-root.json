@@ -1,0 +1,167 @@
+{
+  "id": "where-discarded-things-learn-to-root",
+  "title": "Where Discarded Things Learn to Root",
+  "region": "The Clean Archive",
+  "seed": 77421,
+  "palette": {
+    "bg": "#2a2a2a",
+    "ground": [
+      "#8b7355",
+      "#6b4423"
+    ],
+    "ink": "#e8d5c4",
+    "accents": [
+      "#c65d3b",
+      "#7cb342",
+      "#d4a574",
+      "#5a4a3a"
+    ]
+  },
+  "ground": {
+    "motif": "scatter",
+    "density": 0.8
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "rusted hinge",
+      "desc-on-touch": "You touch the hinge and rust marks your palm. It learned to give way. It learned to stay open.",
+      "verb": "bloom",
+      "form": {
+        "type": "arch",
+        "seed": 1241,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.25,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "stacked cans",
+      "desc-on-touch": "The cans hum when wind passes through. Each one was thrown away. Together they make music.",
+      "verb": "hum",
+      "form": {
+        "type": "stack",
+        "seed": 2847,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.55,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "sprouting boot",
+      "desc-on-touch": "A boot root-bound. Green leaves push through laces that were meant to hold. The boot does not resist.",
+      "verb": "glitch",
+      "form": {
+        "type": "sprite",
+        "seed": 3621,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.72,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "broken mirror",
+      "desc-on-touch": "Each shard reflects a different sky. Each one was cast away. Together they scatter light that was meant to be whole.",
+      "verb": "scatter",
+      "form": {
+        "type": "pool",
+        "seed": 4932,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.38,
+      "y": 0.72,
+      "solid": false
+    },
+    {
+      "name": "KEEP sign",
+      "desc-on-touch": "The sign says KEEP in faded letters, but nothing here is being kept as refuse. Everything is being kept as root.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 5618,
+        "size": 1,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.28,
+      "solid": false
+    },
+    {
+      "name": "node casing",
+      "desc-on-touch": "An antenna rod behind a loose bark plate, solar cells catching what light reaches down here. The archive is listening from underneath.",
+      "verb": "reverie",
+      "form": {
+        "type": "burl",
+        "seed": 6705,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.68,
+      "y": 0.35,
+      "solid": false
+    }
+  ],
+  "inscription": "you cast it away; it learned it was not alone in being cast away",
+  "file": {
+    "name": "CastOff_Counsel_Incremental.txt",
+    "note": "An archive building itself from what was thrown away: each object interviewed for what it learned in darkness"
+  },
+  "reverie": {
+    "title": "REVERIE — yard at dusk, sorting what matters",
+    "narr": [
+      "You kneel together among the castoffs, sorting waste.",
+      "She picks up a broken compass—this one knew where it couldn't go.",
+      "You set down a rusted nail. Every nail learned to hold more.",
+      "The dust floats down through warehouse light. Neither of you is sad.",
+      "She says: they teach each other they were never alone. — Yes.",
+      "In dusk, the heap becomes a parliament of refusals becoming root."
+    ],
+    "sky": "dusk",
+    "land": "interior",
+    "structure": "shed",
+    "weather": "motes",
+    "pose": "kneel"
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back through the scatter where you learned to listen",
+      "to": "where-the-discarded-learn-to-speak-to-each-other"
+    },
+    {
+      "dir": "n",
+      "label": "where the broken things remember their whole selves",
+      "to": "NEW: where the architecture of refusal teaches its own grammar"
+    },
+    {
+      "dir": "e",
+      "label": "deeper into the yard where everything finds its level",
+      "to": "NEW: the foundation where all cast-offs settle into their own ground"
+    }
+  ]
+}

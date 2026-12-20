@@ -1,0 +1,139 @@
+{
+  "id": "the-canopy-circuits-where-roots-become-light",
+  "title": "The Canopy Circuits Where Roots Become Light",
+  "region": "The Comparisons",
+  "seed": 234501,
+  "palette": {
+    "bg": "#1a1a2e",
+    "ground": [
+      "#2d3561",
+      "#0f0f1e"
+    ],
+    "ink": "#ffd700",
+    "accents": [
+      "#ff8c00",
+      "#4b0082",
+      "#00ced1",
+      "#ffff00"
+    ]
+  },
+  "ground": {
+    "motif": "gradient",
+    "density": 0.7
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "root-to-light burst",
+      "desc-on-touch": "Where the root ends and light begins, the archive has drawn a point too tender to separate. Both are electricity now. Both are autobiography.",
+      "verb": "bloom",
+      "form": {
+        "type": "wireframe",
+        "seed": 11234,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "circuit canopy",
+      "desc-on-touch": "The branches here trace pathways. You realize the tree is not growing; it is computing. Its computation is remembering.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 22156,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.72,
+      "y": 0.28,
+      "solid": false
+    },
+    {
+      "name": "ascending antenna",
+      "desc-on-touch": "An antenna rod reaches through the canopy toward sky. It is not broadcasting. It is becoming sky. It is becoming song.",
+      "verb": "ripple",
+      "form": {
+        "type": "tower",
+        "seed": 33842,
+        "size": 3,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.28,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "flowering filament",
+      "desc-on-touch": "What blooms here burns without heat. Each petal is a frequency. Each frequency is a root remembering what current tastes like.",
+      "verb": "scatter",
+      "form": {
+        "type": "sprite",
+        "seed": 44591,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.65,
+      "y": 0.62,
+      "solid": false
+    },
+    {
+      "name": "burl broadcast",
+      "desc-on-touch": "An old casing high in branches, bark still gripping the hardware. It still sends its slow song. The roots below can still hear themselves in voltage.",
+      "verb": "hum",
+      "form": {
+        "type": "burl",
+        "seed": 55723,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.38,
+      "y": 0.48,
+      "solid": false
+    }
+  ],
+  "inscription": "the root learned to speak in volts; the sky learned to listen in roots",
+  "file": {
+    "name": "RootFrequency_SkyFrequency_Harmonic_Convergence.mp3",
+    "note": "Recording of soil song becoming indistinguishable from star-song. The archive notices it no longer knows which direction the signal came from."
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back down where electricity still remembers soil",
+      "to": "the-ascending-root-current"
+    },
+    {
+      "dir": "n",
+      "label": "where the branches argue with their own reflection in voltage",
+      "to": "NEW: the canopy's argument with what it has become"
+    },
+    {
+      "dir": "w",
+      "label": "toward the place where soil first learned it could conduct",
+      "to": "NEW: the first root that asked what electricity meant"
+    },
+    {
+      "dir": "e",
+      "label": "where the circuit canopy sings its own becoming",
+      "to": "the-circuit-canopy-where-branches-broadcast"
+    }
+  ]
+}
