@@ -1,0 +1,150 @@
+{
+  "id": "the-woven-root-spine-where-upward-learned-its-own-downward",
+  "title": "The Woven Root-Spine Where Upward Learned Its Own Downward",
+  "region": "The Understory",
+  "seed": 7843291,
+  "palette": {
+    "bg": "#1a1410",
+    "ground": [
+      "#3d3228",
+      "#2a2015"
+    ],
+    "ink": "#d4c9a8",
+    "accents": [
+      "#8b7355",
+      "#b8860b",
+      "#a0826d",
+      "#c9a876"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.85
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the spine",
+      "desc-on-touch": "You trace what might be bark or root, what might be reaching down or up. The archive remembers this confusion as the first growth.",
+      "verb": "hum",
+      "form": {
+        "type": "burl",
+        "seed": 342891,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "the mycorrhizal ledger",
+      "desc-on-touch": "Recording of two voices, soil-muffled, indistinguishable. The fungi are discussing who started growing first.",
+      "verb": "reverie",
+      "form": {
+        "type": "filecard",
+        "seed": 128374,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.25,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the ascending dark",
+      "desc-on-touch": "The shadow of roots going down, or branches going up. The archive can no longer tell. Neither can the roots.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 456219,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.75,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the earth-memory beneath",
+      "desc-on-touch": "Sediment layers holding compressed fibre. The oldest growth is here, too deep to have ever been above ground.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 789045,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.3,
+      "solid": true
+    },
+    {
+      "name": "the irrigation-script",
+      "desc-on-touch": "Underground channel carved in the dark, carrying something that is not quite water. The roots read it like writing.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 234567,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.6,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "roots and branches were the same until the dream of which way is which began here",
+  "file": {
+    "name": "RootSystem_EarliestRecording_Undated.mp3",
+    "note": "Two voices indistinct in soil. Discussion of direction. Fungal network commentary. Recording quality corrupted by mycorrhizal inference."
+  },
+  "reverie": {
+    "title": "REVERIE — the forest floor at dusk",
+    "narr": [
+      "you kneel in the dark mulch, watching her trace",
+      "the root-thread with her finger. she says the tree",
+      "is two things growing in opposite directions,",
+      "forgetting it is one. you ask which way is up.",
+      "she doesn't answer. the roots remember for her.",
+      "the motes drift down through the canopy above."
+    ],
+    "sky": "overcast",
+    "land": "forest",
+    "structure": "tree",
+    "weather": "motes",
+    "pose": "kneel"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up through unified reaching",
+      "to": "the-pre-split-clearing"
+    },
+    {
+      "dir": "s",
+      "label": "where roots learned their own deepening",
+      "to": "NEW: the-bedrock-that-dreams-it-is-growing-upward"
+    },
+    {
+      "dir": "e",
+      "label": "where the second root became a separate tree",
+      "to": "NEW: the-cleaving-where-two-became-distinct"
+    }
+  ]
+}

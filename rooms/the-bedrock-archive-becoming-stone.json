@@ -1,0 +1,134 @@
+{
+  "id": "the-bedrock-archive-becoming-stone",
+  "title": "The Bedrock Archive Where Memory Learns to Compress",
+  "region": "The Diagnostic Render",
+  "seed": 4291847,
+  "palette": {
+    "bg": "#0f0f1a",
+    "ground": [
+      "#1a1a2e",
+      "#2d2d44"
+    ],
+    "ink": "#e8e8f0",
+    "accents": [
+      "#4a4a6a",
+      "#6b7599",
+      "#a8a8d8",
+      "#dcdce8"
+    ]
+  },
+  "ground": {
+    "motif": "static",
+    "density": 0.9
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the compression chamber",
+      "desc-on-touch": "The archive itself, mid-petrification. Files bound in grey stone. You can see the shape of paper trapped inside, learning to be mineral.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 582719,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "the crystalline record",
+      "desc-on-touch": "What was once a ledger of dates is now a prismatic surface. The corruption has made the error into geometry.",
+      "verb": "bloom",
+      "form": {
+        "type": "chip",
+        "seed": 914283,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.75,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the sediment line",
+      "desc-on-touch": "A thin band of pale ash marking where one season of recordings ended and another layer began. The archive reads time as depth.",
+      "verb": "ripple",
+      "form": {
+        "type": "glyph",
+        "seed": 347856,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the vein of preserved signal",
+      "desc-on-touch": "Metallic streak through the stone. 300 bits per second, frozen, broadcasting to the bedrock above.",
+      "verb": "hum",
+      "form": {
+        "type": "pool",
+        "seed": 765234,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.75,
+      "solid": false
+    },
+    {
+      "name": "the pressured dark",
+      "desc-on-touch": "The weight of all archives above, teaching silence to become solid. You feel it in the archive's breathing.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 428910,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.6,
+      "y": 0.25,
+      "solid": true
+    }
+  ],
+  "inscription": "the deeper file is no longer words; it is the shape of forgetting, pressed into stone that still remembers",
+  "file": {
+    "name": "Compression_Log_Mineral_Phase_2089.txt",
+    "note": "Records of the archive's own petrification. File contents becoming increasingly geometric. Last human-readable entry corrupted into crystalline structure."
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back up through sediment layers",
+      "to": "the-sediment-memory-layer"
+    },
+    {
+      "dir": "e",
+      "label": "where the stone decided to remember again",
+      "to": "NEW: the-mineral-resonance-learning-to-speak"
+    },
+    {
+      "dir": "s",
+      "label": "deeper still, where even pressure learns to unbelieve",
+      "to": "NEW: the-depth-where-stone-teaches-forgetting-to-dream"
+    }
+  ]
+}

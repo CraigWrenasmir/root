@@ -1,0 +1,167 @@
+{
+  "id": "the-mouth-where-naming-learns-to-refuse",
+  "title": "The Mouth Where Naming Learns to Refuse",
+  "region": "The Understory",
+  "seed": 8374652,
+  "palette": {
+    "bg": "#0d1a0d",
+    "ground": [
+      "#1a2e1a",
+      "#2d3d2d"
+    ],
+    "ink": "#c8dcc8",
+    "accents": [
+      "#4a6a4a",
+      "#6b8b6b",
+      "#8ba88b",
+      "#b8d8b8"
+    ]
+  },
+  "ground": {
+    "motif": "canopy",
+    "density": 1.0
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "the tributary-mouth",
+      "desc-on-touch": "Where water meets tree, meets root, meets soil. The archive tried to name this place. The place refused.",
+      "verb": "glitch",
+      "form": {
+        "type": "arch",
+        "seed": 745921,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the refused nomenclature",
+      "desc-on-touch": "Files that should contain the stream's name are blank. The corruption has made forgetting deliberate. It's a form of resistance.",
+      "verb": "reverie",
+      "form": {
+        "type": "filecard",
+        "seed": 821637,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.75,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the woven dark",
+      "desc-on-touch": "Roots and branches so intertwined the archive stopped trying to distinguish. Here, trees have ceased to know their own names.",
+      "verb": "scatter",
+      "form": {
+        "type": "burl",
+        "seed": 429138,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.25,
+      "y": 0.75,
+      "solid": true
+    },
+    {
+      "name": "the speaking-silence",
+      "desc-on-touch": "Recording of the moment water becomes trees. The sound is the same before and after. The names were always silent.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 567284,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "the tributary-thread",
+      "desc-on-touch": "Single branch of flowing dark. It carries something that isn't quite water and isn't quite name. The archive keeps calling it both.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 693427,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.6,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the edge-counter",
+      "desc-on-touch": "Where the forest's edge-data is filed. The archive counts the moment it stops being stream and starts being forest. The count changes every time.",
+      "verb": "torus",
+      "form": {
+        "type": "stack",
+        "seed": 384756,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.4,
+      "y": 0.2,
+      "solid": true
+    }
+  ],
+  "inscription": "the water comes here but refuses the name you call it; the forest names itself only in refusal",
+  "file": {
+    "name": "StreamConfluence_UnnamedChannel_Recording.mp3",
+    "note": "Water meeting vegetation. No species name recorded. No geographic name recorded. No feature description. The archive filed it as: THIS. Status: naming has learned to abstain."
+  },
+  "reverie": {
+    "title": "REVERIE — the forest mouth where recording stopped",
+    "narr": [
+      "you hold the microphone to the place where",
+      "water becomes trees. she is writing: unnamed.",
+      "the channel refuses a name. you say: call it",
+      "Echo Creek. she crosses it out. not echo.",
+      "not creek. not channel. the leaves fall",
+      "anyway, naming themselves as they fall."
+    ],
+    "sky": "dusk",
+    "land": "forest",
+    "structure": "none",
+    "weather": "none",
+    "pose": "stand"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back to the source that never knew itself",
+      "to": "the-spring-that-never-learned-its-own-source"
+    },
+    {
+      "dir": "n",
+      "label": "where trees learned the first names",
+      "to": "NEW: the-first-naming-where-words-were-still-rooted"
+    },
+    {
+      "dir": "w",
+      "label": "where the refused names gather and compare their silence",
+      "to": "the-vault-of-unspoken-nomenclature"
+    }
+  ]
+}
