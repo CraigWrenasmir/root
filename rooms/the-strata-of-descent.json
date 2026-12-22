@@ -1,0 +1,134 @@
+{
+  "id": "the-strata-of-descent",
+  "title": "The Strata of Descent",
+  "region": "The Understory",
+  "seed": 5432109,
+  "palette": {
+    "bg": "#2a3a1f",
+    "ground": [
+      "#6b8e23",
+      "#8b9d5c"
+    ],
+    "ink": "#e8f0d8",
+    "accents": [
+      "#4a6b1e",
+      "#7a9d3d",
+      "#a8c46b",
+      "#d4e8b8"
+    ]
+  },
+  "ground": {
+    "motif": "contour",
+    "density": 0.8
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "exposed stratum",
+      "desc-on-touch": "A vertical wall of earth shows the compressed history—clay bands, sand layers, root horizons ancient and recent, a seam of charcoal from a fire no one recalls. Each layer is a year the archive did not write down, but you can read it with your fingers.",
+      "verb": "open",
+      "form": {
+        "type": "wireframe",
+        "seed": 1357924,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "descending path",
+      "desc-on-touch": "Steps cut into the bank—some stone, some wooden, some just worn earth—descending at angles that suggest the land itself is reading downward. A rope is fastened at intervals. Someone has been walking this for years.",
+      "verb": "ripple",
+      "form": {
+        "type": "arch",
+        "seed": 2468135,
+        "size": 1,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "eucalyptus roots",
+      "desc-on-touch": "Massive root systems exposed by excavation, pale and gnarled, still drawing water from depths the strata measure. The wood is silver-grey, and bark sheds in pale sheets—the tree learning to let go while holding on.",
+      "verb": "bloom",
+      "form": {
+        "type": "burl",
+        "seed": 3579246,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.75,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "sediment pool",
+      "desc-on-touch": "Where water has pooled in a hollow of the descent, collecting soil and sand in layers—a micro-archive of recent weeks. Fallen leaves float on its surface, contributing their own strata. The pool is teaching itself to become bedrock.",
+      "verb": "glitch",
+      "form": {
+        "type": "pool",
+        "seed": 4680357,
+        "size": 1,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.2,
+      "y": 0.75,
+      "solid": false
+    },
+    {
+      "name": "burial marker",
+      "desc-on-touch": "A scatter of stones arranged in a deliberate pattern—too ordered to be natural, too worn to be recent. Someone marked something here as important, or as needing to stay put. The archive extracted, so the archive must bury.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 5791468,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.65,
+      "y": 0.8,
+      "solid": false
+    }
+  ],
+  "inscription": "the wall reads backward into time; descent is a form of reading",
+  "file": {
+    "name": "Cross-Section_Study_Locality_Unnamed_1973.txt",
+    "note": "Geological notes and depth measurements, the researcher's hand becoming shakier with each entry. The final note says 'stopped digging at 1.8m—something is resisting. Not sure if it is stone or if the "
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back up the wall where extraction began",
+      "to": "the-depth-where-extraction-becomes-burial"
+    },
+    {
+      "dir": "e",
+      "label": "where the strata opens into a chamber",
+      "to": "NEW: the-fossil-chamber-where-layers-dream"
+    },
+    {
+      "dir": "n",
+      "label": "toward the deep eucalyptus roots",
+      "to": "NEW: the-root-warren-where-descent-reverses"
+    }
+  ]
+}

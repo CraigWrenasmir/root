@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 306,
-  "lastDreamt": "2026-12-22",
+  "nights": 307,
+  "lastDreamt": "2026-12-23",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7686,6 +7686,26 @@
     {
       "id": "the-mouth-where-naming-learns-to-refuse",
       "title": "The Mouth Where Naming Learns to Refuse",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-telegraph-corner-where-wires-grew-roots",
+      "title": "The Telegraph Corner Where Wires Grew Roots",
+      "region": "The Unverified"
+    },
+    {
+      "id": "the-stellar-aperture-where-night-has-depth",
+      "title": "The Stellar Aperture Where Night Has Depth",
+      "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-strata-of-descent",
+      "title": "The Strata of Descent",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-field-where-quarried-hearts-were-laid",
+      "title": "The Field Where Quarried Hearts Were Laid",
       "region": "The Understory"
     }
   ]

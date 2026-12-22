@@ -1,0 +1,134 @@
+{
+  "id": "the-stellar-aperture-where-night-has-depth",
+  "title": "The Stellar Aperture Where Night Has Depth",
+  "region": "The Diagnostic Render",
+  "seed": 9876543,
+  "palette": {
+    "bg": "#0a0e1a",
+    "ground": [
+      "#1a2847",
+      "#2d3f5b"
+    ],
+    "ink": "#d4e4f7",
+    "accents": [
+      "#4a90e2",
+      "#7cb9f0",
+      "#a8d8ff",
+      "#ffd700"
+    ]
+  },
+  "ground": {
+    "motif": "circuit",
+    "density": 0.7
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "watcher's hut",
+      "desc-on-touch": "A small stone shelter with a domed roof, too small to stand in fully. The opening faces north. Inside, the walls are scored with marks—the small tallies of nights watched, counting toward something the watcher never spoke.",
+      "verb": "open",
+      "form": {
+        "type": "house",
+        "seed": 2468135,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.4,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "aperture lens",
+      "desc-on-touch": "A brass device mounted on wooden tripod, its lens catching starlight and focusing it. The mechanism is cold, and something about its angle suggests it is still being adjusted—as if the watcher stepped away only moments ago.",
+      "verb": "glitch",
+      "form": {
+        "type": "chip",
+        "seed": 3579246,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.65,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "stellar chart",
+      "desc-on-touch": "Charred paper pinned to a post, the star-map too burned to read clearly. But the hand-drawn constellations remain, corrections made in a different ink, suggestions erased. The sky it maps is not quite the sky above.",
+      "verb": "bloom",
+      "form": {
+        "type": "filecard",
+        "seed": 4680357,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.25,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "signal beacon",
+      "desc-on-touch": "A glass-topped box filled with reflective surfaces, sitting on a stone pillar. At certain angles it catches starlight and returns it. The glass is fogged with dust from decades—or is that the night itself, learning to condense here?",
+      "verb": "hum",
+      "form": {
+        "type": "tower",
+        "seed": 5791468,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.8,
+      "y": 0.6,
+      "solid": true
+    },
+    {
+      "name": "observation platform",
+      "desc-on-touch": "Wooden boards worn smooth by standing, edges rounded by years of barefoot vigil. A rope is tied to the corner—for steadying? For securing? In the splinters you can see the grain of a tree that never learned it would become a viewing place.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 6802579,
+        "size": 1,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "the night opened only after learning which stars do not ask for anything back",
+  "file": {
+    "name": "Aperture_Observatory_Field_Notes_Undated.txt",
+    "note": "Observations of star positions over what appears to be decades, in handwriting that shifts as if the observer aged without leaving. The final entry repeats one coordinate three times, then blank space"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "downward again, where apertures close",
+      "to": "the-night-aperture-chamber"
+    },
+    {
+      "dir": "n",
+      "label": "higher still: where the stars learned their own names",
+      "to": "NEW: the-constellation-forge-where-light-remembers-itself"
+    },
+    {
+      "dir": "e",
+      "label": "along the ridge where watching becomes becoming",
+      "to": "NEW: the-ridge-where-watchers-turn-to-stone"
+    }
+  ]
+}

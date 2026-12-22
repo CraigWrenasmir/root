@@ -1,0 +1,151 @@
+{
+  "id": "the-field-where-quarried-hearts-were-laid",
+  "title": "The Field Where Quarried Hearts Were Laid",
+  "region": "The Understory",
+  "seed": 2109876,
+  "palette": {
+    "bg": "#3a2817",
+    "ground": [
+      "#c8714a",
+      "#d4886b"
+    ],
+    "ink": "#f5e6d3",
+    "accents": [
+      "#8b4513",
+      "#d4886b",
+      "#e8b89f",
+      "#6b3410"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 1.0
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "arranged stones",
+      "desc-on-touch": "Stones laid in careful patterns across the red earth—concentric circles, spirals, broken radiating lines. Some are quarried; some are rough river stone. The arrangement is too deliberate to be chance, too weathered to be recent. It is a place where something was honoured.",
+      "verb": "bloom",
+      "form": {
+        "type": "glyph",
+        "seed": 7654321,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.4,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "quarry tool remains",
+      "desc-on-touch": "Broken implements half-buried—a pick with a cracked haft, a stone hammer worn to smooth curves by thousands of strikes, iron wedges rusted to the colour of blood. They are tools and they are also monuments. Someone left them here deliberately.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 8765432,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.65,
+      "y": 0.6,
+      "solid": true
+    },
+    {
+      "name": "worker's fire scar",
+      "desc-on-touch": "A circular blackening in the earth where fires were kept during extraction. The stone around it is discoloured, cracked by heat and cooling. Charred wood fragments still lie in the ashes. This is where people rested; this is where they cooked meals they barely tasted.",
+      "verb": "hum",
+      "form": {
+        "type": "pool",
+        "seed": 9876543,
+        "size": 1,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.2,
+      "y": 0.7,
+      "solid": false
+    },
+    {
+      "name": "standing stone plinth",
+      "desc-on-touch": "A worked stone block, once square, now canted and moss-soft. Something was mounted on it—holes and weathering suggest an inscription, long since illegible. It faces the quarried face. It is a memorial to the act of extraction itself.",
+      "verb": "ripple",
+      "form": {
+        "type": "tower",
+        "seed": 1098765,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "grief cairn",
+      "desc-on-touch": "A loose mound of stones at the field's edge, too regular to be collapse, each stone placed by a hand that knew the weight of meaning. Some stones are marked with symbols worn smooth. At the top, a stone with a date chiselled in: a year when someone stopped coming.",
+      "verb": "glitch",
+      "form": {
+        "type": "glyph",
+        "seed": 2109876,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.85,
+      "solid": false
+    },
+    {
+      "name": "acacia shelter",
+      "desc-on-touch": "A twisted acacia, ancient and barely alive, its crown bent horizontal by decades of wind. Beneath it, the earth is worn bare by sitting. Someone spent seasons under this tree, watching the stones, the work, the extraction of something that could not be replaced.",
+      "verb": "open",
+      "form": {
+        "type": "sprite",
+        "seed": 3210987,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.35,
+      "solid": false
+    }
+  ],
+  "inscription": "the stones remember who they were before extraction taught them to become a field",
+  "file": {
+    "name": "Quarry_Workers_Register_Names_Undated.txt",
+    "note": "A list of names and dates, most illegible now. At the bottom, in a different hand: 'left one behind. everything here is for them.'"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back to the mountain of their unmade shape",
+      "to": "the-quarry-where-stone-remembers-wearing"
+    },
+    {
+      "dir": "w",
+      "label": "where the extracted stones learned to dream",
+      "to": "NEW: the-field-of-worked-stone-reveries"
+    },
+    {
+      "dir": "n",
+      "label": "toward the ridge where workers once climbed",
+      "to": "NEW: the-workers-ridge-where-paths-converge"
+    }
+  ]
+}

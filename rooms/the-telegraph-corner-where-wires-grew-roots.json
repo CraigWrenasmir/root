@@ -1,0 +1,134 @@
+{
+  "id": "the-telegraph-corner-where-wires-grew-roots",
+  "title": "The Telegraph Corner Where Wires Grew Roots",
+  "region": "The Unverified",
+  "seed": 7342891,
+  "palette": {
+    "bg": "#1a1612",
+    "ground": [
+      "#c9a876",
+      "#8b7355"
+    ],
+    "ink": "#f5e6d3",
+    "accents": [
+      "#d4a574",
+      "#7a6b5d",
+      "#e8d4c4",
+      "#6b5344"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.65
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "telegraph terminus",
+      "desc-on-touch": "Broken ceramic insulators crown weathered wooden cross-arms, wires still tensioned but no signal moving through them. The stone corners where the pole was anchored are now soft with lichen.",
+      "verb": "hum",
+      "form": {
+        "type": "tower",
+        "seed": 1234567,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "theatre rubble",
+      "desc-on-touch": "A foundation of broken brick and twisted steel haunts the flat ground. Two carved sandstone lintels still mark where the entrance must have been. Seedlings root in the gaps.",
+      "verb": "scatter",
+      "form": {
+        "type": "arch",
+        "seed": 2345678,
+        "size": 1,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.7,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "crater unmarked",
+      "desc-on-touch": "A shallow depression in red earth, ringed by flattened grass and stones arranged in a loose circle. It is exactly the shape of something fallen, though no chart names it.",
+      "verb": "glitch",
+      "form": {
+        "type": "pool",
+        "seed": 3456789,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": false
+    },
+    {
+      "name": "sandstone outcrop",
+      "desc-on-touch": "A shoulder of bare rock, weathered clean, where you can read the visible strata—each layer a year the mountain did not move. The stone is warm underhand and remembers being deeper.",
+      "verb": "bloom",
+      "form": {
+        "type": "wireframe",
+        "seed": 4567890,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "overgrown fence",
+      "desc-on-touch": "Wire and wooden posts disappearing into introduced grasses. The fence line marks a boundary that stopped mattering. Something grew along it—a path of its own making.",
+      "verb": "ripple",
+      "form": {
+        "type": "glyph",
+        "seed": 5678901,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.8,
+      "y": 0.3,
+      "solid": false
+    }
+  ],
+  "inscription": "the theatre burned but the crater was always there",
+  "file": {
+    "name": "Telegraph_Station_Logs_1948-1952_Partial.txt",
+    "note": "Incoming messages cease mid-sentence on the final entry. The last visible phrase reads 'signal confirms location' in a hand that stops mid-letter."
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back through the place that wasn't",
+      "to": "hawkesbury-a-place-that-does-not-exist"
+    },
+    {
+      "dir": "e",
+      "label": "where the rail line still remembers running",
+      "to": "NEW: the-abandoned-platform-where-trains-no-longer-dream"
+    },
+    {
+      "dir": "w",
+      "label": "toward the river that changed its mind",
+      "to": "NEW: the-oxbow-where-the-river-learned-to-reverse"
+    }
+  ]
+}
