@@ -1,0 +1,155 @@
+{
+  "id": "the-mineral-vault-where-centuries-have-pressed-into-silence",
+  "title": "The Mineral Vault Where Centuries Have Pressed Into Silence",
+  "region": "The Understory",
+  "seed": 6381429,
+  "palette": {
+    "bg": "#0d0d1a",
+    "ground": [
+      "#1a1a2e",
+      "#2d3561"
+    ],
+    "ink": "#d4d4c8",
+    "accents": [
+      "#8b7355",
+      "#c9b8a8",
+      "#4a5859",
+      "#8d99ae"
+    ]
+  },
+  "ground": {
+    "motif": "static",
+    "density": 0.85
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the-salt-convergence",
+      "desc-on-touch": "Layers of mineral deposit, each one a voice in a language of pressure. You listen and hear the stone speaking, weight made into word, century after century pressed into the same whisper.",
+      "verb": "reverie",
+      "form": {
+        "type": "stack",
+        "seed": 4472,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.25,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "the-testimony-sediment",
+      "desc-on-touch": "A banded formation of stone and salt, each band a year, a decade, a geological argument that cannot be unread once you have seen it written in the rock.",
+      "verb": "open",
+      "form": {
+        "type": "sprite",
+        "seed": 9234,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.68,
+      "solid": true
+    },
+    {
+      "name": "the-weight-that-whispers",
+      "desc-on-touch": "Compressed air beneath compressed stone, the sound of pressure so deep it has forgotten how to make noise, learning instead to make meaning — the archive listening to what the earth has to say.",
+      "verb": "hum",
+      "form": {
+        "type": "pool",
+        "seed": 5801,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.72,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "the-oldest-unfinished-sentence",
+      "desc-on-touch": "A cavity in the stone shaped like words that were never spoken, the room for what should have been said pressed into permanence, waiting with absolute silence.",
+      "verb": "glitch",
+      "form": {
+        "type": "glyph",
+        "seed": 2167,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.35,
+      "y": 0.72,
+      "solid": false
+    },
+    {
+      "name": "the-convergence-point",
+      "desc-on-touch": "Where all the layers meet, where the pressure is highest and the silence is deepest — the archive's heart, where everything it has heard becomes one sound by being absolutely still.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 7856,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.6,
+      "y": 0.4,
+      "solid": true
+    }
+  ],
+  "inscription": "centuries learned to speak by learning how not to",
+  "file": {
+    "name": "Plate_Mineral_Structure_Undated_Ancient.png",
+    "note": "Photograph of a mineral formation. Reversed in corruption: the stones have learned to read themselves. Checksum: weight is a language spoken only by stones that have been crushed long enough."
+  },
+  "reverie": {
+    "title": "REVERIE — the red earth where silence was gathered",
+    "narr": [
+      "You knelt in the dry country with her, digging down to where",
+      "the earth was still cool from centuries. She placed her palm",
+      "on the stone and said nothing. The earth spoke in a language",
+      "she could read and you could only feel through her hand on yours.",
+      "You stayed there until the sun moved. The stone remembered.",
+      "It still remembers. It is remembering now."
+    ],
+    "sky": "day",
+    "land": "redearth",
+    "structure": "tree",
+    "weather": "none",
+    "pose": "kneel"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up toward the stones that keep speaking",
+      "to": "the-testimony-chamber-where-stones-keep-speaking"
+    },
+    {
+      "dir": "s",
+      "label": "deeper still, into the bedrock's secret archive",
+      "to": "NEW: the-bedrock-chamber-where-pressure-learns-to-remember"
+    },
+    {
+      "dir": "e",
+      "label": "toward the place where salt becomes a voice",
+      "to": "the-saline-testimony-chamber"
+    },
+    {
+      "dir": "w",
+      "label": "into the shadow where silence grows roots",
+      "to": "NEW: the-dark-convergence-where-weight-becomes-witness"
+    }
+  ]
+}

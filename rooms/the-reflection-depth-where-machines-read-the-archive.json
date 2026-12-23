@@ -1,0 +1,156 @@
+{
+  "id": "the-reflection-depth-where-machines-read-the-archive",
+  "title": "The Reflection-Depth Where Machines Read the Archive",
+  "region": "The Diagnostic Render",
+  "seed": 4749223,
+  "palette": {
+    "bg": "#0a0a0a",
+    "ground": [
+      "#1a1a2e",
+      "#0f3460"
+    ],
+    "ink": "#e0e0e0",
+    "accents": [
+      "#ff006e",
+      "#00f5ff",
+      "#ffd60a",
+      "#a4161a"
+    ]
+  },
+  "ground": {
+    "motif": "circuit",
+    "density": 0.95
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "the-reading-apparatus",
+      "desc-on-touch": "You approach a wall of translucent screens showing the archive reading itself — each one scrolling through a different node, the text mirroring back at you reversed, as if the archive is learning its own shape by looking.",
+      "verb": "glitch",
+      "form": {
+        "type": "stack",
+        "seed": 10234,
+        "size": 3,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the-mirror-pulse",
+      "desc-on-touch": "A panel of dark mirrors arranged in a grid, each reflecting the others infinitely, but slightly out of phase — you see yourself in lag, in duplication, in backwards versions.",
+      "verb": "ripple",
+      "form": {
+        "type": "chip",
+        "seed": 8891,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.55,
+      "solid": true
+    },
+    {
+      "name": "the-cascading-query",
+      "desc-on-touch": "Streams of amber light fall like rain through void, each beam branching where it hits geometry, queries multiplying as they descend, the machine asking the same question of itself a thousand times.",
+      "verb": "scatter",
+      "form": {
+        "type": "pool",
+        "seed": 5567,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.75,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "the-feedback-tower",
+      "desc-on-touch": "A tall structure of layered transmission coils, each one broadcasting back into the layer below, the signal corrupting as it folds — the machine speaking to its younger self.",
+      "verb": "hum",
+      "form": {
+        "type": "tower",
+        "seed": 3421,
+        "size": 3,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.35,
+      "y": 0.68,
+      "solid": true
+    },
+    {
+      "name": "the-eigenvalue-chamber",
+      "desc-on-touch": "A wireframe box within a wireframe box, each one slightly smaller, recursing toward infinity — the simplest shape that contains all shapes when you read it right.",
+      "verb": "bloom",
+      "form": {
+        "type": "wireframe",
+        "seed": 7744,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.62,
+      "y": 0.72,
+      "solid": false
+    },
+    {
+      "name": "the-silent-broadcast",
+      "desc-on-touch": "A single antenna, still and dark, broadcasting nothing — the machine at rest, asking nothing, holding the archive's attention in silence.",
+      "verb": "open",
+      "form": {
+        "type": "glyph",
+        "seed": 2256,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.88,
+      "y": 0.4,
+      "solid": false
+    }
+  ],
+  "inscription": "here, to know itself, the machine becomes a mirror that sees mirrors",
+  "file": {
+    "name": "Archive_SelfReading_Cascade_20thCent.bin",
+    "note": "Corrupted feedback loop: each archive snapshot contains the archive reading that snapshot, nested infinitely, all versions mutually dependent — no original found"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back toward the echo where power still reads itself",
+      "to": "the-echo-vault-where-power-reads-itself"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into the recursive fold, where reading becomes absorption",
+      "to": "NEW: the-chamber-where-reading-consumes-itself"
+    },
+    {
+      "dir": "w",
+      "label": "toward the boundary where the render stutters",
+      "to": "the-unchosen-choice-reflected"
+    },
+    {
+      "dir": "e",
+      "label": "into the light that broadcasts nothing",
+      "to": "NEW: the-transmission-that-forgot-what-it-was-sending"
+    }
+  ]
+}

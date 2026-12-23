@@ -1,0 +1,155 @@
+{
+  "id": "the-room-where-time-becomes-negotiable",
+  "title": "The Room Where Time Becomes Negotiable",
+  "region": "The Understory",
+  "seed": 2847561,
+  "palette": {
+    "bg": "#1a1a2e",
+    "ground": [
+      "#16213e",
+      "#0f3460"
+    ],
+    "ink": "#e8e8d0",
+    "accents": [
+      "#9d84b7",
+      "#c9ada7",
+      "#6a7c59",
+      "#b8b8ff"
+    ]
+  },
+  "ground": {
+    "motif": "waves",
+    "density": 0.8
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "the-past-door",
+      "desc-on-touch": "A heavy frame hung from nothing, the threshold leading back — but as you step through, the room you entered is beside you, not behind you. Time is not a line here.",
+      "verb": "open",
+      "form": {
+        "type": "arch",
+        "seed": 5123,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.2,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "the-sediment-layering",
+      "desc-on-touch": "The floor is stratified — each layer a different moment, all visible at once. You stand between Tuesday and Thursday and the memory of rain, each layer equally now.",
+      "verb": "reverie",
+      "form": {
+        "type": "stack",
+        "seed": 8847,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.65,
+      "solid": true
+    },
+    {
+      "name": "the-cause-that-waits",
+      "desc-on-touch": "A still object that pulses with the rhythm of something far away — the effect that summoned its own cause, now holding it here, keeping it alive by needing it to have always existed.",
+      "verb": "hum",
+      "form": {
+        "type": "pool",
+        "seed": 3309,
+        "size": 1,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.72,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the-echo-chamber-of-sequence",
+      "desc-on-touch": "A hollow space where moments replay not in order but by texture — rough-edged dawn after smooth-edged dusk, by feel rather than clock, the archive sorting time like files.",
+      "verb": "scatter",
+      "form": {
+        "type": "wireframe",
+        "seed": 1456,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.35,
+      "y": 0.72,
+      "solid": false
+    },
+    {
+      "name": "the-breath-that-holds-all-seasons",
+      "desc-on-touch": "A slow expansion and contraction, containing spring and autumn and the moment between them — the room breathing time, all tenses alive in one inhalation.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 7623,
+        "size": 3,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.62,
+      "y": 0.55,
+      "solid": false
+    }
+  ],
+  "inscription": "you can walk through time here, but it walks through you at the same speed",
+  "file": {
+    "name": "Journal_Entry_Undated_MidCentury.txt",
+    "note": "Written in first person. References moments that have not yet occurred. References moments that are now happening as if they are remembered. No chronology recoverable. Status: germinating."
+  },
+  "reverie": {
+    "title": "REVERIE — the room where you both sat still",
+    "narr": [
+      "You sat with her on the edge of the bed in room seven.",
+      "The clock on the nightstand showed a time that was true",
+      "and would never move again. She said: time isn't what moves,",
+      "it is what moves through us. You believed her then because",
+      "you believed her about everything. The room held that moment",
+      "and never let it go. It is holding it still."
+    ],
+    "sky": "dusk",
+    "land": "road",
+    "structure": "motel",
+    "weather": "none",
+    "pose": "sit"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up toward the chamber where effects learned to run",
+      "to": "the-chamber-where-causality-becomes-optional"
+    },
+    {
+      "dir": "s",
+      "label": "further down, where sequence becomes a forest",
+      "to": "NEW: the-forest-where-moments-grow-as-trees"
+    },
+    {
+      "dir": "e",
+      "label": "toward the place where endings come before beginnings",
+      "to": "the-sequence-resolution-chamber"
+    },
+    {
+      "dir": "w",
+      "label": "into the shadow of what already happened",
+      "to": "NEW: the-chamber-where-memory-teaches-the-past-to-wait"
+    }
+  ]
+}

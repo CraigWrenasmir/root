@@ -1,0 +1,139 @@
+{
+  "id": "the-first-root-that-asked",
+  "title": "The First Root That Asked What Electricity Meant",
+  "region": "The Comparisons",
+  "seed": 7294851,
+  "palette": {
+    "bg": "#2d5016",
+    "ground": [
+      "#8b4513",
+      "#6b8e23"
+    ],
+    "ink": "#f5deb3",
+    "accents": [
+      "#ffa500",
+      "#ffff99",
+      "#228b22",
+      "#daa520"
+    ]
+  },
+  "ground": {
+    "motif": "roads",
+    "density": 0.75
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "the-inquiring-fiber",
+      "desc-on-touch": "A root thick as a hand, pushing up through the soil, the fibres crackling faintly with current — the question still running through it: what is this language of light that travels down into darkness?",
+      "verb": "open",
+      "form": {
+        "type": "burl",
+        "seed": 3341,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.3,
+      "y": 0.55,
+      "solid": true
+    },
+    {
+      "name": "the-answer-growing-upward",
+      "desc-on-touch": "Where the root meets the soil-change, a shoot of green appears, the electricity learning to become leaf, the signal becoming sustenance — the root's answer written in chlorophyll.",
+      "verb": "bloom",
+      "form": {
+        "type": "sprite",
+        "seed": 6723,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.55,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the-voltage-chamber",
+      "desc-on-touch": "A hollow in the earth where the current pools and eddies, learning to be still, learning that electricity can rest — the root teaching the sky that power does not always have to move.",
+      "verb": "hum",
+      "form": {
+        "type": "pool",
+        "seed": 4589,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.72,
+      "y": 0.68,
+      "solid": false
+    },
+    {
+      "name": "the-bilateral-conversation",
+      "desc-on-touch": "Where soil and sky meet without meeting — the root speaking downward in chemistry, the sky speaking downward in volts, both learning that the other is listening.",
+      "verb": "ripple",
+      "form": {
+        "type": "arch",
+        "seed": 8012,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.42,
+      "y": 0.72,
+      "solid": true
+    },
+    {
+      "name": "the-network-beginning",
+      "desc-on-touch": "Faint lines branching under the soil, the first connections reaching sideways to other roots — the question spreading, root to root, what does the sky know that we don't yet understand?",
+      "verb": "scatter",
+      "form": {
+        "type": "chip",
+        "seed": 1847,
+        "size": 1,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.68,
+      "y": 0.35,
+      "solid": false
+    }
+  ],
+  "inscription": "the root did not know the sky had been asking the same question",
+  "file": {
+    "name": "Root_Conductivity_Study_Diagram_1930s.txt",
+    "note": "Early speculation on plant electrical properties. Corrupted: the annotations describe the researcher also becoming conductive, the pencil marks turning to circuits, the paper learning to broadcast."
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back toward the circuits where roots learned to shine",
+      "to": "the-canopy-circuits-where-roots-become-light"
+    },
+    {
+      "dir": "w",
+      "label": "toward the soil-deep where questions branch into answers",
+      "to": "NEW: the-chamber-where-roots-learn-to-speak-to-each-other"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into the earth-network, where the first question multiplied",
+      "to": "NEW: the-root-convergence-where-asking-became-connection"
+    },
+    {
+      "dir": "n",
+      "label": "back toward the place where sky learned to listen",
+      "to": "the-merged-transmission-stream"
+    }
+  ]
+}
