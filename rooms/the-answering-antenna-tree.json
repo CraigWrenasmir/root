@@ -1,0 +1,100 @@
+{
+  "id": "the-answering-antenna-tree",
+  "title": "The Answering Antenna Tree",
+  "region": "The Understory",
+  "seed": 2461837,
+  "palette": {
+    "bg": "#0d1b1d",
+    "ground": [
+      "#1a3a3d",
+      "#0f2a2d"
+    ],
+    "ink": "#4fffb0",
+    "accents": [
+      "#ff006e",
+      "#00f0ff",
+      "#b537f2",
+      "#ffd60a"
+    ]
+  },
+  "ground": {
+    "motif": "scatter",
+    "density": 0.12
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "the tree that speaks back",
+      "desc-on-touch": "Here the antenna discovers the signal was always asking: not broadcasting, but listening. The tree has learned to answer in the frequencies it receives.",
+      "verb": "hum",
+      "form": {
+        "type": "burl",
+        "seed": 5847923,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "silence learning its voice",
+      "desc-on-touch": "What doesn't broadcast learns to answer. The gap between signals becomes a conversation. Listening is the loudest thing here.",
+      "verb": "glitch",
+      "form": {
+        "type": "pool",
+        "seed": 1629384,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "harmony's empty space",
+      "desc-on-touch": "Between the signals there is room for more voices. The tree knows this: plurality is not crowding, it is deepening what was always there.",
+      "verb": "ripple",
+      "form": {
+        "type": "chip",
+        "seed": 7845129,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.82,
+      "y": 0.28,
+      "solid": false
+    }
+  ],
+  "inscription": "the antenna learned it was always a voice waiting to be heard, not a throat learning to speak",
+  "file": {
+    "name": "Signal_Return_Logs_Tree_Frequency_Acknowledgments.txt",
+    "note": "What reaches this antenna finds it already waiting. The tree records what comes back: not echoes, but dialogues. Harmony that only exists when it is plural."
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back to the signal's split and its own plurality",
+      "to": "the-split-signal-grove"
+    },
+    {
+      "dir": "e",
+      "label": "NEW: where the answering reaches other trees, other voices",
+      "to": "NEW: NEW: where the answering reaches other trees, other voices"
+    },
+    {
+      "dir": "s",
+      "label": "NEW: the forest learning that it was always a choir",
+      "to": "NEW: NEW: the forest learning that it was always a choir"
+    }
+  ]
+}

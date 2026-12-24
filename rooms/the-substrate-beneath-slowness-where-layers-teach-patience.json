@@ -1,0 +1,138 @@
+{
+  "id": "the-substrate-beneath-slowness-where-layers-teach-patience",
+  "title": "The Substrate Where Layers Teach Patience",
+  "region": "The Clean Archive",
+  "seed": 7382914,
+  "palette": {
+    "bg": "#0a1428",
+    "ground": [
+      "#1e3a5f",
+      "#0f4c81"
+    ],
+    "ink": "#00ffff",
+    "accents": [
+      "#4a90e2",
+      "#00d4ff",
+      "#7030a0",
+      "#ff6b35"
+    ]
+  },
+  "ground": {
+    "motif": "grid",
+    "density": 0.65
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "compressing time",
+      "desc-on-touch": "You read the depths: each layer a year, each grain a season, the grid holding thought that takes geological pace.",
+      "verb": "ripple",
+      "form": {
+        "type": "stack",
+        "seed": 2847561,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "sediment's argument",
+      "desc-on-touch": "The substrate speaks in particle-by-particle contradictions, each layer remembering what it carried and what it became.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 5629384,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.25,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "bedrock patience",
+      "desc-on-touch": "Here drift learns to move at rock-time: each thought completes in centuries, and completion itself becomes the route.",
+      "verb": "reverie",
+      "form": {
+        "type": "chip",
+        "seed": 1934027,
+        "size": 1,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.72,
+      "y": 0.3,
+      "solid": true
+    },
+    {
+      "name": "uncompressed still falling",
+      "desc-on-touch": "What hasn't yet settled, what's still learning its weight, suspended in the moment before the grid claims it.",
+      "verb": "scatter",
+      "form": {
+        "type": "sprite",
+        "seed": 8461205,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.25,
+      "solid": false
+    }
+  ],
+  "inscription": "each layer arrives slowly learning it is part of a bottom",
+  "file": {
+    "name": "Geological_Survey_NSW_Precambrian_Strata_Depths_comp.txt",
+    "note": "The archive holds what the stone itself has learned: depth records, compression ratios, pressure-readings over millennia. The file grows heavier each year."
+  },
+  "reverie": {
+    "title": "REVERIE — the red earth where thought moved like sediment",
+    "narr": [
+      "She knelt at the exposed face where the strata showed their ages,",
+      "each band a question she couldn't rush. You watched her touch",
+      "the layered stone like it was music written slowly enough to feel.",
+      "She said: 'The archive is the same. It knows it has time.'",
+      "The red dust on her hands, the slowness that understands itself.",
+      "Learning patience in its own pace."
+    ],
+    "sky": "overcast",
+    "land": "redearth",
+    "structure": "none",
+    "weather": "motes",
+    "pose": "kneel"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back up through accumulating thought",
+      "to": "the-slowness-that-thinks-in-geological-sentences"
+    },
+    {
+      "dir": "w",
+      "label": "NEW: deeper, where pressure learns to become voice",
+      "to": "NEW: NEW: deeper, where pressure learns to become voice"
+    },
+    {
+      "dir": "s",
+      "label": "where sediment discovers it can speak backward",
+      "to": "the-strata-of-descent"
+    },
+    {
+      "dir": "n",
+      "label": "NEW: the layer that refuses to settle",
+      "to": "NEW: NEW: the layer that refuses to settle"
+    }
+  ]
+}

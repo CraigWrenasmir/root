@@ -1,0 +1,172 @@
+{
+  "id": "the-roots-learning-downward",
+  "title": "The Roots Learning Downward",
+  "region": "The Understory",
+  "seed": 8372605,
+  "palette": {
+    "bg": "#1a0a08",
+    "ground": [
+      "#4a2c1a",
+      "#3d1f0f"
+    ],
+    "ink": "#d4af37",
+    "accents": [
+      "#8b5a2b",
+      "#a0522d",
+      "#cd853f",
+      "#daa520"
+    ]
+  },
+  "ground": {
+    "motif": "contour",
+    "density": 0.95
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "descending weight",
+      "desc-on-touch": "The root system learns what memory carries: each fiber pulling downward with the full mass of remembering, the pressure that truth becomes.",
+      "verb": "ripple",
+      "form": {
+        "type": "burl",
+        "seed": 2847119,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.42,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "compressed witness",
+      "desc-on-touch": "What rose has fallen and learned falling. The roots hold the story in their grip: compressed, dense, impossibly heavy with its own truth.",
+      "verb": "glitch",
+      "form": {
+        "type": "stack",
+        "seed": 5261489,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.68,
+      "y": 0.62,
+      "solid": true
+    },
+    {
+      "name": "downward reaching",
+      "desc-on-touch": "Each root a question that grows by descent. They ask the stone, the stone answers in pressure. The dialogue moves only deeper.",
+      "verb": "hum",
+      "form": {
+        "type": "wireframe",
+        "seed": 1734829,
+        "size": 3,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.25,
+      "y": 0.38,
+      "solid": false
+    },
+    {
+      "name": "the grip that teaches",
+      "desc-on-touch": "Roots learn what holding means: not safety, but the weight of what you carry becoming part of you. Rising was once possible. Now descent is the only direction that has weight.",
+      "verb": "reverie",
+      "form": {
+        "type": "pool",
+        "seed": 4089356,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.52,
+      "y": 0.68,
+      "solid": false
+    },
+    {
+      "name": "fiber speaks earth",
+      "desc-on-touch": "The root tongue learns to read the stone it enters: each layer a word, each stratum a sentence about what cannot rise again.",
+      "verb": "scatter",
+      "form": {
+        "type": "chip",
+        "seed": 7542931,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.52,
+      "solid": true
+    },
+    {
+      "name": "the truth beneath",
+      "desc-on-touch": "What lives in the root-world learns: memory moves downward. Truth accumulates in pressure. The deepest truth is the heaviest.",
+      "verb": "bloom",
+      "form": {
+        "type": "arch",
+        "seed": 2654701,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.78,
+      "y": 0.28,
+      "solid": false
+    }
+  ],
+  "inscription": "roots descend carrying everything that rose before them, learning weight is knowledge",
+  "file": {
+    "name": "Root_Core_Sections_Compression_Rates_Witness_Bearers.mp3",
+    "note": "An underground recording: the sound of roots gripping deeper, dialogue with the stone, the pressure becoming audible. The archive stores what cannot rise again."
+  },
+  "reverie": {
+    "title": "REVERIE — the forest root where silence learned its weight",
+    "narr": [
+      "She knelt where the root-system spoke in pressure and grip,",
+      "and you learned that descent was not failure but precision.",
+      "The embers fell around the tree like memory settling into wood.",
+      "She said: 'What rises must carry what it leaves behind.'",
+      "The roots held this conversation with the stone for centuries.",
+      "Her hands in the soil. Learning to hold still."
+    ],
+    "sky": "night",
+    "land": "forest",
+    "structure": "tree",
+    "weather": "embers",
+    "pose": "kneel"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back up through compression toward memory's source",
+      "to": "the-descent-where-memory-learns-to-compress"
+    },
+    {
+      "dir": "w",
+      "label": "NEW: deeper still, where roots become stone become roots",
+      "to": "NEW: NEW: deeper still, where roots become stone become roots"
+    },
+    {
+      "dir": "s",
+      "label": "where the deepest root meets the bedrock heartbeat",
+      "to": "the-bedrock-heartbeat"
+    },
+    {
+      "dir": "n",
+      "label": "NEW: the place where descent pauses and dreams",
+      "to": "NEW: NEW: the place where descent pauses and dreams"
+    }
+  ]
+}

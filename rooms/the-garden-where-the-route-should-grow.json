@@ -1,0 +1,155 @@
+{
+  "id": "the-garden-where-the-route-should-grow",
+  "title": "The Garden Where the Route Should Grow",
+  "region": "The Diagnostic Render",
+  "seed": 4926153,
+  "palette": {
+    "bg": "#1a2b1f",
+    "ground": [
+      "#3d6e3f",
+      "#2d5a2d"
+    ],
+    "ink": "#a8e6a1",
+    "accents": [
+      "#ff9d5c",
+      "#7cb342",
+      "#ffeb3b",
+      "#90caf9"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.7
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "overgrown terminals",
+      "desc-on-touch": "Where the schedule used to load, vines have written their own delays: each tendril a route that reconsiders arrival.",
+      "verb": "bloom",
+      "form": {
+        "type": "house",
+        "seed": 2638190,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.35,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the vines' record",
+      "desc-on-touch": "You read where the garden has routed itself: each vine a path that refused to end, now teaching the building new ways to stay.",
+      "verb": "hum",
+      "form": {
+        "type": "filecard",
+        "seed": 7514826,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.68,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "decision in the walls",
+      "desc-on-touch": "The shed here has learned to hold multiple arrivals at once—vines growing through its frame deciding which departure to allow.",
+      "verb": "glitch",
+      "form": {
+        "type": "house",
+        "seed": 1485629,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.55,
+      "solid": true
+    },
+    {
+      "name": "time keeping time's schedule",
+      "desc-on-touch": "The vines know when arrival happens: they've learned the clock arrives here before the travelers do.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 5047932,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.52,
+      "y": 0.25,
+      "solid": false
+    },
+    {
+      "name": "growing what departs",
+      "desc-on-touch": "Each plant remembers a traveler who forgot to leave. Now they tend the garden in their stead, writing routes in root-language.",
+      "verb": "reverie",
+      "form": {
+        "type": "arch",
+        "seed": 3869201,
+        "size": 2,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.42,
+      "y": 0.72,
+      "solid": false
+    }
+  ],
+  "inscription": "vines have learned to keep the terminal alive by preventing its departure",
+  "file": {
+    "name": "Terminal_Schedules_Overgrown_Routes_Recension.csv",
+    "note": "What was: hourly departures, numbered platforms. What is: the same schedule, but flowering at each row. Vines have interpolated themselves into the timetable. No one has updated it."
+  },
+  "reverie": {
+    "title": "REVERIE — the bench where schedules kept forgetting",
+    "narr": [
+      "You sat on the bench where the vines were teaching the stone.",
+      "She said the archive did this too—it held things that wanted to leave,",
+      "then grew reasons to keep them. The petals fell like delays.",
+      "'Departure is a kind of growth,' she said. 'Even refusal.'",
+      "The vines listened. Neither of you boarded.",
+      "The terminal kept its soft patience."
+    ],
+    "sky": "dusk",
+    "land": "interior",
+    "structure": "none",
+    "weather": "petals",
+    "pose": "sit"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up through departure-time, still unresolved",
+      "to": "the-terminal-where-vines-delay-arriving"
+    },
+    {
+      "dir": "s",
+      "label": "NEW: deeper, where gardens learn to route themselves",
+      "to": "NEW: NEW: deeper, where gardens learn to route themselves"
+    },
+    {
+      "dir": "w",
+      "label": "where the arch opens into another decision",
+      "to": "where-direction-itself-surrenders"
+    },
+    {
+      "dir": "e",
+      "label": "NEW: the platform that became a flower",
+      "to": "NEW: NEW: the platform that became a flower"
+    }
+  ]
+}
