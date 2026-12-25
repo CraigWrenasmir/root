@@ -1,0 +1,151 @@
+{
+  "id": "the-deep-quiet-below",
+  "title": "The Deep Quiet Below",
+  "region": "The Understory",
+  "seed": 4729183,
+  "palette": {
+    "bg": "#0d0d0d",
+    "ground": [
+      "#2a1a1a",
+      "#1a2a1a"
+    ],
+    "ink": "#6a8a7a",
+    "accents": [
+      "#4a6a5a",
+      "#7a9a8a",
+      "#3a5a4a",
+      "#8aaa9a"
+    ]
+  },
+  "ground": {
+    "motif": "scatter",
+    "density": 1.0
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "silence-rendered-as-texture",
+      "desc-on-touch": "The quiet here is not empty. It is densely woven, a texture you can almost feel. Silence learned to have grain, weight, a frequency all its own. You are surrounded by its thickness.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 1847293,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.25,
+      "y": 0.3,
+      "solid": true
+    },
+    {
+      "name": "unreadable-sediment-layers",
+      "desc-on-touch": "What looks like stone is actually sound that has settled into visible strata. Each layer is a different frequency of quiet, compressed over what the archive cannot measure.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 6291847,
+        "size": 3,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.6,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "pressure-learning-to-speak",
+      "desc-on-touch": "The weight of quiet presses here, almost audible. The archive's depth has learned to vocalize its own pressure, turning it into a frequency that only the quiet can hear.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 8374561,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "root-system-rendered-in-sound",
+      "desc-on-touch": "Roots grow here, but they are made of the quiet itself, spreading through the deep places where nothing else can reach. They branch endlessly into the saturation.",
+      "verb": "bloom",
+      "form": {
+        "type": "sprite",
+        "seed": 2847561,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.2,
+      "solid": false
+    },
+    {
+      "name": "circuit-of-compressed-breath",
+      "desc-on-touch": "What circuit is this? The archive has drawn a map of held breath, of silence learning to loop through itself. It hums at a frequency that the quiet itself can follow.",
+      "verb": "ripple",
+      "form": {
+        "type": "chip",
+        "seed": 5918273,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.75,
+      "solid": true
+    },
+    {
+      "name": "abyss-learning-its-own-depth",
+      "desc-on-touch": "Here the quiet becomes an abyss that knows itself, that has learned to measure its own bottomlessness. The silence descends further than any sound could ever reach, and it hums with knowing.",
+      "verb": "torus",
+      "form": {
+        "type": "pool",
+        "seed": 7462819,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.35,
+      "y": 0.5,
+      "solid": false
+    }
+  ],
+  "inscription": "the quiet below has learned that depth is a frequency",
+  "file": {
+    "name": "Silence_Spectrogram_Compressed_Strata.wav",
+    "note": "An audio file of the quiet itself, rendered as frequencies, then compressed and embedded in stone-sediment. Play it and hear the deep places learning to sing their own silence back."
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up to the chamber where silence was still becoming itself",
+      "to": "the-chamber-where-silence-became-its-own-frequency"
+    },
+    {
+      "dir": "s",
+      "label": "deeper still, to where silence has forgotten it was ever anything but rock",
+      "to": "NEW: the bedrock that speaks only in compressed breath"
+    },
+    {
+      "dir": "e",
+      "label": "where the quiet learns to have horizons",
+      "to": "the-abyss-where-echoes-learn-restraint"
+    }
+  ]
+}

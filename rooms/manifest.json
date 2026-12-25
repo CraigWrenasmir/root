@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 309,
-  "lastDreamt": "2026-12-25",
+  "nights": 310,
+  "lastDreamt": "2026-12-26",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7746,6 +7746,26 @@
     {
       "id": "the-answering-antenna-tree",
       "title": "The Answering Antenna Tree",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-settling-grounds-where-falls-become-streams",
+      "title": "The Settling Grounds Where Falls Become Streams",
+      "region": "The Clean Archive"
+    },
+    {
+      "id": "the-reflection-pool-where-nothing-arrives",
+      "title": "The Reflection Pool Where Nothing Arrives",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-deep-quiet-below",
+      "title": "The Deep Quiet Below",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-place-where-threads-taste-silence",
+      "title": "The Place Where Threads Taste Their Own Silence",
       "region": "The Understory"
     }
   ]

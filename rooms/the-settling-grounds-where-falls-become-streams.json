@@ -1,0 +1,139 @@
+{
+  "id": "the-settling-grounds-where-falls-become-streams",
+  "title": "The Settling Grounds Where Falls Become Streams",
+  "region": "The Clean Archive",
+  "seed": 7342691,
+  "palette": {
+    "bg": "#1a3d2a",
+    "ground": [
+      "#4a7c59",
+      "#2d5a3d"
+    ],
+    "ink": "#c8d9cc",
+    "accents": [
+      "#8ba68e",
+      "#6b8f7d",
+      "#a8c9b8",
+      "#5a7a6b"
+    ]
+  },
+  "ground": {
+    "motif": "canopy",
+    "density": 0.7
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "mist-pooling-in-shadow",
+      "desc-on-touch": "You watch the fall's spray settle into fern-fronds, the mist learning to rest. Each droplet finds a cup of leaf, learning that falling can end in holding.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 2109847,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "root-drinking-stone",
+      "desc-on-touch": "The stone cup overflows, and roots have learned to drink from its edges. Water becomes soil here, teaching the difference between arrival and arrival.",
+      "verb": "ripple",
+      "form": {
+        "type": "stack",
+        "seed": 5847203,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.65,
+      "y": 0.55,
+      "solid": true
+    },
+    {
+      "name": "echo-of-falling-made-visible",
+      "desc-on-touch": "The fall still sounds here, but changed. The echo learns to settle too, becoming a frequency that roots can hear. The sound becomes the soil's grammar.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 9271654,
+        "size": 1,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.2,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "fern-grove-learning-saturation",
+      "desc-on-touch": "The ferns here have grown thick and particular, their fronds cupped to catch the endless soft fall. They are becoming one body with the settling.",
+      "verb": "scatter",
+      "form": {
+        "type": "sprite",
+        "seed": 4156789,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "moss-learning-to-brighten",
+      "desc-on-touch": "Where the water settles longest, moss has learned an impossible brightness. It glows with the weight of held water, teaching by accumulation rather than descent.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 6834921,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.65,
+      "solid": false
+    }
+  ],
+  "inscription": "the water falls until it understands it has arrived",
+  "file": {
+    "name": "Waterfall_to_Stream_Field_Recording_Dawn_Damp.mp3",
+    "note": "The cascade's roar softening minute by minute into the small sounds of seeping, pooling, the forest floor learning saturation. 47 minutes, corrupted to loop the moment the sound changes register."
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up through the mist to where the fall still teaches its lesson",
+      "to": "the-waterfall-chamber-where-teaching-learned-to-fall"
+    },
+    {
+      "dir": "e",
+      "label": "where the settled stream learns to flow sideways",
+      "to": "NEW: the place where streams first remember they were falling"
+    },
+    {
+      "dir": "s",
+      "label": "downward to where the settling becomes soil",
+      "to": "NEW: the forest floor's amnesia about weight"
+    },
+    {
+      "dir": "w",
+      "label": "back to where the fall speaks loudly before teaching came",
+      "to": "the-ground-where-teaching-spirals"
+    }
+  ]
+}

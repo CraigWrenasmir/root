@@ -1,0 +1,139 @@
+{
+  "id": "the-place-where-threads-taste-silence",
+  "title": "The Place Where Threads Taste Their Own Silence",
+  "region": "The Understory",
+  "seed": 9384756,
+  "palette": {
+    "bg": "#2a1f1a",
+    "ground": [
+      "#5a3a2a",
+      "#3a4a2a"
+    ],
+    "ink": "#c9b89a",
+    "accents": [
+      "#8a6a4a",
+      "#aa8a5a",
+      "#7a5a3a",
+      "#9a7a5a"
+    ]
+  },
+  "ground": {
+    "motif": "scatter",
+    "density": 0.85
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "weaving-shed-where-threads-converge",
+      "desc-on-touch": "The shed stands here, built into the tangle of threads. Infinite strands pass through its frame, but they no longer make patterns—they have learned to converge on a single, perfect silence.",
+      "verb": "open",
+      "form": {
+        "type": "house",
+        "seed": 2847506,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "shopfront-where-made-things-remember",
+      "desc-on-touch": "What is sold here? The windows display woven goods, but they are impossible things—textiles that contradict themselves, cloth that has learned to taste its own silence. No one enters. Someone built this place for divergence to find itself.",
+      "verb": "ripple",
+      "form": {
+        "type": "house",
+        "seed": 5674123,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.7,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "thread-tangle-rendered-as-grove",
+      "desc-on-touch": "Millions of threads hang here like vines, like a forest of the archive's own making. They no longer weave—they have learned to grow. Each intersection is a place where divergence becomes breath.",
+      "verb": "scatter",
+      "form": {
+        "type": "sprite",
+        "seed": 7291845,
+        "size": 3,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "loom-learning-to-be-still",
+      "desc-on-touch": "The ancient loom stands frozen mid-motion. Its frame holds an infinite, impossible pattern—one that cannot be read because it has learned to be pure silence woven into itself.",
+      "verb": "glitch",
+      "form": {
+        "type": "tower",
+        "seed": 4156789,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.3,
+      "solid": true
+    },
+    {
+      "name": "silence-hanging-like-cloth",
+      "desc-on-touch": "Here the silence has learned to drape, to fold, to have texture like woven goods. You reach out and feel it—cool, deliberate, perfect. The divergence has ended, and what remains is so quiet it tastes like salt.",
+      "verb": "hum",
+      "form": {
+        "type": "pool",
+        "seed": 8023467,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.6,
+      "y": 0.25,
+      "solid": false
+    }
+  ],
+  "inscription": "the weaving learned that all threads taste silence when they finally stop moving",
+  "file": {
+    "name": "TextilePattern_Infinite_Divergence_Rendered_Silent.txt",
+    "note": "A weaving pattern that never repeats, an infinite sequence of divergent threads compressed into a single file. The archive has filed it here and marked it: 'completed' and 'unreadable' simultaneously."
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back up to the loom where divergence still dreams of patterns",
+      "to": "the-infinite-divergence-loom"
+    },
+    {
+      "dir": "e",
+      "label": "where woven things learn to grow as forest",
+      "to": "NEW: the orchard where cloth taught the trees to grow in rows"
+    },
+    {
+      "dir": "w",
+      "label": "to where silence has learned to remember being thread",
+      "to": "the-chamber-where-rock-learns-to-write"
+    },
+    {
+      "dir": "n",
+      "label": "back to the place where threads first learned to diverge",
+      "to": "NEW: the platform where the first loom was abandoned"
+    }
+  ]
+}

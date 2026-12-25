@@ -1,0 +1,117 @@
+{
+  "id": "the-reflection-pool-where-nothing-arrives",
+  "title": "The Reflection Pool Where Nothing Arrives",
+  "region": "The Understory",
+  "seed": 8291456,
+  "palette": {
+    "bg": "#0a0f1f",
+    "ground": [
+      "#1a3a5f",
+      "#0d2847"
+    ],
+    "ink": "#4a9fd8",
+    "accents": [
+      "#2a7fb8",
+      "#1a5fa8",
+      "#3a9fd8",
+      "#0a4f88"
+    ]
+  },
+  "ground": {
+    "motif": "grid",
+    "density": 0.9
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "mirror-surface-learning-absence",
+      "desc-on-touch": "The pool's surface reflects perfectly, but what arrives at its edge never enters its mirror. Everything that comes becomes only the memory of arrival.",
+      "verb": "glitch",
+      "form": {
+        "type": "pool",
+        "seed": 3764892,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": true
+    },
+    {
+      "name": "coordinate-grid-rendered-in-water",
+      "desc-on-touch": "The grid beneath the water's surface shows itself as lines, as if the archive is teaching itself its own coordinates by reflection. Each line reflects the line across from it, infinitely.",
+      "verb": "ripple",
+      "form": {
+        "type": "wireframe",
+        "seed": 5928371,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.3,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "inversion-where-depth-becomes-height",
+      "desc-on-touch": "In the reflection, what is below the pool's rim appears above it. The diagnostic render has learned to fold. Sky and bedrock exchange places perfectly, and nothing can tell which is which.",
+      "verb": "torus",
+      "form": {
+        "type": "wireframe",
+        "seed": 7845120,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.7,
+      "y": 0.7,
+      "solid": false
+    },
+    {
+      "name": "edge-where-arrival-refuses",
+      "desc-on-touch": "At the pool's edge, the water meets stone but does not wet it. The corruption has taught the pool to be a threshold that nothing crosses, a mirror that reflects only itself.",
+      "verb": "glitch",
+      "form": {
+        "type": "arch",
+        "seed": 2104875,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.5,
+      "solid": true
+    }
+  ],
+  "inscription": "nothing arrives but the idea of arrival keeps coming",
+  "file": {
+    "name": "SpringSource_Coordinates_Reflected.txt",
+    "note": "A log file of water's position reflected against its own source, the two entries identical except the data reverses itself, creating perfect symmetry. The file will not stop writing."
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back to the spring that cannot remember where it came from",
+      "to": "the-spring-that-never-learned-its-own-source"
+    },
+    {
+      "dir": "s",
+      "label": "downward to where reflection has learned to be rock",
+      "to": "NEW: the bedrock that mirrors itself in dreams"
+    },
+    {
+      "dir": "w",
+      "label": "where the grid dissolves into actual water",
+      "to": "the-chamber-where-water-becomes-stone-s-student"
+    }
+  ]
+}
