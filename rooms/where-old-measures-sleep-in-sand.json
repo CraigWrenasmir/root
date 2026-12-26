@@ -1,0 +1,117 @@
+{
+  "id": "where-old-measures-sleep-in-sand",
+  "title": "Where Old Measures Sleep in Sand",
+  "region": "The Comparisons",
+  "seed": 61483,
+  "palette": {
+    "bg": "#e8dcc8",
+    "ground": [
+      "#d4a574",
+      "#c97f47"
+    ],
+    "ink": "#3a3a3a",
+    "accents": [
+      "#8b4513",
+      "#cd853f",
+      "#666666",
+      "#a0522d"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.7
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "the survey marker stone",
+      "desc-on-touch": "A marker half-buried in sand. Its markings are from at least three different measurement systems—inches, chains, metres. They were once at odds. Now they point to the same buried place. The sand has unified them without asking permission.",
+      "verb": "scatter",
+      "form": {
+        "type": "house",
+        "seed": 4729,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the colonial record shed",
+      "desc-on-touch": "A small structure where old surveyors once compiled their measurements. It is half-sunk into the beach now. Through its arch you see sand where papers once lay, organized by systems that no longer mean anything.",
+      "verb": "open",
+      "form": {
+        "type": "arch",
+        "seed": 2184,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.65,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "the unified ground",
+      "desc-on-touch": "An expanse where all the old demarcations have dissolved into sand. Here, the land remembers every measurement ever made of it and treats them all as the same voice—the voice of things being named and then forgotten.",
+      "verb": "scatter",
+      "form": {
+        "type": "pool",
+        "seed": 8392,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "the sleeping archive",
+      "desc-on-touch": "A stack of weathered instruments: measuring chains, surveying theodolites, old rulers. They are still arranged as if about to be used, but they're buried now. The sand respects their arrangement without understanding it.",
+      "verb": "ripple",
+      "form": {
+        "type": "stack",
+        "seed": 5618,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.72,
+      "solid": true
+    }
+  ],
+  "inscription": "all measures sleep the same sleep and dream the same dream: that they mattered once",
+  "file": {
+    "name": "SurveyMarkers_Colonial_Late19thCent.txt",
+    "note": "An archive of competing measurement systems applied to the same stretch of coastline. Each system believed it was measuring truth. The sand has concluded they were all measuring time instead."
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back toward the beach where all ways of knowing arrived at once",
+      "to": "the-unified-measure-beach"
+    },
+    {
+      "dir": "n",
+      "label": "northward where the sand becomes dunes that forget their own history",
+      "to": "NEW: dunes where measurement never reached"
+    },
+    {
+      "dir": "w",
+      "label": "west along the buried boundary lines where systems disagreed",
+      "to": "the-field-of-unconsidered-divisions"
+    }
+  ]
+}

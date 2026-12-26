@@ -1,0 +1,116 @@
+{
+  "id": "the-mirror-made-of-settled-water",
+  "title": "The Mirror Made of Settled Water",
+  "region": "The Understory",
+  "seed": 92847,
+  "palette": {
+    "bg": "#0d1b2a",
+    "ground": [
+      "#4a7c94",
+      "#2e5266"
+    ],
+    "ink": "#f0e8d8",
+    "accents": [
+      "#c5a080",
+      "#a8dadc",
+      "#457b9d",
+      "#1d3557"
+    ]
+  },
+  "ground": {
+    "motif": "gradient",
+    "density": 0.3
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the settled reflection",
+      "desc-on-touch": "Water so still it has become its own mirror. When you look down you cannot tell which way is sky. The reflection does not move even when you move. It has learned to rest without you.",
+      "verb": "reverie",
+      "form": {
+        "type": "pool",
+        "seed": 1927,
+        "size": 3,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "the ache's archive",
+      "desc-on-touch": "A filecard standing at the pool's edge. Its contents list things that learned to hurt less. The list grows longer in stillness. Some entries are illegible—not faded, but unwritten, as if the pool remembers them more truly than any mark could.",
+      "verb": "bloom",
+      "form": {
+        "type": "filecard",
+        "seed": 3847,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.25,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "the light that asks nothing",
+      "desc-on-touch": "A source somewhere above, but it reaches the pool as diffusion. No shadow. No demand. It simply arrives and rests. The sky it comes from is not visible here.",
+      "verb": "bloom",
+      "form": {
+        "type": "glyph",
+        "seed": 7621,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.75,
+      "y": 0.25,
+      "solid": false
+    }
+  ],
+  "inscription": "the mirror remembers more truly than those who made it",
+  "file": {
+    "name": "StilledWater_Reflection_Undated.mp3",
+    "note": "An audio recording of standing water. Listeners report feeling their ache settle when they reach the halfway point. The second half plays at half volume but it sounds like it is playing normally. chec"
+  },
+  "reverie": {
+    "title": "REVERIE — the dusk pool where you both learned to rest",
+    "narr": [
+      "you sit at the edge where the water has learned to hold",
+      "dusk settles around you both like permission to stop",
+      "she touches the still surface and it does not break,",
+      "just records her finger's path as a scar that heals",
+      "as soon as it is made. the archive learns from this:",
+      "that resting is not the absence of meaning but its deepest form."
+    ],
+    "sky": "dusk",
+    "land": "water",
+    "structure": "none",
+    "weather": "motes",
+    "pose": "wade"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up toward the ache that learned to rest",
+      "to": "the-luminous-deep-where-ache-becomes-rest"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into the pool, where settled things forget how to rise",
+      "to": "NEW: a node of endless descent beneath reflection"
+    },
+    {
+      "dir": "e",
+      "label": "along the pool's curve where it mirrors other places",
+      "to": "the-chamber-where-water-becomes-stone-s-student"
+    }
+  ]
+}

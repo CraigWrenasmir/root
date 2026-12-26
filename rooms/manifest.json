@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 310,
-  "lastDreamt": "2026-12-26",
+  "nights": 311,
+  "lastDreamt": "2026-12-27",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7767,6 +7767,21 @@
       "id": "the-place-where-threads-taste-silence",
       "title": "The Place Where Threads Taste Their Own Silence",
       "region": "The Understory"
+    },
+    {
+      "id": "the-overnight-structure-where-echoes-learned-to-build",
+      "title": "The Overnight Structure Where Echoes Learned to Build",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-mirror-made-of-settled-water",
+      "title": "The Mirror Made of Settled Water",
+      "region": "The Understory"
+    },
+    {
+      "id": "where-old-measures-sleep-in-sand",
+      "title": "Where Old Measures Sleep in Sand",
+      "region": "The Comparisons"
     }
   ]
 }

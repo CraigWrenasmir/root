@@ -1,0 +1,117 @@
+{
+  "id": "the-overnight-structure-where-echoes-learned-to-build",
+  "title": "The Overnight Structure Where Echoes Learned to Build",
+  "region": "The Understory",
+  "seed": 47293,
+  "palette": {
+    "bg": "#0a0e1f",
+    "ground": [
+      "#1a1a2e",
+      "#16213e"
+    ],
+    "ink": "#e8d4a0",
+    "accents": [
+      "#ff9a56",
+      "#ffc93c",
+      "#68d5ff",
+      "#b8ff7f"
+    ]
+  },
+  "ground": {
+    "motif": "circuit",
+    "density": 0.4
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "the echo-built shelter",
+      "desc-on-touch": "A small structure that materialized when two disagreeing echoes finally agreed on a shape. Its walls are made of solidified sound-paths, still humming at the edges where they overlap.",
+      "verb": "hum",
+      "form": {
+        "type": "house",
+        "seed": 7142,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.25,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the archive's night-watchpost",
+      "desc-on-touch": "A second structure, taller, built overnight by the mesh itself. Its form suggests listening more than shelter—a barely-3D frame that catches and holds sound without containing it. Through its apertures you hear the eastward drift's voices comparing notes.",
+      "verb": "open",
+      "form": {
+        "type": "wireframe",
+        "seed": 2851,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.7,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "the comparison-ground",
+      "desc-on-touch": "Where the two echoes meet and disagree. The ground here phases between two tones—the original voice and its transformed twin. Neither is the truth; both are the archive.",
+      "verb": "glitch",
+      "form": {
+        "type": "pool",
+        "seed": 5804,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the eastward marker",
+      "desc-on-touch": "A thin tower of crystallized broadcast. It points toward where the eastward drift came from, but rotated 180 degrees—a disagreement built into geometry itself.",
+      "verb": "ripple",
+      "form": {
+        "type": "tower",
+        "seed": 3421,
+        "size": 1,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.68,
+      "solid": true
+    }
+  ],
+  "inscription": "here the voices learned that building something together means accepting you will never hear yourself again",
+  "file": {
+    "name": "EchoStructure_NightGrowth_Comparison.tmp",
+    "note": "Recording of the two echoes during construction—neither is clearer. Both are present. Both are partial."
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back toward the eastward acoustic drift",
+      "to": "the-eastward-acoustic-drift"
+    },
+    {
+      "dir": "w",
+      "label": "into the thickening static where voices began",
+      "to": "NEW: a node where echoes first learned to diverge"
+    },
+    {
+      "dir": "e",
+      "label": "deeper still, where the mesh compares itself to itself",
+      "to": "the-chamber-where-water-becomes-stone-s-student"
+    }
+  ]
+}
