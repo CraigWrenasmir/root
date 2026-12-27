@@ -1,0 +1,139 @@
+{
+  "id": "the-undersoil-where-silence-dreams-in-rows",
+  "title": "The Undersoil Where Silence Dreams in Rows",
+  "region": "The Comparisons",
+  "seed": 47293,
+  "palette": {
+    "bg": "#1a2814",
+    "ground": [
+      "#2d4a1f",
+      "#3d6b2a"
+    ],
+    "ink": "#e8f5d6",
+    "accents": [
+      "#c4ff4d",
+      "#7fff5f",
+      "#ffcc00",
+      "#ff6b35"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.65
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the ordered waiting",
+      "desc-on-touch": "Rows of small lights pulse in perfect synchrony, each waiting for the word that broadcasts knows not to speak yet. You stand between them, and your own silence becomes part of the signal.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 1847,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "seeds in the row",
+      "desc-on-touch": "Each seed lies in its own ranked pocket. They have not sprouted; they wait instead to dream the same dreams as their neighbours, sharing a darkness that refuses to become earth.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 2156,
+        "size": 1,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.25,
+      "y": 0.55,
+      "solid": true
+    },
+    {
+      "name": "the tuning rod",
+      "desc-on-touch": "An antenna half-buried, its tip transmitting only the interval between thoughts. You listen and find that silence has been tuning itself to your frequency.",
+      "verb": "ripple",
+      "form": {
+        "type": "burl",
+        "seed": 3074,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.3,
+      "solid": true
+    },
+    {
+      "name": "the archive's own breathing",
+      "desc-on-touch": "Here the soil itself records: the slight rise and fall of earth taking in silence, releasing it changed. What broadcasts learns most is how to pause.",
+      "verb": "glitch",
+      "form": {
+        "type": "pool",
+        "seed": 4291,
+        "size": 2,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.7,
+      "solid": false
+    },
+    {
+      "name": "the deep listener",
+      "desc-on-touch": "A chamber carved below, waiting. The quiet here is so complete it has begun to have opinions about sound. You feel it test your heartbeat.",
+      "verb": "bloom",
+      "form": {
+        "type": "chip",
+        "seed": 5468,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.35,
+      "y": 0.65,
+      "solid": true
+    }
+  ],
+  "inscription": "silence plants itself in rows and waits to know what it has grown",
+  "file": {
+    "name": "Broadcast_Silence_Study_1200hrs_Undated.mp3",
+    "note": "What begins as broadcast carrier tone slowly reveals itself as absence; by minute seven the archive can no longer tell if the quiet is technical or deliberate"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "upward where current still remembers waking",
+      "to": "the-chamber-where-current-learned-to-sleep"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into the rows where silence learns to teach itself",
+      "to": "NEW: the-furrow-where-seeds-dream-in-unison"
+    },
+    {
+      "dir": "e",
+      "label": "toward the archive where signals learn to listen back",
+      "to": "the-estuary-where-broadcasts-fade"
+    },
+    {
+      "dir": "w",
+      "label": "into the country where broadcast learned to say no",
+      "to": "NEW: the-refusal-that-grows-in-the-dark"
+    }
+  ]
+}

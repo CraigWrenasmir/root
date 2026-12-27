@@ -1,0 +1,134 @@
+{
+  "id": "the-country-that-chose-softness",
+  "title": "The Country That Chose Softness",
+  "region": "The Clean Archive",
+  "seed": 83451,
+  "palette": {
+    "bg": "#2d3a2a",
+    "ground": [
+      "#5a7a5a",
+      "#6b8a6b"
+    ],
+    "ink": "#e8f0e8",
+    "accents": [
+      "#9fb98f",
+      "#d4c4a8",
+      "#a8d4c4",
+      "#c4a8d4"
+    ]
+  },
+  "ground": {
+    "motif": "canopy",
+    "density": 0.7
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "the eucalyptus that forgave",
+      "desc-on-touch": "This tree grows without naming. It holds things loosely—the animals, the air, the rain—and asks nothing of them in return. You rest against its bark and feel how gentleness is a kind of strength.",
+      "verb": "ripple",
+      "form": {
+        "type": "burl",
+        "seed": 1587,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.4,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "the pools that do not judge",
+      "desc-on-touch": "Water here is soft, undemanding. Things may float in it or sink, and the water makes no distinction. It simply receives, reflects, releases.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 2743,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.65,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "the leaves that choose what they tell",
+      "desc-on-touch": "The canopy speaks only when it wishes. The names it holds are kept soft, almost forgotten, so they cannot wound anything that listens.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 3826,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "the shelter made of patience",
+      "desc-on-touch": "A hollow in the land where things may rest without being observed, without having their nature declared. The softness here is not weakness but careful attention.",
+      "verb": "hum",
+      "form": {
+        "type": "arch",
+        "seed": 4512,
+        "size": 2,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.25,
+      "y": 0.55,
+      "solid": true
+    },
+    {
+      "name": "the creek that remembers kindly",
+      "desc-on-touch": "What flows through here carries memory but softens it. Hard truths become smooth stones. The creek does not dispute the clarity of that other country; it simply chooses to let those truths wear into forgiveness.",
+      "verb": "glitch",
+      "form": {
+        "type": "stack",
+        "seed": 5091,
+        "size": 2,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.7,
+      "solid": false
+    }
+  ],
+  "inscription": "this country teaches what the other refuses: that truth need not be ungentle to be true",
+  "file": {
+    "name": "Letter_To_The_Clearward_Country_Unsigned_No_Date.txt",
+    "note": "An archive letter explaining why gentleness sometimes knows more than clarity; a note on the makeshift as ethics: choosing what works now over what might be final"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back toward the country that chose clarity and sharp names",
+      "to": "the-clearward-country-where-naming-becomes-ungentle"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into the green where softness becomes its own teaching",
+      "to": "NEW: the-grove-of-forgiven-words"
+    },
+    {
+      "dir": "n",
+      "label": "toward the archive's heart where all choices live together",
+      "to": "NEW: the-chamber-where-two-countries-read-each-other-s-letters"
+    }
+  ]
+}

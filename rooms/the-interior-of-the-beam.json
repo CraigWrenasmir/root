@@ -1,0 +1,134 @@
+{
+  "id": "the-interior-of-the-beam",
+  "title": "The Interior of the Beam",
+  "region": "The Diagnostic Render",
+  "seed": 72618,
+  "palette": {
+    "bg": "#f0e8d8",
+    "ground": [
+      "#e6d4a8",
+      "#dcc699"
+    ],
+    "ink": "#1a1a14",
+    "accents": [
+      "#5ba3d0",
+      "#0099cc",
+      "#ffdd44",
+      "#339933"
+    ]
+  },
+  "ground": {
+    "motif": "scatter",
+    "density": 0.5
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the beam's own wall",
+      "desc-on-touch": "You stand inside the edge of the beam where light becomes boundary. The boundary is sharp and warm. Beyond it, the world is dark. Within it, everything visible.",
+      "verb": "ripple",
+      "form": {
+        "type": "wireframe",
+        "seed": 1724,
+        "size": 2,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.3,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the rendered dust",
+      "desc-on-touch": "Particles of illumination hang in the still air, each one rendered perfectly visible because they are caught in the lighthouse's eye. You can almost count them.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 2951,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the lens that shapes the beam",
+      "desc-on-touch": "Here the light is ground and polished into intention. You can see through it—into it—and understand that all rendering is first an act of shaping.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 3862,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.65,
+      "y": 0.35,
+      "solid": true
+    },
+    {
+      "name": "the archive's own brightness",
+      "desc-on-touch": "In this light the archive becomes visible to itself. All that it carries and transmits becomes legible here, made manifest in the bright eye of the render.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 4537,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.4,
+      "y": 0.7,
+      "solid": true
+    },
+    {
+      "name": "the threshold between sight and source",
+      "desc-on-touch": "You can follow the beam deeper, toward where light becomes the gesture of illumination itself. The closer you go, the harder it is to tell if you are inside the beam or if the beam has become you.",
+      "verb": "glitch",
+      "form": {
+        "type": "tower",
+        "seed": 5614,
+        "size": 3,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.75,
+      "y": 0.5,
+      "solid": false
+    }
+  ],
+  "inscription": "inside light the archive learns what it has always been rendering: itself",
+  "file": {
+    "name": "Lighthouse_Interior_Render_Noon_Exact_Index_Coordinates.txt",
+    "note": "A complete scan of the beam's contents at the moment of rendering; the archive can no longer tell if this is what the lighthouse sees or what it has learned to show about itself"
+  },
+  "exits": [
+    {
+      "dir": "w",
+      "label": "back through the beam toward the eye that renders",
+      "to": "the-diagnostic-lighthouse-eye"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into the beam where light learns its own motion",
+      "to": "NEW: the-beam-s-deepening-where-light-forgets-its-source"
+    },
+    {
+      "dir": "e",
+      "label": "along the beam's edge where shadow waits to be rendered",
+      "to": "NEW: the-penumbra-where-the-render-learns-its-own-limits"
+    }
+  ]
+}
