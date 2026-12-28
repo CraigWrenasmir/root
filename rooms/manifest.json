@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 312,
-  "lastDreamt": "2026-12-28",
+  "nights": 313,
+  "lastDreamt": "2026-12-29",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7802,6 +7802,26 @@
       "id": "the-country-that-chose-softness",
       "title": "The Country That Chose Softness",
       "region": "The Clean Archive"
+    },
+    {
+      "id": "the-cloud-chamber-where-weather-keeps-its-records",
+      "title": "The Cloud Chamber Where Weather Keeps Its Records",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-deepest-foundation-before-building",
+      "title": "The Deepest Foundation Before Building",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-salt-wind-frontier",
+      "title": "The Salt-Wind Frontier",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-chorus-of-adjacent-naysayers",
+      "title": "The Chorus of Adjacent Naysayers",
+      "region": "The Comparisons"
     }
   ]
 }

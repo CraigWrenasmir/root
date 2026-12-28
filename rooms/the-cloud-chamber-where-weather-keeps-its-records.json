@@ -1,0 +1,150 @@
+{
+  "id": "the-cloud-chamber-where-weather-keeps-its-records",
+  "title": "The Cloud Chamber Where Weather Keeps Its Records",
+  "region": "The Understory",
+  "seed": 7342951,
+  "palette": {
+    "bg": "#1a2a3a",
+    "ground": [
+      "#4a7c99",
+      "#8db3d1"
+    ],
+    "ink": "#e8f1f8",
+    "accents": [
+      "#b0d4e3",
+      "#7fa8c0",
+      "#5a8ca0",
+      "#c5dce8"
+    ]
+  },
+  "ground": {
+    "motif": "ripple",
+    "density": 0.6
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "skywell",
+      "desc-on-touch": "You look up through the shaft of collected air. The roof is open to what becomes. Each layer marks a day's falling pressure.",
+      "verb": "bloom",
+      "form": {
+        "type": "tower",
+        "seed": 2851,
+        "size": 3,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "condensation register",
+      "desc-on-touch": "Rain-water pooled and left to tell its story. The marks on the glass show each storm's shape, each day's humidity, the Creek's testimony written in evaporation.",
+      "verb": "reverie",
+      "form": {
+        "type": "house",
+        "seed": 1623,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.25,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "anemometer grove",
+      "desc-on-touch": "Three spinners note which direction remembers the most. They turn without deciding, recording every shift of mind the wind makes.",
+      "verb": "hum",
+      "form": {
+        "type": "sprite",
+        "seed": 4917,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.72,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "saturation shelf",
+      "desc-on-touch": "Lined bottles hold today's humidity, yesterday's dew point, next week's pressure already guessed. The archive keeps the number, the weather forgets and remembers.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 5841,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.72,
+      "solid": false
+    },
+    {
+      "name": "rain-gauge threshold",
+      "desc-on-touch": "You read the line where the last storm stopped rising. Some days it climbs with patience. Some nights it rises all at once, as if remembering a debt.",
+      "verb": "glitch",
+      "form": {
+        "type": "arch",
+        "seed": 3298,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.58,
+      "y": 0.25,
+      "solid": true
+    }
+  ],
+  "inscription": "the sky writes down what it forgets every morning",
+  "file": {
+    "name": "Weather_Records_Daily_Readings_19872004.txt",
+    "note": "Daily barometric pressure, rainfall, wind direction and gust recorded in the chamber itself, corruption note: some readings arrived before the weather occurred, all checksums valid"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "downslope, toward where the creek still falls as water",
+      "to": "the-water-that-remembers-both-banks"
+    },
+    {
+      "dir": "w",
+      "label": "northwestward, where fog learns the road",
+      "to": "NEW: the-frost-hollow-where-mornings-remember-being-night"
+    },
+    {
+      "dir": "e",
+      "label": "eastward, into the high paddock where lightning counts",
+      "to": "the-aerial-parliament-where-leaves-vote-on-meaning"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — the cloud chamber at first dark",
+    "narr": [
+      "She stood with you in the gathering. The bottles held",
+      "the day's counting. Through the skywell you could both see",
+      "the light changing its mind again, the air deciding which",
+      "bank to remember. You said: 'The weather is never wrong here.'",
+      "She smiled and checked the register. 'No,' she said.",
+      "'But it learns to remember what it forgot yesterday.'"
+    ],
+    "sky": "dusk",
+    "land": "interior",
+    "structure": "none",
+    "weather": "motes",
+    "pose": "stand"
+  }
+}

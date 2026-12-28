@@ -1,0 +1,150 @@
+{
+  "id": "the-chorus-of-adjacent-naysayers",
+  "title": "The Chorus of Adjacent Naysayers",
+  "region": "The Comparisons",
+  "seed": 5428917,
+  "palette": {
+    "bg": "#1a3a2a",
+    "ground": [
+      "#2d5a3a",
+      "#4a7a52"
+    ],
+    "ink": "#c8e6c8",
+    "accents": [
+      "#ff6b6b",
+      "#4ecdc4",
+      "#ffe66d",
+      "#a8d8ea"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.85
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "refusal-glyph row one",
+      "desc-on-touch": "Here the trees learned to say no. Each glyph marks where a refusal took root and spread to the next. The pattern repeats: no, no, no, learning its own song.",
+      "verb": "glitch",
+      "form": {
+        "type": "glyph",
+        "seed": 1734,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "fence-line boundary",
+      "desc-on-touch": "Where one property ends and another's refusal begins. The fence does not divide, it voices. Each post is a moment where yes stopped and no started.",
+      "verb": "reverie",
+      "form": {
+        "type": "arch",
+        "seed": 2946,
+        "size": 3,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.58,
+      "solid": true
+    },
+    {
+      "name": "refusal-glyph row two",
+      "desc-on-touch": "Parallel, but learning. The second refusal learned from the first. The spacing tightens where they heard each other. The sync teaches both to hold their ground.",
+      "verb": "scatter",
+      "form": {
+        "type": "glyph",
+        "seed": 3821,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.72,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "canopy where voices learned",
+      "desc-on-touch": "Overhead, where the chorus rises from branching. The leaves catch and amplify: no, no, no. A unified refusal that began as scattered naysay.",
+      "verb": "bloom",
+      "form": {
+        "type": "wireframe",
+        "seed": 4557,
+        "size": 3,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.35,
+      "y": 0.25,
+      "solid": false
+    },
+    {
+      "name": "soil where choice propagates",
+      "desc-on-touch": "Underground, the shared root system carries the news. What one forest refuses, the adjacent learns the shape of. No spreads like root-fire through the dark.",
+      "verb": "hum",
+      "form": {
+        "type": "pool",
+        "seed": 5283,
+        "size": 2,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.58,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "refusal is a syntax that teaches itself to every tree that listens",
+  "file": {
+    "name": "Plantation_Resistance_Records_Growth_Patterns_1980s.txt",
+    "note": "Adjacent properties refusing boundary-breach, refusal patterns, synchronized resistance, corruption: records appear to be written by the trees themselves, in an alphabet the soil recognizes"
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "northward back to where saying no first propagated",
+      "to": "the-adjacent-growth-where-saying-no-propagates"
+    },
+    {
+      "dir": "e",
+      "label": "eastward where the refusal reaches the deep current",
+      "to": "NEW: the-eastern-reach-where-refusal-becomes-river"
+    },
+    {
+      "dir": "w",
+      "label": "westward, where the chorus quiets into understanding",
+      "to": "NEW: the-chamber-of-quiet-where-naysayers-became-friends"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — the row between properties",
+    "narr": [
+      "You walked the fence line with her on a dry morning.",
+      "The trees on either side had learned something in parallel.",
+      "She stopped and placed her hand on a post. 'They're saying",
+      "the same word,' she said. 'No. Over and over.' You heard it",
+      "then: not division but agreement. The boundary was a duet.",
+      "'Yes,' you said. 'They learned to say it together.'"
+    ],
+    "sky": "day",
+    "land": "forest",
+    "structure": "none",
+    "weather": "none",
+    "pose": "walk"
+  }
+}

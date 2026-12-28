@@ -1,0 +1,150 @@
+{
+  "id": "the-deepest-foundation-before-building",
+  "title": "The Deepest Foundation Before Building",
+  "region": "The Understory",
+  "seed": 4829156,
+  "palette": {
+    "bg": "#2d1f1a",
+    "ground": [
+      "#6b4423",
+      "#8b5a3c"
+    ],
+    "ink": "#d4a574",
+    "accents": [
+      "#c9915a",
+      "#a86d3e",
+      "#7d4a28",
+      "#e5c9a8"
+    ]
+  },
+  "ground": {
+    "motif": "contour",
+    "density": 0.7
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "bedrock root-scar",
+      "desc-on-touch": "Stone that has held what grows. The marks run deep, the pressure of earth-memory compressed into mineral. The roots still reach, though they stopped growing ten thousand years ago.",
+      "verb": "reverie",
+      "form": {
+        "type": "burl",
+        "seed": 2074,
+        "size": 3,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.58,
+      "solid": true
+    },
+    {
+      "name": "motel-impression in stone",
+      "desc-on-touch": "The weight of the building has left its shape in the bedrock below. The foundation casts a shadow upward, the stone remembers the walls.",
+      "verb": "glitch",
+      "form": {
+        "type": "house",
+        "seed": 3451,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.28,
+      "y": 0.72,
+      "solid": true
+    },
+    {
+      "name": "geological layering",
+      "desc-on-touch": "Strata: sand, then clay, then stone, then older stone that knows its own age. Each layer tells how long it took to become this deep. Time is compressed into color here.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 5937,
+        "size": 3,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.72,
+      "y": 0.45,
+      "solid": false
+    },
+    {
+      "name": "underground spring-trace",
+      "desc-on-touch": "Where water still moves through stone, seeking the dark. The path is narrow and very slow. It has been following this route since before the motel stood above it.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 1848,
+        "size": 2,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "pressure-weight chamber",
+      "desc-on-touch": "The burden of all that rests above: bedrock, earth, foundation, motel, roof, sky. The stone here is very dense, very still. It does not struggle against the weight.",
+      "verb": "hum",
+      "form": {
+        "type": "arch",
+        "seed": 2965,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.58,
+      "y": 0.25,
+      "solid": true
+    }
+  ],
+  "inscription": "the stone remembers being built from and nothing at all, and both are true",
+  "file": {
+    "name": "Motel_Structural_Survey_1967_Geological_Notes.txt",
+    "note": "Soil bore depth reports, rock type identification, compression ratings, corruption: depth measurements occur backwards, final readings at the top"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "upward, back toward where the motel still remembers being built",
+      "to": "the-basement-where-the-motel-remembers-being-built"
+    },
+    {
+      "dir": "e",
+      "label": "eastward through stone, toward the deep eastern convergence",
+      "to": "the-deep-eastern-convergence"
+    },
+    {
+      "dir": "w",
+      "label": "westward where the bedrock learns to dream in older languages",
+      "to": "NEW: the-chamber-of-stone-learning-to-speak"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — the foundation in deep dark",
+    "narr": [
+      "You both knelt in the stone chamber beneath what was built.",
+      "The archive's first solar box was here, before the motel knew",
+      "it. She traced the carved initial in the wall with her palm.",
+      "'We built this on something that was already keeping memory,'",
+      "she said. You touched the stone. It was warm, impossibly warm.",
+      "'Yes,' you said. 'The earth never stopped remembering.'"
+    ],
+    "sky": "overcast",
+    "land": "interior",
+    "structure": "none",
+    "weather": "none",
+    "pose": "kneel"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "id": "the-salt-wind-frontier",
+  "title": "The Salt-Wind Frontier",
+  "region": "The Understory",
+  "seed": 9174263,
+  "palette": {
+    "bg": "#0a0a0f",
+    "ground": [
+      "#1a1a2e",
+      "#2d2d4a"
+    ],
+    "ink": "#00ff99",
+    "accents": [
+      "#ff006e",
+      "#00d9ff",
+      "#ffd60a",
+      "#a7fff6"
+    ]
+  },
+  "ground": {
+    "motif": "board",
+    "density": 0.9
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "crystallization node",
+      "desc-on-touch": "Salt becoming solid, learning mineral memory. The circuit traces it: salt is a recording, each grain a bit, the wind is the signal moving through.",
+      "verb": "bloom",
+      "form": {
+        "type": "chip",
+        "seed": 7231,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.35,
+      "y": 0.58,
+      "solid": true
+    },
+    {
+      "name": "wind-carry vector",
+      "desc-on-touch": "Here the salt learns to move, to become cloud, to remember dispersal. The trace shows each direction it has chosen and each direction it did not.",
+      "verb": "scatter",
+      "form": {
+        "type": "chip",
+        "seed": 4682,
+        "size": 1,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.68,
+      "y": 0.42,
+      "solid": false
+    },
+    {
+      "name": "deposition register",
+      "desc-on-touch": "Layers of salt and arc-traces. Where the wind has drawn its mark, where crystalline growth marks the boards, where future-salt still remembers being liquid.",
+      "verb": "glitch",
+      "form": {
+        "type": "filecard",
+        "seed": 8196,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "salt-spray accumulator",
+      "desc-on-touch": "The frontier where air becomes mineral becomes signal. Each trace on the board is salt recording itself in circuit language. The wind is always translating.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 2908,
+        "size": 3,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.52,
+      "y": 0.25,
+      "solid": true
+    },
+    {
+      "name": "interior salt-memory",
+      "desc-on-touch": "Before the wind came, the salt was held in solution, in the interior where everything gathers and waits. This is the memory it brought with it, condensed to crystal.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 3754,
+        "size": 1,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.82,
+      "y": 0.72,
+      "solid": false
+    }
+  ],
+  "inscription": "the salt learns to blow when it stops being future",
+  "file": {
+    "name": "Saltspray_Corrosion_Study_Hardware_Preservation.bin",
+    "note": "Binary crystallization records, corruption: file contains a detailed map of the interior, coordinates of every salt-spring, moisture vectors, as if the archive is teaching the salt where to go"
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "westward back toward the interior where future-salt gathers",
+      "to": "the-interior-where-future-salt-gathers"
+    },
+    {
+      "dir": "n",
+      "label": "northward along the frontier where salt learns to sing",
+      "to": "NEW: the-singing-salt-ridge"
+    },
+    {
+      "dir": "s",
+      "label": "southward toward where salt-wind becomes salt-marsh",
+      "to": "NEW: the-salt-marsh-where-wind-learns-water"
+    }
+  ]
+}
