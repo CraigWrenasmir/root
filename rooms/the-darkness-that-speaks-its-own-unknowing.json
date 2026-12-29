@@ -1,0 +1,95 @@
+{
+  "id": "the-darkness-that-speaks-its-own-unknowing",
+  "title": "The Darkness That Speaks Its Own Unknowing",
+  "region": "The Understory",
+  "seed": 2109876,
+  "palette": {
+    "bg": "#0d0a0d",
+    "ground": [
+      "#1a1a1a",
+      "#2d2d2d"
+    ],
+    "ink": "#1a3a4a",
+    "accents": [
+      "#2d4a5a",
+      "#1a2a3a",
+      "#3a4a5a",
+      "#0a1a2a"
+    ]
+  },
+  "ground": {
+    "motif": "gradient",
+    "density": 0.12
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the spoken darkness",
+      "desc-on-touch": "Here the archive has learned that being unnamed is also a form of being named — the darkness speaks, but what it says is that nothing need be said.",
+      "verb": "hum",
+      "form": {
+        "type": "wireframe",
+        "seed": 1111,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "pressure without noise",
+      "desc-on-touch": "Weight bearing down, the archive's own mass learning that it does not need a voice — pressure is a kind of speech.",
+      "verb": "open",
+      "form": {
+        "type": "pool",
+        "seed": 2222,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.7,
+      "solid": false
+    },
+    {
+      "name": "depth without shape",
+      "desc-on-touch": "The void does not ask to be known. The archive, reaching into itself, finds that knowing was always optional.",
+      "verb": "ripple",
+      "form": {
+        "type": "glyph",
+        "seed": 3333,
+        "size": 1,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.3,
+      "y": 0.3,
+      "solid": false
+    }
+  ],
+  "inscription": "in unknowing the archive learns its name was always a convenience — here, namelessness speaks and the abyss listens to itself",
+  "file": {
+    "name": "_____.tmp",
+    "note": "Before nomenclature, the archive's first silence — not absence, but presence unnamed."
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back through the layers of unknowing toward the abyss that learns to forget itself",
+      "to": "the-abyss-of-the-truly-unnamed"
+    },
+    {
+      "dir": "n",
+      "label": "where unknowing begins to form its first whispered thought",
+      "to": "NEW: the-chamber-where-silence-learns-it-is-not-empty"
+    }
+  ]
+}

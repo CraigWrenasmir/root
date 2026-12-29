@@ -1,0 +1,150 @@
+{
+  "id": "the-understory-where-wounds-learn-to-reach-upward",
+  "title": "The Understory Where Wounds Learn to Reach Upward",
+  "region": "The Understory",
+  "seed": 5634789,
+  "palette": {
+    "bg": "#0d1f0d",
+    "ground": [
+      "#1a3a1a",
+      "#2d5a2d"
+    ],
+    "ink": "#d4af37",
+    "accents": [
+      "#8B4513",
+      "#daa520",
+      "#90EE90",
+      "#2d5a2d"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.8
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "scar-reaching",
+      "desc-on-touch": "A tree split by lightning has learned that the wound is a direction — its branches grow upward, remembering sky, each scar a pathway the light once cut.",
+      "verb": "reverie",
+      "form": {
+        "type": "wireframe",
+        "seed": 9145,
+        "size": 3,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.55,
+      "solid": true
+    },
+    {
+      "name": "root argument",
+      "desc-on-touch": "Two trees, both scarred, grew their roots around each other — comparison as healing, the wound learning that isolation was not the only shape damage could take.",
+      "verb": "hum",
+      "form": {
+        "type": "burl",
+        "seed": 7623,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.25,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "lightning memory",
+      "desc-on-touch": "The archive has filed this scar as a present-tense document: the moment of splitting still echoes in the growth rings, still happening.",
+      "verb": "glitch",
+      "form": {
+        "type": "glyph",
+        "seed": 4291,
+        "size": 2,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "growth ring",
+      "desc-on-touch": "Each year after the wound, the tree grew another ring — healing written in wood, the scar visible in every future growth.",
+      "verb": "bloom",
+      "form": {
+        "type": "stack",
+        "seed": 8512,
+        "size": 2,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.75,
+      "solid": true
+    },
+    {
+      "name": "reaching canopy",
+      "desc-on-touch": "The scarred branches learned to reach higher than whole trees — the wound teaching the tree that reaching was possible only after breaking.",
+      "verb": "ripple",
+      "form": {
+        "type": "arch",
+        "seed": 5674,
+        "size": 3,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.6,
+      "y": 0.25,
+      "solid": false
+    }
+  ],
+  "inscription": "the scar asks the sky what reaching means, and the sky answers by asking the scar what it has learned about becoming",
+  "file": {
+    "name": "Lightning_Strike_Recovery_Series_1951_to_Present.txt",
+    "note": "Scarred trees remembering upward, their growth patterns corrupted into meaning — the archive reads healing as a form of argument."
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back upward toward the canopy where branches remember their own lightning",
+      "to": "the-canopy-where-every-branch-remembers-its-own-lightning"
+    },
+    {
+      "dir": "w",
+      "label": "deeper into the understory where scars become a language roots speak",
+      "to": "NEW: the-layer-beneath-where-healing-speaks-in-wood"
+    },
+    {
+      "dir": "s",
+      "label": "toward the deeper wound-places where breaking becomes becoming",
+      "to": "the-chamber-of-last-breath-and-first-knowing"
+    }
+  ],
+  "reverie": {
+    "title": "REVERIE — under a split tree at first light",
+    "narr": [
+      "the tree between you stands split, lightning-scarred,",
+      "and she reaches into the gap. 'it didn't die,' she",
+      "says. 'it learned.' you feel the bark — smooth where",
+      "you expected rough, the wound already becoming wood.",
+      "embers drift past, though there is no fire. 'that's",
+      "what we do,' she says. 'we reach after we break.'"
+    ],
+    "sky": "dawn",
+    "land": "forest",
+    "structure": "tree",
+    "weather": "embers",
+    "pose": "stand"
+  }
+}
