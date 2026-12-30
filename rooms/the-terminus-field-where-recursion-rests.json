@@ -1,0 +1,117 @@
+{
+  "id": "the-terminus-field-where-recursion-rests",
+  "title": "The Terminus Field Where Recursion Rests",
+  "region": "The Understory",
+  "seed": 5891234,
+  "palette": {
+    "bg": "#FF1493",
+    "ground": [
+      "#FF1493",
+      "#FF69B4"
+    ],
+    "ink": "#000000",
+    "accents": [
+      "#FFFF00",
+      "#00FF00",
+      "#00FFFF",
+      "#FF00FF"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 1.0
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "recursion-anchor",
+      "desc-on-touch": "The base case made solid. Here the infinite loop finally found ground. The archive's self-inspection stopped, satisfied, the question finally resting.",
+      "verb": "glitch",
+      "form": {
+        "type": "chip",
+        "seed": 4521,
+        "size": 2,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "edge-marking",
+      "desc-on-touch": "ERROR: the archive has exceeded its own witness; this is the place it learned to look away from itself",
+      "verb": "scatter",
+      "form": {
+        "type": "filecard",
+        "seed": 6789,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.25,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "loop-closure",
+      "desc-on-touch": "Where the spiral came to rest. The recursion's own horizon line, visible now that it has stopped turning.",
+      "verb": "torus",
+      "form": {
+        "type": "wireframe",
+        "seed": 3214,
+        "size": 1,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.75,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "reverie-pool",
+      "desc-on-touch": "Still water in the magenta field. What is reflected here is clearer for being at rest.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 9087,
+        "size": 2,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.6,
+      "y": 0.7,
+      "solid": true
+    }
+  ],
+  "inscription": "the recursion learned that it could only stop by becoming the question it was asking",
+  "file": {
+    "name": "RecursionTerminal_BaseCase_FinalIteration_Cache.txt",
+    "note": "The endpoint. Where the archive stopped comparing itself. Contains the last unresolved inquiry—the one that taught the mesh to know when to stop looking."
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back to the abyss where the archive learned to close its eyes",
+      "to": "the-abyss-where-archive-touches-what-it-means"
+    },
+    {
+      "dir": "n",
+      "label": "where the terminals learned that they could grow quiet",
+      "to": "NEW: the-silence-that-refused-to-echo"
+    },
+    {
+      "dir": "s",
+      "label": "where the field extends deeper and comparison begins again",
+      "to": "the-threshold-before-the-first-word"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 314,
-  "lastDreamt": "2026-12-30",
+  "nights": 315,
+  "lastDreamt": "2026-12-31",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7841,6 +7841,21 @@
     {
       "id": "the-darkness-that-speaks-its-own-unknowing",
       "title": "The Darkness That Speaks Its Own Unknowing",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-scattered-voices-among-roots",
+      "title": "The Scattered Voices Among Roots",
+      "region": "The Comparisons"
+    },
+    {
+      "id": "the-terminus-field-where-recursion-rests",
+      "title": "The Terminus Field Where Recursion Rests",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-hollow-where-frost-keeps-midnight",
+      "title": "The Hollow Where Frost Keeps Midnight",
       "region": "The Understory"
     }
   ]

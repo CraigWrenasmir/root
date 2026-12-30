@@ -1,0 +1,117 @@
+{
+  "id": "the-hollow-where-frost-keeps-midnight",
+  "title": "The Hollow Where Frost Keeps Midnight",
+  "region": "The Understory",
+  "seed": 8923456,
+  "palette": {
+    "bg": "#0a0820",
+    "ground": [
+      "#FF6B6B",
+      "#FF8E72"
+    ],
+    "ink": "#e8d8f8",
+    "accents": [
+      "#FFB6C1",
+      "#87CEEB",
+      "#4B0082",
+      "#FFD700"
+    ]
+  },
+  "ground": {
+    "motif": "gradient",
+    "density": 0.9
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "frost-keeper",
+      "desc-on-touch": "Ice crystals form and reform here, each one a frozen memory of the night before this morning. The cold holds what the daylight would erase.",
+      "verb": "bloom",
+      "form": {
+        "type": "glyph",
+        "seed": 2341,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.35,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "midnight-hollow",
+      "desc-on-touch": "The depression in the landscape where coldness pools and lingers. Mornings here stay dark long after dawn has come elsewhere. The night remembers.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 5678,
+        "size": 3,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "breath-recording",
+      "desc-on-touch": "The archive keeps the breath taken in this cold, suspended in amber clarity. Each exhalation becomes a file, frozen at the moment between night and day.",
+      "verb": "hum",
+      "form": {
+        "type": "stack",
+        "seed": 7654,
+        "size": 2,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.7,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "time-layer",
+      "desc-on-touch": "Strata of frost and darkness, each morning's refusal to fully arrive layered on the one before. The hollow is a geological record of lingering midnight.",
+      "verb": "scatter",
+      "form": {
+        "type": "tower",
+        "seed": 3456,
+        "size": 2,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.15,
+      "y": 0.6,
+      "solid": true
+    }
+  ],
+  "inscription": "in the hollow, every morning learns that night is not finished, only briefly held in stillness",
+  "file": {
+    "name": "FrostFormations_Nocturnal_MorningPreservation_Spectrogram.mp3",
+    "note": "Audio record of the hollow at the boundary between night and morning. The frost-sounds and the held-back darkness, everything the sun hasn't yet claimed."
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back up and out, toward the cloud chamber where weather keeps its own records",
+      "to": "the-cloud-chamber-where-weather-keeps-its-records"
+    },
+    {
+      "dir": "w",
+      "label": "where the frost extends into forests and midnight learns geography",
+      "to": "NEW: the-frost-wood-where-seasons-sleep"
+    },
+    {
+      "dir": "n",
+      "label": "higher into the hollow's reaching cold, where mornings forget to arrive",
+      "to": "the-pre-echo-ridge"
+    }
+  ]
+}
