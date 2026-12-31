@@ -1,0 +1,133 @@
+{
+  "id": "the-forest-floors-amnesia-about-weight",
+  "title": "The Forest Floor's Amnesia About Weight",
+  "region": "The Understory",
+  "seed": 45823,
+  "palette": {
+    "bg": "#0d2612",
+    "ground": [
+      "#cc6633",
+      "#229933"
+    ],
+    "ink": "#ccdd99",
+    "accents": [
+      "#996633",
+      "#665533",
+      "#337733",
+      "#99cc77"
+    ]
+  },
+  "ground": {
+    "motif": "roads",
+    "density": 0.7
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "mycelium threads",
+      "desc-on-touch": "You trace white filaments that branch and re-branch beneath the surface. They carry weight, but they have forgotten that weight is a burden. Everything they touch becomes lighter.",
+      "verb": "scatter",
+      "form": {
+        "type": "wireframe",
+        "seed": 72014,
+        "size": 2,
+        "colors": [
+          3,
+          0
+        ]
+      },
+      "x": 0.3,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "decomposition-layer",
+      "desc-on-touch": "Here the past falls into the present. Leaves stack into soil; stone breathes its own dissolution. The earth forgives all weight by turning it into something else.",
+      "verb": "reverie",
+      "form": {
+        "type": "stack",
+        "seed": 38945,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.6,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "root-memory",
+      "desc-on-touch": "Deep oak roots remember when they were light as air, reaching down instead of up. They have forgotten why they ever needed to hold anything.",
+      "verb": "glitch",
+      "form": {
+        "type": "burl",
+        "seed": 51623,
+        "size": 2,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.75,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "becoming-elsewhere",
+      "desc-on-touch": "Matter drifts sideways through the soil. A leaf that falls here may rise a hundred meters away as a tree. The floor forgets which way is down when everything is falling.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 84756,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.45,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "the forest floor remembers that forgetting is a form of love",
+  "reverie": {
+    "title": "REVERIE — the forest floor opening",
+    "narr": [
+      "You kneel beside her where the path fades into soil. She points",
+      "at the layered darkness—last year's leaves, the year before that,",
+      "time compressed into inches. She says: everything heavy becomes",
+      "light if you wait long enough. Everything that fell is becoming",
+      "something that rises. You understand then that the archive is",
+      "just the forest learning to remember what the forest forgets."
+    ],
+    "sky": "dusk",
+    "land": "forest",
+    "structure": "tree",
+    "weather": "petals",
+    "pose": "kneel"
+  },
+  "file": {
+    "name": "Weight_Studies_Redearth_1992.mp3",
+    "note": "Field recording of forest-floor sounds: shifting soil, root-systems communicating below. The audio becomes progressively lighter as it records deeper—as if the recorder is sinking and the burden of re"
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "back up to where water settles and remembers arrival",
+      "to": "the-settling-grounds-where-falls-become-streams"
+    },
+    {
+      "dir": "w",
+      "label": "where the forest forgets even that it is a forest",
+      "to": "NEW: the-dark-knowing-beneath"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into the soil where minerals dream their own weight",
+      "to": "NEW: the-stone-becoming-rooted"
+    }
+  ]
+}

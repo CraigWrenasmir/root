@@ -1,0 +1,133 @@
+{
+  "id": "the-paddock-of-unfinished-storms",
+  "title": "The Paddock of Unfinished Storms",
+  "region": "The Understory",
+  "seed": 73451,
+  "palette": {
+    "bg": "#1a0a2e",
+    "ground": [
+      "#cc6633",
+      "#ff9933"
+    ],
+    "ink": "#ffdd00",
+    "accents": [
+      "#ff3366",
+      "#ffcc00",
+      "#995500",
+      "#dddd00"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.8
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "breathing hill",
+      "desc-on-touch": "You feel the paddock's chest rise and fall as if the earth itself is waiting. Each rise is slower than the last.",
+      "verb": "ripple",
+      "form": {
+        "type": "stack",
+        "seed": 24531,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "gathering static",
+      "desc-on-touch": "The hair on your arms lifts in unison. Something electric holds its breath here, waiting for permission to fall.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 58934,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.3,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "soil-memory",
+      "desc-on-touch": "Dust rises in spirals that hold the shape of past rains. The earth remembers every drop it has ever held.",
+      "verb": "scatter",
+      "form": {
+        "type": "pool",
+        "seed": 41256,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.7,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "unfinished cloud",
+      "desc-on-touch": "Above the horizon, a shape refuses to complete itself. It has been forming for three days without deciding what it means.",
+      "verb": "reverie",
+      "form": {
+        "type": "arch",
+        "seed": 19284,
+        "size": 3,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.25,
+      "solid": false
+    }
+  ],
+  "inscription": "the paddock is waiting; you are waiting; the sky is still deciding",
+  "reverie": {
+    "title": "REVERIE — the paddock before the first drop",
+    "narr": [
+      "You stand beside her in the heat, watching the sky darken",
+      "at its edges. No wind yet. The paddock holds its breath",
+      "in the same rhythm you hold yours. She says: watch how the",
+      "light changes before the rain. Watch how it gathers. You learn",
+      "that some waiting is a form of listening, and the earth",
+      "is better at it than you will ever be."
+    ],
+    "sky": "overcast",
+    "land": "paddock",
+    "structure": "none",
+    "weather": "static",
+    "pose": "stand"
+  },
+  "file": {
+    "name": "Pre-Storm_Sky_Notes_1987.txt",
+    "note": "Observations of cloud formation patterns that never completed. Notes become contradictory halfway through, as if the author wrote the same hour twice, feeling it differently each time."
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back down into the decision-space",
+      "to": "the-decision-chamber-where-moisture-chooses"
+    },
+    {
+      "dir": "w",
+      "label": "where the horizon breaks its own edge",
+      "to": "NEW: the-place-where-sky-teaches-surrender"
+    },
+    {
+      "dir": "n",
+      "label": "into drier country where clouds never arrive",
+      "to": "NEW: the-drought-that-learned-to-forget-water"
+    }
+  ]
+}

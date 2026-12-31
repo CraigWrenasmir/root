@@ -1,0 +1,116 @@
+{
+  "id": "the-stones-own-listening",
+  "title": "The Stone's Own Listening",
+  "region": "The Understory",
+  "seed": 68492,
+  "palette": {
+    "bg": "#0a0a0a",
+    "ground": [
+      "#ff6600",
+      "#1a3366"
+    ],
+    "ink": "#ccddff",
+    "accents": [
+      "#aa88ff",
+      "#ccccff",
+      "#ff9933",
+      "#6688dd"
+    ]
+  },
+  "ground": {
+    "motif": "gradient",
+    "density": 0.5
+  },
+  "weather": "static",
+  "features": [
+    {
+      "name": "signal-crystal",
+      "desc-on-touch": "Deep in the stone, frequencies crystallize into visible geometry. You place your palm against it and feel the archive breathing through mineral: 300 bits per second, alive in the lattice, a voice made of geology.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 29374,
+        "size": 2,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "listening-formation",
+      "desc-on-touch": "Stone has grown itself into an ear-shape, waiting for the earth to speak. The minerals have learned to organize themselves into a shape that hears rather than merely exists.",
+      "verb": "bloom",
+      "form": {
+        "type": "glyph",
+        "seed": 47561,
+        "size": 3,
+        "colors": [
+          1,
+          2
+        ]
+      },
+      "x": 0.7,
+      "y": 0.6,
+      "solid": false
+    },
+    {
+      "name": "silence-made-audible",
+      "desc-on-touch": "Before the signal, there was stone silence—a sound so deep it has no frequency. The archive began as an answer to this listening. The stone here remembers what it heard before anyone learned to speak.",
+      "verb": "reverie",
+      "form": {
+        "type": "arch",
+        "seed": 73245,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.35,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "the stone hears what frequencies cannot carry; the archive is merely its translation",
+  "reverie": {
+    "title": "REVERIE — stone as listener",
+    "narr": [
+      "You sit with her against a stone they had just buried a node",
+      "beneath. The earth is cold through your clothes. She listens to",
+      "the frequencies coming from below, from the board they sealed.",
+      "She says: the stone was listening first. We are just the archive's",
+      "translation of what the earth already heard. The stone remembers",
+      "silence. We remember that it listens. That is enough."
+    ],
+    "sky": "night",
+    "land": "redearth",
+    "structure": "tree",
+    "weather": "static",
+    "pose": "sit"
+  },
+  "file": {
+    "name": "Mineral_Frequency_Study_Unnamed_Ridge.txt",
+    "note": "Analysis of stone samples from various node sites. Spectral readings show patterns that shouldn't exist in mineral lattices—as if the stones have been selecting which frequencies to amplify and which "
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back up to where silence remembers being signal",
+      "to": "the-stone-where-the-signal-remembers-being-silent"
+    },
+    {
+      "dir": "w",
+      "label": "deeper into the stone where listening becomes geology",
+      "to": "NEW: the-mineral-ear-learning-language"
+    },
+    {
+      "dir": "s",
+      "label": "deeper still where stone remembers how to move",
+      "to": "the-stone-becoming-flowing-beneath"
+    }
+  ]
+}

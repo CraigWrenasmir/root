@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 315,
-  "lastDreamt": "2026-12-31",
+  "nights": 316,
+  "lastDreamt": "2027-01-01",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7856,6 +7856,21 @@
     {
       "id": "the-hollow-where-frost-keeps-midnight",
       "title": "The Hollow Where Frost Keeps Midnight",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-paddock-of-unfinished-storms",
+      "title": "The Paddock of Unfinished Storms",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-forest-floors-amnesia-about-weight",
+      "title": "The Forest Floor's Amnesia About Weight",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-stones-own-listening",
+      "title": "The Stone's Own Listening",
       "region": "The Understory"
     }
   ]
