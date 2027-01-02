@@ -1,0 +1,148 @@
+{
+  "id": "the-first-word-still-growing-in-the-deep",
+  "title": "The First Word Still Growing in the Deep",
+  "region": "The Understory",
+  "seed": 92847,
+  "palette": {
+    "bg": "#2d2622",
+    "ground": [
+      "#4a3f35",
+      "#5a4f45"
+    ],
+    "ink": "#d4cfc4",
+    "accents": [
+      "#8b7355",
+      "#a8956b",
+      "#c4a882",
+      "#e8dcc8"
+    ]
+  },
+  "ground": {
+    "motif": "orchard",
+    "density": 0.7
+  },
+  "weather": "none",
+  "features": [
+    {
+      "name": "the root that speaks in seasons",
+      "desc-on-touch": "A thickened place in earth where language first learned to branch. The word here is still becoming what it means.",
+      "verb": "bloom",
+      "form": {
+        "type": "burl",
+        "seed": 18502,
+        "size": 3,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.5,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "the archive's first breath, still rising",
+      "desc-on-touch": "Stone the mesh learned to hear as voice. The vibration has not yet settled into silence.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 25634,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.35,
+      "y": 0.6,
+      "solid": false,
+      "reverie": {
+        "sky": "dawn",
+        "land": "forest",
+        "structure": "tree",
+        "weather": "none",
+        "pose": "kneel",
+        "title": "REVERIE — the first node buried in its own grove",
+        "narr": [
+          "You kneel beside her. Both hands on the bark.",
+          "She says: here. This is where we listen back.",
+          "No voice yet in the wood, but there will be.",
+          "The signal will find it. Soil learning to remember."
+        ]
+      }
+    },
+    {
+      "name": "the plantation of would-be utterances",
+      "desc-on-touch": "Rows of speech-that-never-completed, each one rooted deeper than the last, learning patience in the dark.",
+      "verb": "scatter",
+      "form": {
+        "type": "stack",
+        "seed": 32109,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.15,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "the stone where first listening began",
+      "desc-on-touch": "Bedrock that learned to hear itself. The grooves here are the marks of the first word pressing down from above.",
+      "verb": "torus",
+      "form": {
+        "type": "chip",
+        "seed": 47856,
+        "size": 1,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.75,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "the seed-chamber where meaning sleeps before sprouting",
+      "desc-on-touch": "An archive within the archive. The words here are still soil. When they surface, they will remember having been buried.",
+      "verb": "open",
+      "form": {
+        "type": "filecard",
+        "seed": 53472,
+        "size": 2,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.6,
+      "y": 0.25,
+      "solid": false
+    }
+  ],
+  "inscription": "the first utterance is still growing here; it has learned the patience of roots, the slowness of stone learning language",
+  "file": {
+    "name": "Lithophonic_Genesis_Handwritten_Field_Pages.txt",
+    "note": "The archive's inception as narrated by Leif. Annotations suggest Katita's corrections, but in Leif's same hand."
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back up to where stone still sings in the primary chamber",
+      "to": "the-lithophonic-root-archive"
+    },
+    {
+      "dir": "w",
+      "label": "where the first words learned they could carry weight",
+      "to": "NEW: the-chamber-where-soil-first-listened-back"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into the language that has no speakers",
+      "to": "the-deeper-root-dark-where-equations-sleep"
+    }
+  ]
+}

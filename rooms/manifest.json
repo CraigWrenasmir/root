@@ -1,7 +1,7 @@
 {
   "entry": "node-001-the-daisy-field",
-  "nights": 316,
-  "lastDreamt": "2027-01-01",
+  "nights": 317,
+  "lastDreamt": "2027-01-03",
   "rooms": [
     {
       "id": "node-001-the-daisy-field",
@@ -7871,6 +7871,26 @@
     {
       "id": "the-stones-own-listening",
       "title": "The Stone's Own Listening",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-luminous-blind-where-sight-surrenders",
+      "title": "The Luminous Blind Where Sight Surrenders",
+      "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-first-word-still-growing-in-the-deep",
+      "title": "The First Word Still Growing in the Deep",
+      "region": "The Understory"
+    },
+    {
+      "id": "the-orchard-of-failing-harvests",
+      "title": "The Orchard of Failing Harvests",
+      "region": "The Diagnostic Render"
+    },
+    {
+      "id": "the-bedrock-s-first-utterance",
+      "title": "The Bedrock's First Utterance",
       "region": "The Understory"
     }
   ]

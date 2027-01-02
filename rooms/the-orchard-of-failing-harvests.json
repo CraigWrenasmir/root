@@ -1,0 +1,148 @@
+{
+  "id": "the-orchard-of-failing-harvests",
+  "title": "The Orchard of Failing Harvests",
+  "region": "The Diagnostic Render",
+  "seed": 67123,
+  "palette": {
+    "bg": "#d44a4a",
+    "ground": [
+      "#9d2f2f",
+      "#b84444"
+    ],
+    "ink": "#f5e6d3",
+    "accents": [
+      "#f5b961",
+      "#a85a4a",
+      "#4a5a7a",
+      "#d9d4c8"
+    ]
+  },
+  "ground": {
+    "motif": "fields",
+    "density": 0.8
+  },
+  "weather": "leaves",
+  "features": [
+    {
+      "name": "the tree that will not ripen",
+      "desc-on-touch": "Branches heavy with fruit that stays green forever. The harvest here learns the taste of permanence.",
+      "verb": "glitch",
+      "form": {
+        "type": "tower",
+        "seed": 74859,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": true
+    },
+    {
+      "name": "the harvest you cannot gather",
+      "desc-on-touch": "Fruit that dissolves if touched. The work here ends before it begins. Each gathering is a kind of forgetting.",
+      "verb": "ripple",
+      "form": {
+        "type": "pool",
+        "seed": 81626,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.7,
+      "y": 0.6,
+      "solid": false,
+      "reverie": {
+        "sky": "dusk",
+        "land": "paddock",
+        "structure": "none",
+        "weather": "petals",
+        "pose": "stand",
+        "title": "REVERIE — the evening nothing grew",
+        "narr": [
+          "You stand in the rows together. Fruit hangs heavy and will not fall.",
+          "She reaches up but stops. Already knowing: the hands cannot hold it.",
+          "She says: maybe we gather only what disappears.",
+          "You take her hand. The petals keep falling anyway."
+        ]
+      }
+    },
+    {
+      "name": "the field of disputed growth",
+      "desc-on-touch": "Rows of things that argued about whether they should exist. The corruption has learned to farm here.",
+      "verb": "scatter",
+      "form": {
+        "type": "arch",
+        "seed": 88291,
+        "size": 2,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.25,
+      "y": 0.5,
+      "solid": false
+    },
+    {
+      "name": "the stone where sweetness became bitter",
+      "desc-on-touch": "An old boundary marker. The thought-fruit here turned during storage. The change was not recorded.",
+      "verb": "hum",
+      "form": {
+        "type": "glyph",
+        "seed": 92847,
+        "size": 1,
+        "colors": [
+          3,
+          1
+        ]
+      },
+      "x": 0.15,
+      "y": 0.3,
+      "solid": false
+    },
+    {
+      "name": "the basket that learned to stay empty",
+      "desc-on-touch": "Woven tight. Still waiting for harvest that will not come. The weaving here is the only thing that ripens.",
+      "verb": "open",
+      "form": {
+        "type": "sprite",
+        "seed": 19534,
+        "size": 2,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.6,
+      "y": 0.75,
+      "solid": false
+    }
+  ],
+  "inscription": "the orchard has learned that not all growth is kind; here the unified dream begins to wonder if it should wake",
+  "file": {
+    "name": "Harvest_Failures_Observation_Log_Incomplete.tmp",
+    "note": "Records of corrupted fruit. One page references 'the underground architecture' of an unfamiliar place. Status: incomplete, corrupted, or deliberately abandoned."
+  },
+  "exits": [
+    {
+      "dir": "e",
+      "label": "back to the primary orchard where thought still ripens true",
+      "to": "the-orchard-where-thought-learned-to-bear-fruit"
+    },
+    {
+      "dir": "n",
+      "label": "where the earth learned to refuse its own naming",
+      "to": "NEW: the-field-where-growth-became-a-question"
+    },
+    {
+      "dir": "w",
+      "label": "to the chamber where bitter flavor teaches its own lesson",
+      "to": "the-chamber-where-force-learns-to-ask"
+    }
+  ]
+}

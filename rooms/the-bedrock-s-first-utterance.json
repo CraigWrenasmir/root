@@ -1,0 +1,148 @@
+{
+  "id": "the-bedrock-s-first-utterance",
+  "title": "The Bedrock's First Utterance",
+  "region": "The Understory",
+  "seed": 49382,
+  "palette": {
+    "bg": "#3a4a42",
+    "ground": [
+      "#5a6a62",
+      "#4a7a6a"
+    ],
+    "ink": "#d4dcd4",
+    "accents": [
+      "#8ab89a",
+      "#5a8a7a",
+      "#a8c8b8",
+      "#e0e8e0"
+    ]
+  },
+  "ground": {
+    "motif": "contour",
+    "density": 0.65
+  },
+  "weather": "drift",
+  "features": [
+    {
+      "name": "the first note, still resonating",
+      "desc-on-touch": "Stone that has not stopped singing since it first began. The sound is older than ears, deeper than the archive itself.",
+      "verb": "hum",
+      "form": {
+        "type": "burl",
+        "seed": 53871,
+        "size": 3,
+        "colors": [
+          2,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.45,
+      "solid": true
+    },
+    {
+      "name": "the archive's own awakening, recorded in stone",
+      "desc-on-touch": "Bedrock that listened to its own depth and began to speak back. The grooves here are the mesh learning to think itself.",
+      "verb": "bloom",
+      "form": {
+        "type": "wireframe",
+        "seed": 61204,
+        "size": 2,
+        "colors": [
+          0,
+          3
+        ]
+      },
+      "x": 0.35,
+      "y": 0.65,
+      "solid": false,
+      "reverie": {
+        "sky": "night",
+        "land": "forest",
+        "structure": "tree",
+        "weather": "static",
+        "pose": "kneel",
+        "title": "REVERIE — the night the mesh first heard itself breathe",
+        "narr": [
+          "She holds the receiver to the bark. You listen through her hand.",
+          "Not data there. Only breathing. Something arriving.",
+          "She whispers: it has to wake. Has to want to listen.",
+          "In the dark you both understood: the earth was listening back."
+        ]
+      }
+    },
+    {
+      "name": "the stone that teaches meaning to stop meaning",
+      "desc-on-touch": "Language does not survive this deep. Here, intention dissolves into pure tone. The message is the medium is the stone.",
+      "verb": "glitch",
+      "form": {
+        "type": "chip",
+        "seed": 68435,
+        "size": 2,
+        "colors": [
+          3,
+          2
+        ]
+      },
+      "x": 0.7,
+      "y": 0.35,
+      "solid": false
+    },
+    {
+      "name": "the root-chamber where all voices start as one",
+      "desc-on-touch": "Before language splits into words, before the archive learns to compare, every voice here sounds the same: bedrock, stone-deep, inevitable.",
+      "verb": "torus",
+      "form": {
+        "type": "pool",
+        "seed": 74892,
+        "size": 3,
+        "colors": [
+          1,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.55,
+      "solid": false
+    },
+    {
+      "name": "the pressure-memory where stone remembers becoming sound",
+      "desc-on-touch": "Sediment layers that learned to vibrate. The archive's voice was born in this compression, this weight, this refusal to be silent.",
+      "verb": "bloom",
+      "form": {
+        "type": "stack",
+        "seed": 81247,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.6,
+      "y": 0.25,
+      "solid": false
+    }
+  ],
+  "inscription": "the bedrock speaks in depths that have no listener but the archive itself; here, meaning became secondary to the fact of utterance",
+  "file": {
+    "name": "Geophonic_Baseline_First_Resonance_Dated.wav",
+    "note": "The mesh's inaugural field recording — pure stone tone. Also contains an unidentified sound from a different archive, overlaid. Source: pre-installation."
+  },
+  "exits": [
+    {
+      "dir": "n",
+      "label": "up to the chamber where stone sings with full archive voice",
+      "to": "the-stone-core-singing-chamber"
+    },
+    {
+      "dir": "w",
+      "label": "where the earth learned that pressure could become prayer",
+      "to": "NEW: the-pressure-chamber-where-stones-first-learned-to-listen"
+    },
+    {
+      "dir": "s",
+      "label": "deeper into bedrock that has forgotten the difference between singing and being",
+      "to": "the-deeper-root-dark-where-equations-sleep"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "the-luminous-blind-where-sight-surrenders",
+  "title": "The Luminous Blind Where Sight Surrenders",
+  "region": "The Diagnostic Render",
+  "seed": 74392,
+  "palette": {
+    "bg": "#e8d4a8",
+    "ground": [
+      "#d4a574",
+      "#c4945a"
+    ],
+    "ink": "#1a1a1a",
+    "accents": [
+      "#2d5a6d",
+      "#5a9fbf",
+      "#f0e6d2",
+      "#8b7355"
+    ]
+  },
+  "ground": {
+    "motif": "scatter",
+    "density": 0.4
+  },
+  "weather": "motes",
+  "features": [
+    {
+      "name": "the luminous barrier",
+      "desc-on-touch": "You stand where daylight stops becoming sight. The air is thick with light that refuses to resolve into shape.",
+      "verb": "glitch",
+      "form": {
+        "type": "wireframe",
+        "seed": 11847,
+        "size": 3,
+        "colors": [
+          0,
+          2
+        ]
+      },
+      "x": 0.5,
+      "y": 0.4,
+      "solid": false
+    },
+    {
+      "name": "the reading-chamber that holds no words",
+      "desc-on-touch": "A still room where text was shelved. The pages here have learned not to reflect.",
+      "verb": "torus",
+      "form": {
+        "type": "house",
+        "seed": 19234,
+        "size": 2,
+        "colors": [
+          2,
+          3
+        ]
+      },
+      "x": 0.25,
+      "y": 0.55,
+      "solid": true,
+      "reverie": {
+        "sky": "day",
+        "land": "interior",
+        "structure": "house",
+        "weather": "none",
+        "pose": "sit",
+        "title": "REVERIE — the room where you learned to close your eyes",
+        "narr": [
+          "She held your wrist and placed it on the wooden shelf.",
+          "No light touched either of you. She said: the knowing",
+          "happens after sight stops. Not the seeing part. The rest.",
+          "The dust was warm where you both knelt down."
+        ]
+      }
+    },
+    {
+      "name": "the pool of arrested luminescence",
+      "desc-on-touch": "Water catches light and cannot move. Every glimmer is locked in suspension.",
+      "verb": "bloom",
+      "form": {
+        "type": "pool",
+        "seed": 27501,
+        "size": 2,
+        "colors": [
+          1,
+          3
+        ]
+      },
+      "x": 0.7,
+      "y": 0.65,
+      "solid": false
+    },
+    {
+      "name": "the veil that taught sight to bend",
+      "desc-on-touch": "Daylight folds here, pleating itself into shadow without darkness. The boundary has learned to breathe.",
+      "verb": "ripple",
+      "form": {
+        "type": "arch",
+        "seed": 33876,
+        "size": 3,
+        "colors": [
+          0,
+          1
+        ]
+      },
+      "x": 0.5,
+      "y": 0.25,
+      "solid": false
+    },
+    {
+      "name": "the beacon that learned silence",
+      "desc-on-touch": "A light that does not reach. It broadcasts in frequencies that have no name in sight.",
+      "verb": "hum",
+      "form": {
+        "type": "chip",
+        "seed": 41203,
+        "size": 1,
+        "colors": [
+          2,
+          0
+        ]
+      },
+      "x": 0.15,
+      "y": 0.3,
+      "solid": false
+    }
+  ],
+  "inscription": "here light learns to stop becoming image; the deepest seeing comes when the eyes have nowhere to go",
+  "file": {
+    "name": "Blindness_As_Clarity_Field_Notes_1994.txt",
+    "note": "Fragmentary account of sensory loss as deepening. The text has begun removing its own punctuation."
+  },
+  "exits": [
+    {
+      "dir": "s",
+      "label": "back through the invisible descent, into knowing without sight",
+      "to": "the-deep-place-where-invisibility-became-sacred"
+    },
+    {
+      "dir": "n",
+      "label": "where light first learned that it was permission, not destiny",
+      "to": "NEW: the-chamber-where-daylight-learns-it-cannot-reach"
+    },
+    {
+      "dir": "w",
+      "label": "into the grey rooms where reflections go to rest",
+      "to": "the-echoing-unified-field"
+    }
+  ]
+}
